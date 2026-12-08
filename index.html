@@ -361,6 +361,10 @@ function findChar(){const v=[...$('find').value.trim()];if(!v.length){$('findMsg
 $('find').addEventListener('input',e=>{if(!e.isComposing)findChar()});
 $('find').addEventListener('compositionend',findChar);
 let start='一';try{start=localStorage.getItem('hj-last')||'一'}catch(e){}
+// アドレスで字を指定して開く（例：?k=学、?k=学&m=trace、#学）。ほかの教材のQRコード・リンクから使う
+const Q=(()=>{try{const u=new URLSearchParams(location.search);let k=u.get('k')||decodeURIComponent(location.hash.slice(1));k=[...(k||'').trim()][0]||'';return{k:ALT[k]||k,m:u.get('m')}}catch(e){return{k:'',m:null}}})();
+if(Q.k&&byK[Q.k])start=Q.k;
 load(byK[start]?start:'一');T=totalT()+0.001;showGrade(gradeOf(cur.k));
+if(Q.k){if(byK[Q.k]){$('find').value=Q.k;findChar();if(Q.m==='trace')setMode('trace');else{T=0;playing=true}}else{$('find').value=Q.k;findChar()}}
 new ResizeObserver(size).observe($('stage'));requestAnimationFrame(t=>{last=t;loop(t)});
 </script>
