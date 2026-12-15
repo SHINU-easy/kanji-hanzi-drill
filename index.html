@@ -315,6 +315,7 @@ function showYomi(k){
         '<div class="row"><span class="lab">訓読み</span><span class="kun">'+fmt(el.filter(r=>!kata(r[0])))+'</span></div>';
   if(later.length)h+='<div class="row later"><span class="lab">'+(base==='小'?'中学校以降':'高等学校')+'</span><span>'+later.map(([r,l])=>r+'（'+(l==='中'?'中':'高')+'）').join('・')+'</span></div>';
   if(KANKEN[k])h+='<div class="row"><span class="lab">漢検</span><span>'+KANKEN[k]+'</span></div>';
+  h+='<div class="row"><span class="lab">日中</span><a href="https://shinu-easy.github.io/nicchu-kanji-zukan/?k='+encodeURIComponent(k)+'" target="_blank" rel="noopener">中国の字とのちがいを見る（漢字の日中ちがい図鑑）</a></div>';
   h+='<div class="src">点線の読みは特別な読み。出典：文部科学省「音訓の小・中・高等学校段階別割り振り表」（平成29年3月）。漢検の級：日本漢字能力検定協会「級別漢字表（2020年度からの新配当対応版）」</div>';
   $('yomi').innerHTML=h;
 }
