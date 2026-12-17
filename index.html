@@ -302,7 +302,7 @@ function loop(ts){
   last=ts;requestAnimationFrame(loop);
 }
 function load(k){
-  cur=byK[k];if(!cur)return;if(!cur.nn)cur.nn=relax(cur.s.map(st=>st.n));build();T=0;playing=false;stopAt=null;strokesDrawn=[];curLine=null;$('done').hidden=true;$('miss').hidden=true;
+  cur=byK[k];if(!cur)return;if(!cur.nn)cur.nn=relax(cur.s.map(st=>st.n));build();T=0;playing=false;stopAt=null;strokesDrawn=[];curLine=null;$('done').hidden=true;$('miss').hidden=true;misses=0;
   $('cur').textContent=k;$('total').textContent=cur.s.length;
   document.querySelectorAll('.grid button.on').forEach(b=>b.classList.remove('on'));
   const b=document.querySelector('[data-k="'+k+'"]');if(b)b.classList.add('on');
@@ -340,10 +340,10 @@ $('reset').onclick=()=>{playing=false;stopAt=null;T=0;draw()};
 $('step').onclick=()=>{let n=tl.filter(st=>T>=st.b).length;if(n>=tl.length){T=0;n=0}
   if(T<tl[n].a-0.05)T=tl[n].a-0.05;stopAt=tl[n].b+0.02;playing=true};
 function setMode(m){mode=m;$('tabWatch').setAttribute('aria-selected',m==='watch');$('tabTrace').setAttribute('aria-selected',m==='trace');
-  $('watchCtl').hidden=m!=='watch';$('traceCtl').hidden=m!=='trace';playing=false;strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;if(m==='watch')T=totalT()+0.001;draw()}
+  $('watchCtl').hidden=m!=='watch';$('traceCtl').hidden=m!=='trace';playing=false;strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;misses=0;if(m==='watch')T=totalT()+0.001;draw()}
 $('tabWatch').onclick=()=>setMode('watch');$('tabTrace').onclick=()=>setMode('trace');
 $('undo').onclick=()=>{strokesDrawn.pop();$('done').hidden=true;draw()};
-$('clear').onclick=()=>{strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;draw()};
+$('clear').onclick=()=>{strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;misses=0;draw()};
 $('demo').onclick=()=>{setMode('watch');T=0;playing=true};
 function pt(e){const r=pen.getBoundingClientRect();return[(e.clientX-r.left)/r.width*1000,(e.clientY-r.top)/r.height*1000]}
 pen.addEventListener('pointerdown',e=>{if(mode!=='trace'||strokesDrawn.length>=cur.s.length)return;pen.setPointerCapture(e.pointerId);curLine=[pt(e)];drawPen()});
@@ -378,13 +378,13 @@ function judge(l,st,len){
   return'';
 }
 const MISS={place:'線が字からはずれています',short:'もう少し長く書きましょう',start:'書きはじめの場所がちがいます',dir:'書く向きが反対です'};
-let missTimer=0;
-function showMiss(why){const el=$('miss');el.textContent='もう一度：'+(strokesDrawn.length+1)+'画目（'+MISS[why]+'）';el.hidden=false;clearTimeout(missTimer);missTimer=setTimeout(()=>el.hidden=true,2200)}
+let missTimer=0,misses=0;   // まちがえた回数（2026-12-18 上野先生指示。字を変えたとき・はじめからのときに0）
+function showMiss(why){misses++;const el=$('miss');el.textContent='もう一度：'+(strokesDrawn.length+1)+'画目（'+MISS[why]+'）';el.hidden=false;clearTimeout(missTimer);missTimer=setTimeout(()=>el.hidden=true,2200)}
 function endLine(){if(!curLine)return;const l=curLine;curLine=null;
   let len=0;for(let i=1;i<l.length;i++)len+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);
   if(len>25){const why=judge(l,cur.s[strokesDrawn.length],len);
     if(why)showMiss(why);
-    else{$('miss').hidden=true;strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length)$('done').hidden=false}}
+    else{$('miss').hidden=true;strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length){$('done').textContent='できた！（まちがい'+misses+'回）';$('done').hidden=false}}}
   draw()}
 pen.addEventListener('pointerup',endLine);pen.addEventListener('pointercancel',endLine);
 const tog=(id,key)=>$(id).onclick=e=>{opt[key]=!opt[key];e.currentTarget.setAttribute('aria-pressed',opt[key]);draw();try{localStorage.setItem('hj-opt',JSON.stringify(opt))}catch(_){}};
