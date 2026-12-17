@@ -74,15 +74,43 @@ button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--acc
 .yomi .later{color:var(--muted);font-size:13px}
 .yomi .src{font-size:11px;color:var(--muted)}
 footer{font-size:12px;color:var(--muted);text-align:right}
+/* コースとドリル（2026-12-18 上野先生指示） */
+.courses{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.courses button{padding:6px 14px;min-height:38px;border-radius:999px;display:flex;gap:6px;align-items:baseline}
+.courses button small{font-size:10px;color:var(--muted)}
+.courses button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:700}
+.courses button[aria-selected="true"] small{color:var(--paper)}
+.drill{display:grid;gap:12px;align-content:start}
+.drill h2{font-size:15px;margin:0}
+.dlv{display:flex;flex-wrap:wrap;gap:6px}
+.dprog{margin:0;color:var(--muted);font-size:13px}
+.dask{margin:0;font-size:20px;font-weight:700}
+.dask .yv{font-size:26px;color:var(--accent)}
+.dchoices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.dchoices button{font-size:20px;min-height:52px;border-radius:10px}
+.dchoices button.ok{background:var(--accent-soft);border-color:var(--accent)}
+.dchoices button.ng{border-color:var(--red);color:var(--red)}
+.dfb{margin:0;font-size:16px;min-height:1.5em}
+.dfb .o{color:var(--accent);font-weight:700}.dfb .x{color:var(--red);font-weight:700}
+.dend{display:grid;gap:10px}
+.dend .score{font-size:28px;font-weight:700}
+.dend .miss{display:flex;flex-wrap:wrap;gap:6px}
+.dend .miss button{font-family:var(--f-kanji);font-size:22px;min-width:48px}
 </style>
 <div class="wrap">
   <header>
     <h1>漢字 筆順れんしゅう</h1>
     <p>字をえらんで、書きじゅんを見る・1画ずつたしかめる・なぞって書く。</p>
+    <nav class="courses" id="courses" role="tablist" aria-label="コース">
+      <button role="tab" data-c="hitsujun" aria-selected="true">筆順れんしゅう</button>
+      <button role="tab" data-c="kanken" aria-selected="false">漢検ドリル</button>
+      <button role="tab" data-c="chinese" aria-selected="false">中国語から<small>準備中</small></button>
+      <button role="tab" data-c="zero" aria-selected="false">漢字ゼロから<small>準備中</small></button>
+    </nav>
   </header>
   <div class="main">
     <section class="player" aria-label="筆順ボード">
-      <div class="tabs" role="tablist">
+      <div class="tabs" role="tablist" id="modeTabs">
         <button role="tab" id="tabWatch" aria-selected="true">みる</button>
         <button role="tab" id="tabTrace" aria-selected="false">なぞる</button>
       </div>
@@ -120,12 +148,38 @@ footer{font-size:12px;color:var(--muted);text-align:right}
         <button data-rate="1.6" aria-pressed="false">はやい</button>
       </div>
     </section>
-    <section class="index" aria-label="漢字の一覧">
+    <section class="index" id="idx" aria-label="漢字の一覧">
       <h2>漢字をえらぶ（小学校は学年別漢字配当表、中学は「音訓の段階別割り振り表」の順）</h2>
       <div class="find"><input id="find" type="text" inputmode="text" autocomplete="off" placeholder="字をさがす（例：鬱）" aria-label="字をさがす"><span id="findMsg" aria-live="polite"></span></div>
       <div class="gtabs" id="gtabs" role="tablist" aria-label="学年"></div>
       <div class="grid" id="grid"></div>
       <p class="note" id="gnote"></p>
+    </section>
+    <section class="drill" id="drill" aria-label="漢検ドリル" hidden>
+      <h2>漢検ドリル（日本漢字能力検定の級別漢字表の字）</h2>
+      <div id="dHome">
+        <div class="opts" role="group" aria-label="級"><span>級</span><span id="dLevels" class="dlv"></span></div>
+        <div class="opts" role="group" aria-label="問題"><span>問題</span>
+          <button data-dk="read" aria-pressed="true">読み（4つから選ぶ）</button>
+          <button data-dk="write" aria-pressed="false">書き取り（見ないで書く）</button></div>
+        <div class="opts" role="group" aria-label="問題の数"><span>数</span>
+          <button data-dn="5" aria-pressed="false">5問</button><button data-dn="10" aria-pressed="true">10問</button><button data-dn="20" aria-pressed="false">20問</button></div>
+        <div class="controls"><button class="primary" id="dStart">はじめる</button></div>
+        <p class="note" id="dNote"></p>
+      </div>
+      <div id="dQ" hidden>
+        <p class="dprog" id="dProg"></p>
+        <p class="dask" id="dAsk"></p>
+        <div class="dchoices" id="dChoices"></div>
+        <div class="controls" id="dWriteCtl"><button id="dGiveUp">答えを見る</button></div>
+        <p class="dfb" id="dFb" aria-live="polite"></p>
+        <div class="controls"><button class="primary" id="dNext" hidden>つぎへ</button><button id="dQuit">やめる</button></div>
+      </div>
+      <div id="dEnd" hidden></div>
+    </section>
+    <section class="drill" id="soon" hidden>
+      <h2 id="soonT"></h2>
+      <p class="note" id="soonP"></p>
     </section>
   </div>
   <footer>© 上野振宇<br><small>小学4年の都道府県名の20字（茨・媛・岡・潟・岐・熊・香・佐・埼・崎・滋・鹿・縄・井・沖・栃・奈・梨・阪・阜）と中学校の漢字の字形は、フォント Klee One（Copyright 2020 The Klee Project Authors）の字形を画ごとに分けたもので、この部分は SIL Open Font License 1.1 にしたがいます。<details><summary>ライセンス全文（SIL OFL 1.1）</summary><pre style="white-space:pre-wrap;font-size:11px">Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee) KleeOne-SemiBold.ttf: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
@@ -237,7 +291,7 @@ const $=id=>document.getElementById(id);
 const cv=$('cv'),pen=$('pen'),ctx=cv.getContext('2d'),pctx=pen.getContext('2d');
 const opt={red:true,num:true,grid:true};let rate=1,mode='watch';
 let cur=null,tl=[],T=0,playing=false,stopAt=null,last=0;
-let traced=[],strokesDrawn=[],curLine=null;
+let traced=[],strokesDrawn=[],curLine=null,hide=false,onDone=null;   // hide：書き取りで字の形を隠す、onDone：ドリルで書き終えたとき
 function css(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
 function build(){ // timeline in seconds
   tl=[];let t=LEAD;
@@ -253,9 +307,10 @@ function wipePoly(b,dir,L){ // region uu+vv<=L inside box b=[x,y,w,h]
   return out.map(([u,v])=>[R?x+u:x+w-u,D?y+v:y+h-v]);
 }
 function curStep(t){for(let i=0;i<tl.length;i++){const nx=i+1<tl.length?tl[i+1].a:tl[i].b+GAP;if(t>tl[i].a&&t<nx)return i}return -1}
-function drawBase(c,s){
+function drawBase(c,s,blank){
   c.save();c.setTransform(1,0,0,1,0,0);c.fillStyle='#fff';c.fillRect(0,0,cv.width,cv.height);c.restore();
   if(opt.grid){c.save();c.strokeStyle='#e7b9b0';c.lineWidth=2/s;c.setLineDash([10/s,10/s]);c.beginPath();c.moveTo(500,0);c.lineTo(500,1000);c.moveTo(0,500);c.lineTo(1000,500);c.stroke();c.restore()}
+  if(blank)return;   // 書き取り（見ないで書く）：字の形を出さない
   // outline of the whole character: stroke every part, then paint the inside white
   c.lineJoin='round';c.lineWidth=5.5;c.strokeStyle='#222';
   cur.s.forEach(st=>st.p.forEach(p=>c.stroke(p.path)));
@@ -271,7 +326,7 @@ function relax(ns){ // 番号の丸（半径21）が重ならないよう、表�
 function badge(c,i,col,bg){const [x,y]=cur.nn[i];c.beginPath();c.arc(x,y,21,0,7);c.fillStyle=bg||'#fff';c.fill();c.lineWidth=4;c.strokeStyle=col;c.stroke();
   c.fillStyle=col;c.font='700 26px "Zen Kaku Gothic New",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(i+1,x,y+1.5)}
 function draw(){
-  if(!cur)return;const s=cv.width/1000;ctx.setTransform(s,0,0,s,0,0);drawBase(ctx,s);
+  if(!cur)return;const s=cv.width/1000;ctx.setTransform(s,0,0,s,0,0);drawBase(ctx,s,hide&&mode==='trace');
   const RED='#d0302a',INK='#1d2320';
   if(mode==='watch'){
     const cs=opt.red?curStep(T):-1;
@@ -283,6 +338,7 @@ function draw(){
     }));
     if(opt.num)tl.forEach((st,i)=>{if(T>st.a)badge(ctx,i,i===cs?RED:'#4a524e')});
     $('now').textContent=Math.min(tl.filter(st=>T>st.a).length,cur.s.length);
+  }else if(hide){$('now').textContent=strokesDrawn.length;
   }else{
     const n=strokesDrawn.length;
     cur.s.forEach((st,i)=>{ctx.fillStyle=i<n?'#c9d1cc':i===n&&opt.red?'#f6c9c4':'#eef1ee';st.p.forEach(p=>ctx.fill(p.path))});
@@ -347,7 +403,7 @@ function setMode(m){mode=m;$('tabWatch').setAttribute('aria-selected',m==='watch
 $('tabWatch').onclick=()=>setMode('watch');$('tabTrace').onclick=()=>setMode('trace');
 $('undo').onclick=()=>{strokesDrawn.pop();$('done').hidden=true;draw()};
 $('clear').onclick=()=>{strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;misses=0;draw()};
-$('demo').onclick=()=>{setMode('watch');T=0;playing=true};
+$('demo').onclick=()=>{if(drill&&hide&&!drill.cur.done){$('dGiveUp').click();return}setMode('watch');T=0;playing=true};   // 書き取りの途中のお手本は「答えを見る」と同じ
 function pt(e){const r=pen.getBoundingClientRect();return[(e.clientX-r.left)/r.width*1000,(e.clientY-r.top)/r.height*1000]}
 pen.addEventListener('pointerdown',e=>{if(mode!=='trace'||strokesDrawn.length>=cur.s.length)return;pen.setPointerCapture(e.pointerId);curLine=[pt(e)];drawPen()});
 pen.addEventListener('pointermove',e=>{if(!curLine)return;curLine.push(pt(e));drawPen()});
@@ -387,7 +443,7 @@ function endLine(){if(!curLine)return;const l=curLine;curLine=null;
   let len=0;for(let i=1;i<l.length;i++)len+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);
   if(len>25){const why=judge(l,cur.s[strokesDrawn.length],len);
     if(why)showMiss(why);
-    else{$('miss').hidden=true;strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length){const d=$('done');d.classList.toggle('perfect',misses===0);d.textContent=misses===0?'パーフェクト！（まちがい0回）':'できた！（まちがい'+misses+'回）';d.hidden=false}}}
+    else{$('miss').hidden=true;strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length){const d=$('done');d.classList.toggle('perfect',misses===0);d.textContent=misses===0?'パーフェクト！（まちがい0回）':'できた！（まちがい'+misses+'回）';d.hidden=false;if(onDone)onDone(misses)}}}
   draw()}
 pen.addEventListener('pointerup',endLine);pen.addEventListener('pointercancel',endLine);
 const tog=(id,key)=>$(id).onclick=e=>{opt[key]=!opt[key];e.currentTarget.setAttribute('aria-pressed',opt[key]);draw();try{localStorage.setItem('hj-opt',JSON.stringify(opt))}catch(_){}};
@@ -407,5 +463,64 @@ const Q=(()=>{try{const u=new URLSearchParams(location.search);let k=u.get('k')|
 if(Q.k&&byK[Q.k])start=Q.k;
 load(byK[start]?start:'一');T=totalT()+0.001;showGrade(gradeOf(cur.k));
 if(Q.k){if(byK[Q.k]){$('find').value=Q.k;findChar();if(Q.m==='trace')setMode('trace');else{T=0;playing=true}}else{$('find').value=Q.k;findChar()}}
+// ===== コースと漢検ドリル（2026-12-18 上野先生指示） =====
+let course='hitsujun';
+const SOON={chinese:['中国語から（準備中）','簡体字・繁体字から日本の常用漢字を覚えるコースです。字形のちがい、書き取り、JLPTの級（非公式の目安）を入れる予定です。'],
+            zero:['漢字ゼロから（準備中）','漢字をはじめて学ぶ人のコースです。画の書き方、部首、やさしい字から順に学び、JLPTの級（非公式の目安）を入れる予定です。']};
+function setCourse(c){course=c;document.querySelectorAll('#courses button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c===c));
+  $('idx').hidden=c!=='hitsujun';$('drill').hidden=c!=='kanken';$('soon').hidden=!SOON[c];$('modeTabs').hidden=c!=='hitsujun';
+  if(SOON[c]){$('soonT').textContent=SOON[c][0];$('soonP').textContent=SOON[c][1]}
+  if(c!=='kanken'){endDrill()}else drillHome();
+  try{localStorage.setItem('hj-course',c)}catch(e){}}
+document.querySelectorAll('#courses button').forEach(b=>b.onclick=()=>setCourse(b.dataset.c));
+const LV=Object.keys(KANKEN_G);let dLv='10級',dKind='read',dN=10,drill=null;
+const isKata=s=>/^[ァ-ヶー]+$/.test(s);
+const rdOf=k=>(YOMI[k]||[]).filter(r=>!r[2]).map(r=>r[0]);   // 特別な読み（点線）は問題にしない
+$('dLevels').innerHTML=LV.map(l=>'<button data-lv="'+l+'" aria-pressed="'+(l===dLv)+'">'+l+'<small> '+[...KANKEN_G[l]].length+'字</small></button>').join('');
+const press=(sel,attr,val)=>document.querySelectorAll(sel).forEach(x=>x.setAttribute('aria-pressed',x.getAttribute(attr)===String(val)));
+document.querySelectorAll('[data-lv]').forEach(b=>b.onclick=()=>{dLv=b.dataset.lv;press('[data-lv]','data-lv',dLv);drillNote()});
+document.querySelectorAll('[data-dk]').forEach(b=>b.onclick=()=>{dKind=b.dataset.dk;press('[data-dk]','data-dk',dKind);drillNote()});
+document.querySelectorAll('[data-dn]').forEach(b=>b.onclick=()=>{dN=+b.dataset.dn;press('[data-dn]','data-dn',dN)});
+function drillNote(){$('dNote').textContent=dKind==='read'?'字を見て、正しい読みを4つの中から選びます（音読みはカタカナ、訓読みはひらがな）。':'読みを見て、字の形を見ないで書きます。1画ずつ判定します。同じ読みの字が多いときは、画数も手がかりにしてください。'}
+function drillHome(){$('dHome').hidden=false;$('dQ').hidden=true;$('dEnd').hidden=true;hide=false;onDone=null;$('yomi').hidden=false;drillNote()}
+function endDrill(){drill=null;hide=false;onDone=null;$('yomi').hidden=false;if(cur)setMode('watch')}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function makeQ(){const pool=shuffle([...KANKEN_G[dLv]].filter(k=>byK[k]&&rdOf(k).length));
+  drill={items:pool.slice(0,dN),i:0,res:[]};$('dHome').hidden=true;$('dEnd').hidden=true;$('dQ').hidden=false;askQ()}
+function readChoices(k){const mine=rdOf(k),ans=mine[Math.floor(Math.random()*mine.length)],kata=isKata(ans);
+  // まちがいの選択肢：同じ級（足りなければ全体）の字の、同じ種類（音・訓）の読みで、この字の読みでないもの
+  const from=[...KANKEN_G[dLv]].concat(Object.keys(YOMI));const seen=new Set((YOMI[k]||[]).map(r=>r[0])),out=[];   // 特別な読みも含め、この字の読みは選択肢に出さない
+  for(const c of shuffle(from.slice(0,[...KANKEN_G[dLv]].length)).concat(from)){for(const r of rdOf(c)){if(isKata(r)===kata&&!seen.has(r)){seen.add(r);out.push(r)}}if(out.length>=12)break}
+  return{ans,choices:shuffle([ans,...shuffle(out).slice(0,3)])}}
+function askQ(){const k=drill.items[drill.i];$('dProg').textContent=dLv+'・'+(dKind==='read'?'読み':'書き取り')+'　'+(drill.i+1)+' / '+drill.items.length+'問';
+  $('dFb').innerHTML='';$('dNext').hidden=true;$('yomi').hidden=true;load(k);
+  if(dKind==='read'){hide=false;setMode('watch');T=totalT()+0.001;draw();$('dWriteCtl').hidden=true;
+    const q=readChoices(k);drill.cur={k,ans:q.ans};$('dAsk').textContent='この字の読みは？';
+    $('dChoices').hidden=false;$('dChoices').innerHTML=q.choices.map(c=>'<button data-ch="'+c+'">'+c+'</button>').join('');
+    document.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>answerRead(b))}
+  else{$('dChoices').hidden=true;$('dWriteCtl').hidden=false;hide=true;setMode('trace');drill.cur={k};$('cur').textContent='？';   // 答えの字を見せない
+    const r=rdOf(k),on=r.filter(isKata),kun=r.filter(x=>!isKata(x));
+    $('dAsk').innerHTML='読みが <span class="yv">'+[...on,...kun].join('・')+'</span> の字を書きましょう（'+byK[k].s.length+'画）';
+    onDone=m=>finishWrite(true,m)}}
+function answerRead(b){if(drill.cur.done)return;drill.cur.done=true;const ok=b.dataset.ch===drill.cur.ans;
+  document.querySelectorAll('[data-ch]').forEach(x=>{if(x.dataset.ch===drill.cur.ans)x.classList.add('ok');else if(x===b)x.classList.add('ng')});
+  drill.res.push({k:drill.cur.k,ok});showAfter(ok,'')}
+function finishWrite(ok,m){if(drill.cur.done)return;drill.cur.done=true;onDone=null;hide=false;$('cur').textContent=drill.cur.k;draw();
+  drill.res.push({k:drill.cur.k,ok});showAfter(ok,ok?'（まちがい'+m+'回）':'')}
+$('dGiveUp').onclick=()=>{if(!drill||drill.cur.done)return;finishWrite(false,0);setMode('watch');T=0;playing=true};
+function showAfter(ok,extra){const k=drill.cur.k,r=(YOMI[k]||[]).map(x=>x[0]);
+  $('dFb').innerHTML=(ok?'<span class="o">○ 正解</span>':'<span class="x">× ざんねん</span>')+extra+'　「'+k+'」の読み：'+r.join('・');
+  $('yomi').hidden=false;showYomi(k);$('dNext').hidden=false;$('dNext').textContent=drill.i+1<drill.items.length?'つぎへ':'けっかを見る';$('dNext').focus()}
+$('dNext').onclick=()=>{drill.i++;if(drill.i<drill.items.length)askQ();else endQ()};
+$('dQuit').onclick=()=>{endDrill();drillHome()};
+function endQ(){const ok=drill.res.filter(r=>r.ok).length,ng=drill.res.filter(r=>!r.ok).map(r=>r.k);
+  $('dQ').hidden=true;$('dEnd').hidden=false;onDone=null;hide=false;
+  $('dEnd').innerHTML='<div class="dend"><div class="score">'+drill.res.length+'問中 '+ok+'問 正解</div>'+
+    (ng.length?'<p class="note">まちがえた字（押すと筆順れんしゅうで見られます）</p><div class="miss">'+ng.map(k=>'<button data-mk="'+k+'">'+k+'</button>').join('')+'</div>':'<p>全問正解です！</p>')+
+    '<div class="controls"><button class="primary" id="dAgain">もう一度</button><button id="dBack">級・問題をえらびなおす</button></div></div>';
+  document.querySelectorAll('[data-mk]').forEach(b=>b.onclick=()=>{setCourse('hitsujun');const k=b.dataset.mk,g=gradeOf(k);showGrade(g);load(k);T=0;playing=true});
+  $('dAgain').onclick=makeQ;$('dBack').onclick=drillHome}
+$('dStart').onclick=makeQ;
+try{const c=localStorage.getItem('hj-course');if(c&&c!=='hitsujun'&&!Q.k)setCourse(c)}catch(e){}
 new ResizeObserver(size).observe($('stage'));requestAnimationFrame(t=>{last=t;loop(t)});
 </script>
