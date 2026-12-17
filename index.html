@@ -27,6 +27,7 @@ header p{margin:4px 0 0;color:var(--muted);font-size:13px}
 .tabs button[aria-selected="true"]{background:var(--accent);color:var(--paper);border-color:var(--accent);font-weight:700}
 .stage{position:relative;aspect-ratio:1/1;width:100%;max-width:100%;background:#fff;border:2px solid var(--accent);border-radius:0 6px 6px 6px;overflow:hidden;touch-action:none}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#miss{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);background:var(--red,#d0302a);color:#fff;font-weight:700;padding:4px 14px;border-radius:999px;font-size:14px;white-space:nowrap;max-width:94%;overflow:hidden;text-overflow:ellipsis}
 #done{position:absolute;left:50%;top:12px;transform:translateX(-50%);background:var(--accent);color:#fff;font-weight:700;padding:4px 16px;border-radius:999px;font-size:15px}
 .meta{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .meta .big{font-family:var(--f-kanji);font-size:40px;line-height:1}
@@ -86,6 +87,7 @@ footer{font-size:12px;color:var(--muted);text-align:right}
         <canvas id="cv"></canvas>
         <canvas id="pen"></canvas>
         <div id="done" hidden>できた！</div>
+        <div id="miss" hidden role="status"></div>
       </div>
       <div class="meta">
         <span class="big" id="cur">一</span>
@@ -300,7 +302,7 @@ function loop(ts){
   last=ts;requestAnimationFrame(loop);
 }
 function load(k){
-  cur=byK[k];if(!cur)return;if(!cur.nn)cur.nn=relax(cur.s.map(st=>st.n));build();T=0;playing=false;stopAt=null;strokesDrawn=[];curLine=null;$('done').hidden=true;
+  cur=byK[k];if(!cur)return;if(!cur.nn)cur.nn=relax(cur.s.map(st=>st.n));build();T=0;playing=false;stopAt=null;strokesDrawn=[];curLine=null;$('done').hidden=true;$('miss').hidden=true;
   $('cur').textContent=k;$('total').textContent=cur.s.length;
   document.querySelectorAll('.grid button.on').forEach(b=>b.classList.remove('on'));
   const b=document.querySelector('[data-k="'+k+'"]');if(b)b.classList.add('on');
@@ -338,17 +340,52 @@ $('reset').onclick=()=>{playing=false;stopAt=null;T=0;draw()};
 $('step').onclick=()=>{let n=tl.filter(st=>T>=st.b).length;if(n>=tl.length){T=0;n=0}
   if(T<tl[n].a-0.05)T=tl[n].a-0.05;stopAt=tl[n].b+0.02;playing=true};
 function setMode(m){mode=m;$('tabWatch').setAttribute('aria-selected',m==='watch');$('tabTrace').setAttribute('aria-selected',m==='trace');
-  $('watchCtl').hidden=m!=='watch';$('traceCtl').hidden=m!=='trace';playing=false;strokesDrawn=[];$('done').hidden=true;if(m==='watch')T=totalT()+0.001;draw()}
+  $('watchCtl').hidden=m!=='watch';$('traceCtl').hidden=m!=='trace';playing=false;strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;if(m==='watch')T=totalT()+0.001;draw()}
 $('tabWatch').onclick=()=>setMode('watch');$('tabTrace').onclick=()=>setMode('trace');
 $('undo').onclick=()=>{strokesDrawn.pop();$('done').hidden=true;draw()};
-$('clear').onclick=()=>{strokesDrawn=[];$('done').hidden=true;draw()};
+$('clear').onclick=()=>{strokesDrawn=[];$('done').hidden=true;$('miss').hidden=true;draw()};
 $('demo').onclick=()=>{setMode('watch');T=0;playing=true};
 function pt(e){const r=pen.getBoundingClientRect();return[(e.clientX-r.left)/r.width*1000,(e.clientY-r.top)/r.height*1000]}
 pen.addEventListener('pointerdown',e=>{if(mode!=='trace'||strokesDrawn.length>=cur.s.length)return;pen.setPointerCapture(e.pointerId);curLine=[pt(e)];drawPen()});
 pen.addEventListener('pointermove',e=>{if(!curLine)return;curLine.push(pt(e));drawPen()});
+// なぞるの判定（2026-12-18 上野先生指示）：
+//  ①場所：書いた線の8割以上が、今なぞる画の上（少しはみ出してもよい）にある
+//  ②書き始め：書き始めの点が、その画の最初の部分の上の、書き始めの側（前半）にある
+//  ③向き：書き始めの部分の向きが、その画の向きと逆でない
+//  （ほかに、ちょんと触れただけで通らないよう、線の長さがその画の大きさの4割以上）
+const JUDGE={cover:0.8,tol:30,minLen:0.4};
+const jctx=document.createElement('canvas').getContext('2d');
+const dirVec=d=>{const x=d.includes('Right')?1:-1,y=d.startsWith('down')?1:-1;return[x/Math.SQRT2,y/Math.SQRT2]};
+function figPts(p){if(!p.pts){const n=p.d.match(/-?\d+(\.\d+)?/g).map(Number),a=[];for(let i=0;i+1<n.length;i+=2)a.push([n[i],n[i+1]]);p.pts=a}return p.pts}
+function onFig(p,x,y){jctx.lineWidth=JUDGE.tol*2;return jctx.isPointInPath(p.path,x,y)||jctx.isPointInStroke(p.path,x,y)}
+function resample(l,step){const out=[l[0]];let acc=0;for(let i=1;i<l.length;i++){const [x0,y0]=l[i-1],[x1,y1]=l[i],d=Math.hypot(x1-x0,y1-y0);
+  if(!d)continue;let t=step-acc;while(t<=d){out.push([x0+(x1-x0)*t/d,y0+(y1-y0)*t/d]);t+=step}acc=(acc+d)%step}return out}
+function judge(l,st,len){
+  const pts=resample(l,8),f0=st.p[0];
+  // ①場所
+  const on=pts.filter(([x,y])=>st.p.some(p=>onFig(p,x,y))).length;
+  if(on/pts.length<JUDGE.cover)return'place';
+  // 長さ（その画の大きさの4割以上）
+  const size=st.p.reduce((a,p)=>{const q=figPts(p),xs=q.map(v=>v[0]),ys=q.map(v=>v[1]);return a+Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys))},0);
+  if(len<size*JUDGE.minLen)return'short';
+  // ②書き始め：書き始めの点を、最初の図形の向きに沿って測ったとき、前半にある
+  const v=dirVec(f0.dir),pr=([x,y])=>x*v[0]+y*v[1],q=figPts(f0).map(pr),lo=Math.min(...q),hi=Math.max(...q);
+  if(!onFig(f0,l[0][0],l[0][1])||pr(l[0])>lo+(hi-lo)*0.5)return'start';   // 書き始めの点が最初の図形の上にあり、その前半
+  // ③向き：書き始めから（線の長さの3割、ただし最初の図形の大きさまで）の向き
+  let acc=0,e=l[l.length-1];const lim=Math.min(len*0.3,hi-lo);
+  for(let i=1;i<l.length;i++){acc+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);if(acc>=lim){e=l[i];break}}
+  if((e[0]-l[0][0])*v[0]+(e[1]-l[0][1])*v[1]<=0)return'dir';
+  return'';
+}
+const MISS={place:'線が字からはずれています',short:'もう少し長く書きましょう',start:'書きはじめの場所がちがいます',dir:'書く向きが反対です'};
+let missTimer=0;
+function showMiss(why){const el=$('miss');el.textContent='もう一度：'+(strokesDrawn.length+1)+'画目（'+MISS[why]+'）';el.hidden=false;clearTimeout(missTimer);missTimer=setTimeout(()=>el.hidden=true,2200)}
 function endLine(){if(!curLine)return;const l=curLine;curLine=null;
   let len=0;for(let i=1;i<l.length;i++)len+=Math.hypot(l[i][0]-l[i-1][0],l[i][1]-l[i-1][1]);
-  if(len>25){strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length)$('done').hidden=false}draw()}
+  if(len>25){const why=judge(l,cur.s[strokesDrawn.length],len);
+    if(why)showMiss(why);
+    else{$('miss').hidden=true;strokesDrawn.push(l);if(strokesDrawn.length===cur.s.length)$('done').hidden=false}}
+  draw()}
 pen.addEventListener('pointerup',endLine);pen.addEventListener('pointercancel',endLine);
 const tog=(id,key)=>$(id).onclick=e=>{opt[key]=!opt[key];e.currentTarget.setAttribute('aria-pressed',opt[key]);draw();try{localStorage.setItem('hj-opt',JSON.stringify(opt))}catch(_){}};
 tog('optRed','red');tog('optNum','num');tog('optGrid','grid');
