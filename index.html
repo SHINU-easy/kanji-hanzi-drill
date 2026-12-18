@@ -86,7 +86,11 @@ footer{font-size:12px;color:var(--muted);text-align:right}
 .dlv button small,.opts button small{display:block;font-size:10px;color:var(--muted)}
 .dask .cn{font-family:var(--f-kanji);font-size:44px;color:var(--accent);margin:0 .1em}
 .dask .sub{display:block;font-size:13px;font-weight:400;color:var(--muted)}
-.qonly .player{display:none}   /* 日本の字を選ぶ問題：答えるまで筆順ボードを隠す */
+.qonly .player{display:none}
+.pr{border-top:1px solid var(--line);padding-top:10px}
+.pr summary{cursor:pointer;font-weight:700;font-size:14px}
+.pr summary small{font-weight:400;color:var(--muted);margin-left:.5em}
+.pr>*+*{margin-top:8px}   /* 日本の字を選ぶ問題：答えるまで筆順ボードを隠す */
 .dchoices.k button{font-family:var(--f-kanji);font-size:40px;min-height:76px}
 .dprog{margin:0;color:var(--muted);font-size:13px}
 .dask{margin:0;font-size:20px;font-weight:700}
@@ -174,6 +178,16 @@ footer{font-size:12px;color:var(--muted);text-align:right}
           <button data-dn="5" aria-pressed="false">5問</button><button data-dn="10" aria-pressed="true">10問</button><button data-dn="20" aria-pressed="false">20問</button></div>
         <div class="controls"><button class="primary" id="dStart">はじめる</button></div>
         <p class="note" id="dNote"></p>
+        <details class="pr" id="prBox"><summary>印刷用プリントを作る<small lang="zh-CN">打印练习纸</small></summary>
+          <div class="opts" role="group" aria-label="プリントの種類"><span>種類</span>
+            <button data-pk="order" aria-pressed="true">書き順練習（1画ずつ増やす）</button>
+            <button data-pk="test" aria-pressed="false">書き取りテスト（答えつき）</button></div>
+          <div class="opts" role="group" aria-label="練習の枠" id="prGuideRow"><span>枠</span>
+            <button data-pg="0" aria-pressed="true">空の枠</button><button data-pg="1" aria-pressed="false">うすい字をなぞる</button></div>
+          <div class="find"><input id="prChars" type="text" autocomplete="off" placeholder="字を入れて選ぶ（空なら上の級・数から）例：東発楽" aria-label="プリントにする字"></div>
+          <div class="controls"><button class="primary" id="prMake">プリントを開く</button></div>
+          <p class="note">開いたページで印刷します（A4たて）。字は上の級・数（5・10・20問）の条件で、表の順に選びます。字を入れたときは、その字だけにします（常用漢字のみ）。</p>
+        </details>
       </div>
       <div id="dQ" hidden>
         <p class="dprog" id="dProg"></p>
@@ -589,6 +603,49 @@ function endQ(){const ok=drill.res.filter(r=>r.ok).length,ng=drill.res.filter(r=
   document.querySelectorAll('[data-mk]').forEach(b=>b.onclick=()=>{setCourse('hitsujun');const k=b.dataset.mk,g=gradeOf(k);showGrade(g);load(k);T=0;playing=true});
   $('dAgain').onclick=makeQ;$('dBack').onclick=drillHome}
 $('dStart').onclick=makeQ;
+// ===== 印刷用プリント（2026-12-18 上野先生指示。見本：上野「簡体字書き順練習」プリント、Chinese Station 2014） =====
+let prKind='order',prGuide=0;
+document.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>{prKind=b.dataset.pk;press('[data-pk]','data-pk',prKind);$('prGuideRow').hidden=prKind!=='order'});
+document.querySelectorAll('[data-pg]').forEach(b=>b.onclick=()=>{prGuide=+b.dataset.pg;press('[data-pg]','data-pg',prGuide)});
+const MARU='①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳㉑㉒㉓㉔㉕㉖㉗㉘㉙㉚㉛㉜㉝㉞㉟㊱㊲㊳㊴㊵㊶㊷㊸㊹㊺㊻㊼㊽㊾㊿';
+const maru=i=>MARU[i]||('('+(i+1)+')');
+const GRIDSVG='<path d="M500 0V1000M0 500H1000" stroke="#c9a" stroke-width="6" stroke-dasharray="22 18" fill="none"/><path d="M0 0L1000 1000M1000 0L0 1000" stroke="#d8c8c0" stroke-width="4" stroke-dasharray="14 22" fill="none"/>';
+function boxSvg(k,upto,opt){const c=byK[k];let h='<svg viewBox="0 0 1000 1000" class="bx"><rect x="0" y="0" width="1000" height="1000" fill="#fff"/>'+GRIDSVG;
+  c.s.forEach((st,i)=>{if(i<upto)h+=st.p.map(p=>'<path d="'+p.d+'" fill="'+(opt.light?'#c8c8c8':'#222')+'"/>').join('')});
+  if(opt.num){const nn=relax(c.s.map(st=>st.n));nn.forEach((q,i)=>{h+='<circle cx="'+q[0]+'" cy="'+q[1]+'" r="34" fill="#fff" stroke="#c0392b" stroke-width="5"/><text x="'+q[0]+'" y="'+(q[1]+16)+'" font-size="46" text-anchor="middle" fill="#c0392b" font-family="sans-serif">'+(i+1)+'</text>'})}
+  return h+'<rect x="3" y="3" width="994" height="994" fill="none" stroke="#333" stroke-width="'+(opt.thick?14:6)+'"/></svg>'}
+function prChars(){const typed=[...($('prChars').value||'')].map(c=>ALT[c]||c).filter(c=>byK[c]);if(typed.length)return[...new Set(typed)];
+  const pool=curPool(),ord=[...ORDER];return pool.sort((a,b)=>ord.indexOf(a)-ord.indexOf(b)).slice(0,dN)}
+function prHead(title,lead,leadZh){return '<header><h1>'+title+'</h1><div class="nm">提出日：　　月　　日（　　）　　　組　　　番　氏名<span class="ln"></span></div></header><p class="lead">'+lead+(leadZh?'<br><span lang="zh-CN">'+leadZh+'</span>':'')+'</p>'}
+function prLabel(k,i){if(course==='chinese'){const p=prim(k);const b=p?(dBase==='simp'?p.s:(p.t||p.s)):'';return maru(i)+' <span class="cn" lang="'+(dBase==='simp'?'zh-CN':'zh-TW')+'">'+esc2(b)+'</span> → 日本の字'}
+  return maru(i)+' '+k+(KANKEN[k]?'<small>（漢検'+KANKEN[k]+'）</small>':'')}
+function prOrder(chs){let h=prHead(course==='chinese'?'日本の漢字　書き順練習':'漢字　書き順練習',
+    '見本（番号つき）を見て、右の枠に1画ずつ増やしながら書きましょう。',course==='chinese'?'看左边的范字（有笔顺号码），在右边的格子里一画一画地增加着写。':'');
+  chs.forEach((k,i)=>{const n=byK[k].s.length;let cells='';
+    for(let j=1;j<=n;j++)cells+='<div class="cell"><div class="lab">'+(j===n?'全'+n+'画':'～'+j+'画')+'</div>'+boxSvg(k,prGuide?j:0,{light:true,thick:j===n})+'</div>';
+    h+='<section class="item"><div class="mdl"><div class="lab2">'+prLabel(k,i)+'</div>'+boxSvg(k,n,{num:true,thick:true})+'</div><div class="cells">'+cells+'</div></section>'});
+  return h}
+function prTest(chs){const items=chs.map(k=>{if(course==='chinese'){const p=prim(k),b=p?(dBase==='simp'?p.s:(p.t||p.s)):'';return{k,q:'<span class="cn" lang="'+(dBase==='simp'?'zh-CN':'zh-TW')+'">'+esc2(b)+'</span>',a:k}}
+    const it=reiPick(k,true);if(it)return{k,q:esc2(it.head)+'<span class="slot">'+esc2(it.part)+'</span>'+esc2(it.tail),a:k,w:it.word};
+    const r=rdOf(k);return{k,q:'<span class="slot">'+esc2(r.join('・'))+'</span>（'+byK[k].s.length+'画）',a:k}});
+  const lead=course==='chinese'?'中国の字を、日本の字で書きましょう。':'枠の中の読みの漢字を、右の枠に書きましょう。';
+  const sheet=(ans)=>items.map((x,i)=>'<div class="tq"><span class="no">'+(i+1)+'</span><span class="tw">'+x.q+'</span><span class="ab">'+(ans?'<b>'+x.a+'</b>':'')+'</span>'+(ans&&x.w?'<span class="aw">'+esc2(x.w)+'</span>':'')+'</div>').join('');
+  return prHead(course==='chinese'?'日本の漢字　書き取りテスト':'漢字　書き取りテスト',lead,course==='chinese'?'把中文的字用日本的写法写出来。':'')+'<div class="tg">'+sheet(false)+'</div>'+
+    '<div class="pb"></div><h2 class="ans">答え</h2><div class="tg">'+sheet(true)+'</div>'}
+const PRCSS='@page{size:A4 portrait;margin:12mm}body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;color:#222;margin:0}'+
+  'header{display:flex;align-items:flex-end;gap:12px;border-bottom:2px solid #222;padding-bottom:4px}h1{font-size:20px;letter-spacing:.3em;margin:0;white-space:nowrap}.nm{font-size:12px;margin-left:auto;white-space:nowrap}.nm .ln{display:inline-block;width:46mm;border-bottom:1px solid #222;margin-left:4px}'+
+  '.lead{font-size:12px;margin:6px 0 8px}.item{display:flex;gap:6mm;align-items:flex-start;padding:3mm 0;border-bottom:1px dotted #bbb;break-inside:avoid}'+
+  '.mdl{flex:none;width:28mm}.mdl .bx{width:28mm;height:28mm}.lab2{font-size:13px;font-weight:700;margin-bottom:2px;white-space:nowrap}.lab2 small{font-weight:400;font-size:10px}.cn{font-size:18px}'+
+  '.cells{display:flex;flex-wrap:wrap;gap:2mm 3mm}.cell{width:17mm}.cell .bx{width:17mm;height:17mm;display:block}.lab{font-size:9px;text-align:center;font-weight:700}'+
+  '.tg{display:grid;grid-template-columns:1fr 1fr;gap:4mm 10mm}.tq{display:flex;align-items:center;gap:3mm;break-inside:avoid;min-height:20mm}.no{font-size:12px;width:6mm;text-align:right}.tw{font-size:20px;flex:1}'+
+  '.tw .slot{display:inline-block;border:1.5px solid #222;padding:0 3px;font-size:12px;vertical-align:4px;margin:0 2px}.ab{flex:none;width:18mm;height:18mm;border:1.5px solid #222;display:flex;align-items:center;justify-content:center;font-size:40px;color:#c0392b}'+
+  '.aw{font-size:11px;color:#c0392b}.pb{break-after:page}h2.ans{font-size:16px;border-bottom:2px solid #c0392b;color:#c0392b}footer{font-size:9px;color:#888;margin-top:6mm}'+
+  '.bar{position:sticky;top:0;background:#eef5f0;padding:8px;font-size:14px;display:flex;gap:8px}@media print{.bar{display:none}}';
+$('prMake').onclick=()=>{const chs=prChars();if(!chs.length){$('dNote').textContent='プリントにする字がありません。';return}
+  const body=prKind==='order'?prOrder(chs):prTest(chs);
+  const html='<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><title>漢字プリント</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+PRCSS+'</style><body><div class="bar"><button onclick="print()">印刷する</button><span>A4たてで印刷します</span></div>'+body+'<footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/'+(course==='chinese'?'　JLPTの級は非公式の目安。':'')+'</footer></body></html>';
+  const w=window.open('','_blank');if(!w){$('dNote').textContent='新しいページを開けませんでした（ポップアップを許可してください）。';return}
+  w.document.open();w.document.write(html);w.document.close()};
 buildSetup();try{const c=localStorage.getItem('hj-course');if(c&&c!=='hitsujun'&&!Q.k)setCourse(c)}catch(e){}
 new ResizeObserver(size).observe($('stage'));requestAnimationFrame(t=>{last=t;loop(t)});
 </script>
