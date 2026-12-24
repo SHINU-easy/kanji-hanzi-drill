@@ -111,7 +111,7 @@
 姉|older sister|女 市|お姉さん,おねえさん,older sister;姉,あね,my older sister
 妹|younger sister|女 未|妹,いもうと,younger sister;姉妹,しまい,sisters
 親|parent; close|立 木 見|親,おや,parent;親切,しんせつ,kind
-族|tribe; family|方 矢|家族,かぞく,family;水族館,すいぞくかん,aquarium
+族|tribe; family||家族,かぞく,family;水族館,すいぞくかん,aquarium
 私|I; private|禾 ム|私,わたし,I; me;私立,しりつ,private (school etc.)
 家|house; home|宀 豕|家,いえ,house;家庭,かてい,home; household
 == どうぶつ｜Animals
@@ -260,7 +260,7 @@
 有|have; exist|ナ 月|有料,ゆうりょう,not free (you pay);有名,ゆうめい,famous
 不|not||不便,ふべん,inconvenient;不安,ふあん,anxiety
 特|special|牛 寺|特に,とくに,especially;特急,とっきゅう,limited express
-別|separate|另 刂|別れる,わかれる,to part;特別,とくべつ,special
+別|separate||別れる,わかれる,to part;特別,とくべつ,special
 死|death|歹 匕|死ぬ,しぬ,to die;必死,ひっし,desperate
 度|degree; times||温度,おんど,temperature;今度,こんど,next time
 == おんがくとえいが｜Music and movies
@@ -300,7 +300,6 @@
 糸|いと・いとへん|thread
 灬|れんが・れっか（火）|fire
 ネ|しめすへん|god; altar
-刂|りっとう（刀）|knife
 攵|ぼくづくり・のぶん|to act; to hit
 廴|えんにょう|to stretch
 匚|はこがまえ|box
