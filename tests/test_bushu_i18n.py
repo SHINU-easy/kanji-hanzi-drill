@@ -2,10 +2,10 @@
 import json,pathlib,re
 from playwright.sync_api import sync_playwright
 R=pathlib.Path(__file__).resolve().parent.parent;U=(R/'index.html').as_uri()
-LG=['zh-Hans','zh-Hant','ne','my','bn','ru'];S=json.loads((R/'data/i18n/src.json').read_text(encoding='utf-8'))
+LG=['zh-Hans','zh-Hant','ne','my','bn','ru','pt','tl','vi','es'];S=json.loads((R/'data/i18n/src.json').read_text(encoding='utf-8'))
 ph=lambda t:sorted(re.findall(r'\{[^}]*\}',t))
 for k,v in S.items():
-    assert len(v)==6 and all(x and x.strip() for x in v),k
+    assert len(v)==len(LG) and all(x and x.strip() for x in v),k
     assert all(ph(x)==ph(k) for x in v),('記号がちがう',k,v)
 Q='''()=>{let bad=[],n=0;for(let i=0;i<10;i++)for(const t of 'nmf')for(let z=0;z<4;z++){bStart(i,t);while(bq){const b=[...document.querySelectorAll('[data-ba]')],o=b.map(x=>x.dataset.ba),s=b.map(x=>x.textContent);n++;if(o.length!==4||new Set(o).size!==4||new Set(s).size!==4&&t!=='f'||!o.includes(bq.ans))bad.push([i,t,bq.items[bq.n].id,s.join('/')]);b.find(x=>x.dataset.ba===bq.ans).click();$('bGo').click()}}return [n,bad.slice(0,5)]}'''
 M='''async()=>{let bad=[],n=0;const w=()=>new Promise(r=>setTimeout(r,0));for(let i=0;i<ZL.length;i++){zStart(i,'m');while(zq){await w();const b=[...document.querySelectorAll('[data-za]')],s=b.map(x=>x.textContent);n++;if(b.length!==4||new Set(s).size!==4)bad.push([i,zq.items[zq.n].k,s.join('/')]);b.find(x=>x.dataset.za===zq.ans).click();$('zGo').click()}}return [n,bad.slice(0,5)]}'''

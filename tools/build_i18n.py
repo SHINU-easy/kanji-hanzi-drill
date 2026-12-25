@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """多言語の表示。data/ui-en.txt（画面の日本語→英語）を index.html の UIJ・UIR に入れ、
-data/i18n/src.json（英語→7言語。DeepLで訳し、確かめたもの）から data/i18n/<言語>.js を作る。
+data/i18n/src.json（英語→10言語。並びは LG の順。DeepLで訳し、確かめたもの）から data/i18n/<言語>.js を作る。
 python3 tools/build_i18n.py … 作る。足りない英語の文があれば /tmp/i18n_need.json に書き出す"""
 import json,re,pathlib
 R=pathlib.Path(__file__).resolve().parent.parent;H=R/'index.html';s=H.read_text(encoding='utf-8')
-LG=['zh-Hans','zh-Hant','ne','my','bn','ru']
+LG=['zh-Hans','zh-Hant','ne','my','bn','ru','pt','tl','vi','es']
 J={};RU=[]
 for l in (R/'data/ui-en.txt').read_text(encoding='utf-8').splitlines():
     if not l or l[0]=='#':continue
