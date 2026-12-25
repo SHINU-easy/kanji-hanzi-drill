@@ -110,7 +110,7 @@ footer{font-size:12px;color:var(--muted);text-align:right}
 .hpy{font-size:24px}.hpy b{font-size:44px;font-weight:400;line-height:1.1}.hpy span{font-family:var(--f-ui);color:var(--accent);font-weight:700}
 .hb{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:0 5px;margin:0 2px 2px 0;font-size:14px}
 .hj{font-family:var(--f-kanji);font-size:20px;min-height:36px;padding:0 12px;border-radius:8px}
-.hws{display:grid;gap:2px;font-size:14px;border-top:1px solid var(--line);padding-top:6px}
+.hws small.keepja{color:var(--muted)}.hws{display:grid;gap:2px;font-size:14px;border-top:1px solid var(--line);padding-top:6px}
 /* 漢字ゼロから（2026-12-25 上野先生指示） */
 .zhome .main{grid-template-columns:minmax(0,1fr)}.zhome .player{display:none}
 .zero-on .opts[aria-label="はやさ"] span{white-space:nowrap}
@@ -262,7 +262,7 @@ html[data-ui]:not([data-ui=ja]) h1{font-family:var(--f-ui)}
     <section class="drill zc" id="bushu" aria-label="部首" hidden></section>
     <section class="drill zc" id="zero" aria-label="漢字ゼロから" hidden></section>
   </div>
-  <footer>© 上野振宇<br><small>「簡体字の筆順」「繁体字の筆順」の字形は、Arphic PL KaitiM GB / Big5（Copyright © 1999 Arphic Technology Co., Ltd.）をもとにした AnimCJK（FM&amp;SH）と Make Me a Hanzi／hanzi-writer-data のデータを変更したものです（画の順を《通用规范汉字笔顺规范》GF 0023-2020 に合わせ、足りない948字は部品から組み立てました。繁体字は画の順と向きを台湾の教育部の標準に合わせ、845字を部品から組み立てました）。この部分（data/zh・data/tw）は Arphic Public License にしたがいます（<a href="ARPHICPL.TXT">ARPHICPL.TXT</a>）。<br>「部首」の部品と画の記録は AnimCJK（FM&amp;SH、LGPL v3 以降、<a href="licenses/LGPL.txt">LGPL.txt</a>）の dictionaryJa をもとにし、部首は KANJIDIC2（EDRDG、CC BY-SA 4.0）と照合しました。各言語の表示は DeepL で訳し、Claudeが直したものです（母語話者の確認はまだです）。<br>「漢字ゼロから」の語・英語の意味・部品の説明は、上野振宇がClaudeと作りました。書き順のきまりは『筆順指導の手びき』（文部省、1958年）の原則をやさしく言いかえたものです。<br>漢検ドリルの例の語は「常用漢字表」（平成22年11月30日内閣告示第2号）の本表の「例」から取りました。<br>「中国語から」の簡体字・繁體字の対応は「漢字の日中ちがい図鑑」のデータ（《通用规范汉字表》附件1、Unicode Unihan Database〔Unicode License v3〕、OpenCC〔Apache License 2.0〕など。ライセンス文はリポジトリの LICENSE-Unicode.txt・LICENSE-OpenCC-Apache-2.0.txt・NOTICE-OpenCC.txt）から。JLPTの級は非公式の目安で、Jonathan Waller「JLPT Resources」（tanos.co.uk）の漢字リスト（CC BY）にもとづきます。日本語能力試験の公式の漢字リストではありません。<br>小学4年の都道府県名の20字（茨・媛・岡・潟・岐・熊・香・佐・埼・崎・滋・鹿・縄・井・沖・栃・奈・梨・阪・阜）と中学校の漢字の字形は、フォント Klee One（Copyright 2020 The Klee Project Authors）の字形を画ごとに分けたもので、この部分は SIL Open Font License 1.1 にしたがいます。<details><summary>ライセンス全文（SIL OFL 1.1）</summary><pre style="white-space:pre-wrap;font-size:11px">Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee) KleeOne-SemiBold.ttf: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+  <footer>© 上野振宇　<a href="qr.html">「漢字ゼロから」言語別QRコード（A4・1枚）</a><br><small>「簡体字の筆順」「繁体字の筆順」の字形は、Arphic PL KaitiM GB / Big5（Copyright © 1999 Arphic Technology Co., Ltd.）をもとにした AnimCJK（FM&amp;SH）と Make Me a Hanzi／hanzi-writer-data のデータを変更したものです（画の順を《通用规范汉字笔顺规范》GF 0023-2020 に合わせ、足りない948字は部品から組み立てました。繁体字は画の順と向きを台湾の教育部の標準に合わせ、845字を部品から組み立てました）。この部分（data/zh・data/tw）は Arphic Public License にしたがいます（<a href="ARPHICPL.TXT">ARPHICPL.TXT</a>）。<br>「部首」の部品と画の記録は AnimCJK（FM&amp;SH、LGPL v3 以降、<a href="licenses/LGPL.txt">LGPL.txt</a>）の dictionaryJa をもとにし、部首は KANJIDIC2（EDRDG、CC BY-SA 4.0）と照合しました。各言語の表示は DeepL で訳し、Claudeが直したものです（母語話者の確認はまだです）。<br>「漢字ゼロから」の語・英語の意味・部品の説明は、上野振宇がClaudeと作りました。書き順のきまりは『筆順指導の手びき』（文部省、1958年）の原則をやさしく言いかえたものです。<br>漢検ドリルの例の語は「常用漢字表」（平成22年11月30日内閣告示第2号）の本表の「例」から取りました。<br>「中国語から」の簡体字・繁體字の対応は「漢字の日中ちがい図鑑」のデータ（《通用规范汉字表》附件1、Unicode Unihan Database〔Unicode License v3〕、OpenCC〔Apache License 2.0〕など。ライセンス文はリポジトリの LICENSE-Unicode.txt・LICENSE-OpenCC-Apache-2.0.txt・NOTICE-OpenCC.txt）から。JLPTの級は非公式の目安で、Jonathan Waller「JLPT Resources」（tanos.co.uk）の漢字リスト（CC BY）にもとづきます。日本語能力試験の公式の漢字リストではありません。<br>小学4年の都道府県名の20字（茨・媛・岡・潟・岐・熊・香・佐・埼・崎・滋・鹿・縄・井・沖・栃・奈・梨・阪・阜）と中学校の漢字の字形は、フォント Klee One（Copyright 2020 The Klee Project Authors）の字形を画ごとに分けたもので、この部分は SIL Open Font License 1.1 にしたがいます。<details><summary>ライセンス全文（SIL OFL 1.1）</summary><pre style="white-space:pre-wrap;font-size:11px">Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee) KleeOne-SemiBold.ttf: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -722,13 +722,13 @@ function openPrint(body,foot,fail,win){const html='<!DOCTYPE html><html lang="ja
 // ===== 簡体字の筆順（《通用规范汉字表》8105字、大陸の標準）と、繁体字の筆順（4809字、台湾の標準）（2026-12-25 上野先生指示） =====
 // データは data/zh/（簡体字）と data/tw/（繁体字）。index.js＝字の一覧、00.js〜＝100字ずつの字形。コースを開いたときに、要る分だけ読む
 const HSET={
-  hans:{dir:'data/zh/',I:()=>ZHI,D:()=>ZHD,F:c=>ZHF[c]||'',A:()=>'',lang:'zh-CN',save:'hj-hans',first:'汉',on:'1',name:'簡体字',
+  hans:{dir:'data/zh/',en:'zh',I:()=>ZHI,D:()=>ZHD,F:c=>ZHF[c]||'',A:()=>'',lang:'zh-CN',save:'hj-hans',first:'汉',on:'1',name:'簡体字',
     L:[['1','HSK1级'],['2','HSK2级'],['3','HSK3级'],['4','HSK4级'],['5','HSK5级'],['6','HSK6级'],['7','HSK7–9级'],['A','一级字（HSKにない字）'],['B','二级字'],['C','三级字']],
     g:(x,i)=>x[5]?String(x[5]):i<3500?'A':i<6500?'B':'C',
     o:x=>({k:x[0],py:x[1],zy:'',n:x[2].length,ord:x[2],other:x[3],jp:x[4],hs:x[5],diff:ZHX[x[0]]||0,comp:x[6],w:x[7]}),
     none:'は《通用规范汉字表》にない字です',ph:'字・拼音でさがす（例：书、書、shu）',al:'簡体字をさがす',ex:'東发乐',tab:'級',
     note:'字と級：《通用规范汉字表》（2013年）の8105字。HSKの級は、2025年版の語にその字が初めて出る級です。順番：《通用规范汉字笔顺规范》（GF 0023-2020）。'},
-  hant:{dir:'data/tw/',I:()=>TWI,D:()=>TWD,F:c=>TWF[c]||'',A:c=>TWA[c]||'',lang:'zh-TW',save:'hj-hant',first:'漢',on:'a',name:'繁体字',
+  hant:{dir:'data/tw/',en:'tw',I:()=>TWI,D:()=>TWD,F:c=>TWF[c]||'',A:c=>TWA[c]||'',lang:'zh-TW',save:'hj-hant',first:'漢',on:'a',name:'繁体字',
     L:[['a','1–5画'],['b','6–8画'],['c','9–10画'],['d','11–12画'],['e','13–14画'],['f','15–17画'],['g','18画〜']],
     g:x=>x[3]<6?'a':x[3]<9?'b':x[3]<11?'c':x[3]<13?'d':x[3]<15?'e':x[3]<18?'f':'g',
     o:x=>({k:x[0],py:x[1],zy:x[2],n:x[3],ord:'',other:x[4],jp:x[5],hs:0,diff:x[6],comp:x[7],w:x[8]}),
@@ -738,6 +738,9 @@ let hM='hans',hDiff=false,hCn=false,hPos=0,hK='',hTest=false;const hWait={},HSZ=
 Object.values(HSET).forEach(s=>{s.idx=null;s.cur=s.on});
 const hInfo=k=>hs().o(hs().I()[hs().idx[k]]);
 function addJs(src){return hWait[src]||(hWait[src]=new Promise((ok,ng)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=()=>{delete hWait[src];ng(new Error(src))};document.head.appendChild(s)}))}
+// 語の意味：日本語と中国語の表示では日本語、ほかの言語では英語（訳の表にある語は、その言語）と日本語
+const HEN={},hEnOn=()=>!['ja','zh-Hans','zh-Hant'].includes(LANG),hEnGet=async m=>{if(hEnOn()&&!HEN[HSET[m].en])try{await addJs(HSET[m].dir+'en.js')}catch(e){}};
+const hMean=(w,f)=>{const e=hEnOn()&&(HEN[hs().en]||{})[w[0]+' '+w[1]],j=esc2(f?f(w[2]):w[2]);return e?'<span lang="en">'+esc2(e)+'</span> <small class="keepja">'+j+'</small>':'<span class="keepja">'+j+'</span>'};
 async function hInit(m){const s=HSET[m];if(s.idx)return;await addJs(s.dir+'index.js');s.idx={};s.I().forEach((x,i)=>s.idx[x[0]]=i)}
 const hGroup=i=>hs().g(hs().I()[i],i);
 const hHas=c=>hs().idx[c]!==undefined;
@@ -755,7 +758,8 @@ async function hShow(k,m){const md=hM;let o;try{o=await hGet(k)}catch(e){hFail()
 const hLink=(u,t)=>'<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';
 // もう一方の標準（大陸／台湾）の画面へ移る
 function hGo(m,k){hArg={k};setCourse(m)}
-function hCard(){const x=hInfo(hK),k=x.k,t=hM==='hant',jp=[...x.jp].filter(c=>c!==k),row=(l,v)=>'<div class="row"><span class="lab">'+l+'</span><span>'+v+'</span></div>',
+function hCard(){if(hEnOn()&&!HEN[hs().en]&&!hs().enNG){const m=hM;hEnGet(m).then(()=>{if(!HEN[HSET[m].en])HSET[m].enNG=1;if(hM===m&&$('hCard'))hCard()})}
+  const x=hInfo(hK),k=x.k,t=hM==='hant',jp=[...x.jp].filter(c=>c!==k),row=(l,v)=>'<div class="row"><span class="lab">'+l+'</span><span>'+v+'</span></div>',
     go=(m,c,s)=>'<button class="hj" data-hm="'+m+'" data-ho="'+c+'" lang="'+HSET[m].lang+'">'+(s||c)+'</button>',other=t?(x.other||''):x.other;
   $('hCard').innerHTML='<div class="hpy" lang="'+hs().lang+'">'+(hTest?'？':'<b>'+k+'</b>')+' <span>'+x.py+'</span>'+(x.zy?' <span class="zy">'+x.zy+'</span>':'')+'</div>'+
     '<div class="yomi">'+(x.ord?row('笔顺',hTest?'？':[...x.ord].map(c=>'<span class="hb" title="'+HB[c]+'">'+HB[c][0]+'</span>').join('')):row('画数',x.n+'画'))+
@@ -763,7 +767,7 @@ function hCard(){const x=hInfo(hK),k=x.k,t=hM==='hant',jp=[...x.jp].filter(c=>c!
     (x.diff&&!hTest?row('大陸と台湾','<b class="hdf">'+(x.diff===1?'書く順がちがいます':'画数か字形がちがいます')+'</b> '+go(t?'hans':'hant',k,t?'大陸の順を見る':'台湾の順を見る')):'')+
     row('日本の字',hTest?'？':'<span class="hz" lang="ja">'+(jp.length?jp.map(c=>byK[c]?'<button class="hj" data-hj="'+c+'" title="日本の筆順を見る">'+c+'</button>':c).join('・')+([...x.jp].includes(k)?'（「'+k+'」も使う）':''):[...x.jp].includes(k)?(byK[k]?'<button class="hj" data-hj="'+k+'" title="日本の筆順を見る">'+k+'</button>':k):'—')+'</span>')+
     (t?'':row('級',(hs().L.find(h=>h[0]===hGroup(hs().idx[k]))||['',''])[1]+(x.hs?'<small>（この字が出るいちばん下の級の語）</small>':'')))+
-    (x.w.length?'<div class="hws">'+x.w.map(w=>'<div><span class="hz" lang="'+hs().lang+'">'+(hTest?w[0].split(k).join('□'):esc2(w[0]))+'</span> <span>'+w[1]+'</span>　'+esc2(hTest?w[2].split(k).join('□'):w[2])+'</div>').join('')+'</div>':'')+
+    (x.w.length?'<div class="hws">'+x.w.map(w=>'<div><span class="hz" lang="'+hs().lang+'">'+(hTest?w[0].split(k).join('□'):esc2(w[0]))+'</span> <span>'+w[1]+'</span>　'+hMean(w,hTest?v=>v.split(k).join('□'):null)+'</div>').join('')+'</div>':'')+
     (hTest?'':row('調べる',hLink('https://shinu-easy.github.io/nicchu-kanji-zukan/?k='+encodeURIComponent(k),'日本の字とのちがい（漢字の日中ちがい図鑑）')))+
     (x.comp?'<div class="src">この字の形は、ほかの字の部品を組み合わせて作りました。</div>':'')+'</div>';
   document.querySelectorAll('[data-ho]').forEach(b=>b.onclick=()=>hGo(b.dataset.hm,b.dataset.ho));
@@ -812,11 +816,11 @@ async function hHome(md,k,m){hM=md;hPos=0;const S=hs(),L='lang="'+S.lang+'"';$('
   const raw=s;s=hHas(s)?s:[...S.F(s)][0]||'';if(k&&!s)$('hMsg').textContent='“'+raw+'”'+S.none;s=s||S.first;S.cur=hGroup(S.idx[s]);hPos=Math.floor(Math.max(0,hList().indexOf(S.idx[s]))/200);hK=s;hGridDraw();await hShow(s,m)}
 async function hPrint(g){const md=hM,S=hs(),t=md==='hant',v=[...$('hPr').value].map(c=>hHas(c)?c:[...S.F(c)][0]).filter(Boolean),ks=[...new Set(v.length?v:[hK])].slice(0,20);
   const w=window.open('','_blank');if(!w){$('hPrMsg').textContent='新しいページを開けませんでした（ポップアップを許可してください）。';return}
-  let src={};try{for(const k of ks)src[k]=await hGet(k,md)}catch(e){w.close();hFail();return}
+  let src={};try{await hEnGet(md);for(const k of ks)src[k]=await hGet(k,md)}catch(e){w.close();hFail();return}
   const h=prHead(t?'繁体字（台湾）　書き順練習':'簡体字　書き順練習','見本（番号つき）を見て、1画ずつ増やしながら書きましょう。',t?'看左邊的範字（有筆順號碼），在右邊的格子裡一筆一筆地增加著寫。':'看左边的范字（有笔顺号码），在右边的格子里一画一画地增加着写。').replace(/lang="zh-CN"/g,'lang="'+S.lang+'"')+ks.map((k,i)=>{const x=S.o(S.I()[S.idx[k]]),n=src[k].s.length;let c='';
     for(let j=1;j<=n;j++)c+='<div class="cell"><div class="lab">'+(j===n?'全'+n+'画':'～'+j+'画')+'</div>'+boxSvg(k,g?j:0,{src,light:true,thick:j===n})+'</div>';
     for(let j=0;j<3;j++)c+='<div class="cell"><div class="lab">&nbsp;</div>'+boxSvg(k,0,{src})+'</div>';
-    return '<section class="item"><div class="mdl"><div class="lab2">'+maru(i)+' '+(x.zy?x.zy+'<br>':'')+x.py+'</div>'+boxSvg(k,n,{src,num:true,thick:true})+'</div><div><div class="zw">'+(x.jp?'日本の字：'+[...x.jp].join('・')+'　':'')+x.w.slice(0,2).map(q=>'<span lang="'+S.lang+'">'+esc2(q[0])+'</span> '+q[1]+'（'+esc2(q[2])+'）').join('　')+'</div><div class="cells">'+c+'</div></div></section>'}).join('');
+    return '<section class="item"><div class="mdl"><div class="lab2">'+maru(i)+' '+(x.zy?x.zy+'<br>':'')+x.py+'</div>'+boxSvg(k,n,{src,num:true,thick:true})+'</div><div><div class="zw">'+(x.jp?'日本の字：'+[...x.jp].join('・')+'　':'')+x.w.slice(0,2).map(q=>'<span lang="'+S.lang+'">'+esc2(q[0])+'</span> '+q[1]+'（'+hMean(q)+'）').join('　')+'</div><div class="cells">'+c+'</div></div></section>'}).join('');
   openPrint('<style>.zw{font-size:11px;margin-bottom:2mm}.lab2{white-space:normal;line-height:1.25}</style>'+h,'　字形：Arphic PL KaitiM をもとにした AnimCJK などのデータを変更（Arphic Public License）。順番：'+(t?'台湾の教育部の標準。':'GF 0023-2020。'),()=>{},w)}
 // ===== 部首（2026-12-25 上野先生指示）。データは data/bushu.js（data/bushu.txt から tools/build_bushu.py で作る） =====
 // 分類は、へん・つくり・かんむり・あし・たれ・にょう・かまえ の7つ
@@ -926,7 +930,7 @@ let trOb=null;function trWatch(){if(trOb)return;trOb=new MutationObserver(ms=>{t
 const trOn=()=>trOb.observe(document.body,{childList:true,subtree:true,characterData:true});
 const trHtml=h=>{const d=document.createElement('div');d.innerHTML=h;trTree(d);return d.innerHTML};
 async function setLang(l){if(!LANGS.some(x=>x[0]===l))l='ja';if(l!=='ja'&&l!=='en'&&!I18N[l])try{await addJs('data/i18n/'+l+'.js')}catch(e){l='en'}
-  LANG=l;document.documentElement.dataset.ui=l;document.querySelectorAll('[data-en]').forEach(b=>b.dataset.tr=trE(b.dataset.en));trWatch();trOb.disconnect();trTree(document.body);trOn();$('langSel').value=l;try{localStorage.setItem('hj-lang',l)}catch(e){}size()}
+  LANG=l;if(isH(course)&&hK&&HSET[course].idx&&$('hCard'))hCard();document.documentElement.dataset.ui=l;document.querySelectorAll('[data-en]').forEach(b=>b.dataset.tr=trE(b.dataset.en));trWatch();trOb.disconnect();trTree(document.body);trOn();$('langSel').value=l;try{localStorage.setItem('hj-lang',l)}catch(e){}size()}
 // ===== 漢字ゼロから（漢字をはじめて学ぶ人のコース。N5・N4の245字、35課）（2026-12-25 上野先生指示） =====
 // 教材データ ZERO は data/zero-lessons.txt から tools/build_zero.py で作る（ここを手で直さない）
 const ZL=ZERO.L,ZK={};ZL.forEach((l,i)=>l.c.forEach(c=>ZK[c[0]]={k:c[0],m:c[1],p:c[2],w:c[3],l:i}));

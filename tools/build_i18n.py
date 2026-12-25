@@ -38,9 +38,13 @@ def fin(x):
     x=x.replace("\\'","'").strip();return norm(x)
 E={fin(x) for x in E if re.search('[A-Za-z]',x)};C={fin(x) for x in C}
 P=R/'data/i18n/src.json';T=json.loads(P.read_text(encoding='utf-8')) if P.exists() else {}
+# 簡体字・繁体字のコースの語の意味（HSK1級程度の語。並びは words.json の lang）。中国語の表示では使わない
+WP=json.loads((R/'data/i18n/words.json').read_text(encoding='utf-8'));WD={fin(k):dict(zip(WP['lang'],v)) for k,v in WP['w'].items()}
 need=sorted((E|C)-set(T));json.dump(need,open('/tmp/i18n_need.json','w'),ensure_ascii=False,indent=0)
-print('画面の文',len(E),'意味',len(C),'足りない',len(need))
+print('画面の文',len(E),'意味',len(C),'足りない',len(need),'コースの語',len(WD))
 for i,l in enumerate(LG):
     d={k:v[i] for k,v in sorted(T.items()) if k in E or k in C}
+    for k,v in WD.items():
+        if l in v and k not in d:d[k]=v[l]
     (R/'data/i18n').mkdir(exist_ok=True)
     (R/f'data/i18n/{l}.js').write_text('/* 表示の訳（tools/build_i18n.py で作る。手で直すのは src.json）。DeepLで訳し、確かめたもの */\nI18N["'+l+'"]='+json.dumps(d,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')

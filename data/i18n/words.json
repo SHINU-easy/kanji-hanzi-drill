@@ -1,0 +1,4634 @@
+{
+"lang": [
+"ne",
+"my",
+"bn",
+"ru",
+"pt",
+"tl",
+"vi",
+"es"
+],
+"w": {
+"(after a verb) a bit, briefly (take a look)": [
+"(क्रियापछि) अलिकति, एकपटक",
+"(ကြိယာနောက်) နည်းနည်း၊ ခဏ",
+"(ক্রিয়ার পরে) একটু, একবার",
+"(после глагола) немного, ненадолго",
+"(após um verbo) um pouco, brevemente",
+"(pagkatapos ng pandiwa) kaunti, sandali",
+"(sau động từ) một chút, một lát",
+"(después de un verbo) un poco, brevemente"
+],
+"some, a few, a little": [
+"केही, अलिकति",
+"အချို့၊ အနည်းငယ်",
+"কিছু, কয়েকটি",
+"несколько, немного",
+"alguns, um pouco",
+"ilan, kaunti",
+"một số, vài",
+"algunos, un poco"
+],
+"QR code": [
+"QR कोड",
+"QR ကုဒ်",
+"কিউআর কোড",
+"QR-код",
+"código QR",
+"QR code",
+"mã QR",
+"código QR"
+],
+"very, extremely": [
+"धेरै, अत्यन्त",
+"အလွန်၊ အရမ်း",
+"খুব, অত্যন্ত",
+"очень, чрезвычайно",
+"muito, extremamente",
+"napaka-, lubha",
+"rất, cực kỳ",
+"muy, extremadamente"
+],
+"crossroads, intersection": [
+"चौबाटो",
+"လမ်းဆုံလမ်းခွ",
+"চৌরাস্তা",
+"перекрёсток",
+"encruzilhada, cruzamento",
+"sangandaan, krosing",
+"ngã tư",
+"cruce de caminos, intersección"
+],
+"in a mess": [
+"अस्तव्यस्त",
+"ရှုပ်ပွနေသော",
+"এলোমেলো",
+"в полном беспорядке",
+"bagunçado, desordenado",
+"magulo",
+"lộn xộn, lung tung",
+"desordenado, hecho un lío"
+],
+"all talking at once": [
+"सबै एकै पटक बोलिरहेका",
+"အားလုံး တပြိုင်နက် ပြောကြသည်",
+"সবাই একসঙ্গে কথা বলা",
+"все говорят одновременно",
+"todo mundo falando ao mesmo tempo",
+"sabay-sabay na nagsasalita ang lahat",
+"mọi người cùng nói một lúc",
+"todos hablando al mismo tiempo"
+],
+"eighty percent": [
+"असी प्रतिशत",
+"ရှစ်ဆယ်ရာခိုင်နှုန်း",
+"আশি শতাংশ",
+"восемьдесят процентов",
+"oitenta por cento",
+"walumpung porsyento",
+"tám mươi phần trăm",
+"ochenta por ciento"
+],
+"the eight trigrams": [
+"आठ त्रिग्राम (चिनियाँ ज्योतिष)",
+"ရှစ်မျက်နှာ ပုံစံ (တရုတ်ဗေဒင်)",
+"আট ত্রিগ্রাম (চীনা ভাগ্যগণনা)",
+"восемь триграмм (китайское гадание)",
+"os oito trigramas (adivinhação chinesa)",
+"walong trigram (panghuhulang Tsino)",
+"tám quẻ (bói toán Trung Quốc)",
+"los ocho trigramas (adivinación china)"
+],
+"family member(s)": [
+"परिवारका सदस्यहरू",
+"မိသားစုဝင်များ",
+"পরিবারের সদস্য",
+"члены семьи",
+"membros da família",
+"kapamilya",
+"người nhà",
+"miembros de la familia"
+],
+"person, people": [
+"व्यक्ति, मानिसहरू",
+"လူ",
+"ব্যক্তি, মানুষ",
+"человек, люди",
+"pessoa, pessoas",
+"tao, mga tao",
+"người, mọi người",
+"persona, gente"
+],
+"spouse (husband or wife)": [
+"जीवनसाथी (श्रीमान् वा श्रीमती)",
+"အိမ်ထောင်ဖက် (ခင်ပွန်း သို့မဟုတ် ဇနီး)",
+"স্বামী বা স্ত্রী",
+"супруг/супруга (муж или жена)",
+"cônjuge (marido ou esposa)",
+"asawa",
+"vợ hoặc chồng",
+"cónyuge (marido o esposa)"
+],
+"son": [
+"छोरा",
+"သား",
+"ছেলে",
+"сын",
+"filho",
+"anak na lalaki",
+"con trai",
+"hijo"
+],
+"there": [
+"त्यहाँ",
+"ဟိုမှာ",
+"সেখানে",
+"там",
+"ali",
+"doon",
+"ở đó, chỗ kia",
+"ahí"
+],
+"where": [
+"कहाँ",
+"ဘယ်မှာ",
+"কোথায়",
+"где",
+"onde",
+"saan",
+"ở đâu",
+"dónde"
+],
+"how many (usually under ten)": [
+"कति",
+"ဘယ်နှ",
+"কয়টি, কত",
+"сколько",
+"quantos",
+"ilan",
+"bao nhiêu",
+"cuántos"
+],
+"almost": [
+"लगभग",
+"နီးပါး",
+"প্রায়",
+"почти",
+"quase",
+"halos",
+"gần như",
+"casi"
+],
+"very few": [
+"एकदमै थोरै",
+"အလွန်နည်း",
+"খুবই কম",
+"очень мало",
+"muito poucos",
+"napakakaunti",
+"rất ít",
+"muy pocos"
+],
+"pretty much right": [
+"झन्डै ठीक",
+"အတော်အတန် မှန်သည်",
+"প্রায় ঠিক, মোটামুটি তাই",
+"почти верно, примерно так",
+"quase certo, mais ou menos isso",
+"halos tama na",
+"gần đúng, đại khái là vậy",
+"casi correcto, más o menos así"
+],
+"tremendous effort": [
+"ठूलो मिहिनेत",
+"အလွန်ကြီးမားသော အားထုတ်မှု",
+"প্রচণ্ড পরিশ্রম",
+"огромные усилия",
+"esforço tremendo",
+"napakalaking pagsisikap",
+"công sức rất lớn",
+"esfuerzo tremendo"
+],
+"(particle) marks a completed action": [
+"(निपात) काम पूरा भएको जनाउँछ",
+"(ဝိဘတ်) လုပ်ပြီးကြောင်း ပြသည်",
+"(অব্যয়) কাজ শেষ হওয়া বোঝায়",
+"(частица) обозначает завершённое действие",
+"(partícula) indica uma ação concluída",
+"(partikulo) nagsasaad ng tapos nang kilos",
+"(phụ từ) chỉ hành động đã hoàn thành",
+"(partícula) indica una acción completada"
+],
+"except, besides": [
+"बाहेक; … को साथै",
+"မှလွဲ၍; အပြင်",
+"ছাড়া; … ছাড়াও",
+"кроме того, кроме",
+"exceto; além de",
+"maliban sa; bukod sa",
+"trừ; ngoài … ra",
+"excepto; además de"
+],
+"to understand, know well": [
+"बुझ्नु, राम्ररी थाहा हुनु",
+"နားလည်သည်၊ ကောင်းစွာသိသည်",
+"বোঝা, ভালো করে জানা",
+"понимать, хорошо знать",
+"entender, conhecer bem",
+"maintindihan, alam na alam",
+"hiểu, biết rõ",
+"entender, conocer bien"
+],
+"repeatedly": [
+"बारम्बार",
+"ထပ်ခါထပ်ခါ",
+"বারবার",
+"неоднократно",
+"repetidamente",
+"paulit-ulit",
+"nhiều lần, lặp đi lặp lại",
+"repetidamente"
+],
+"triangle": [
+"त्रिभुज",
+"တြိဂံ",
+"ত্রিভুজ",
+"треугольник",
+"triângulo",
+"tatsulok",
+"hình tam giác",
+"triángulo"
+],
+"to work": [
+"काम गर्नु",
+"အလုပ်လုပ်သည်",
+"কাজ করা",
+"работать",
+"trabalhar",
+"magtrabaho",
+"làm việc",
+"trabajar"
+],
+"workday, weekday": [
+"काम गर्ने दिन",
+"အလုပ်လုပ်ရက်",
+"কর্মদিবস",
+"рабочий день, будний день",
+"dia útil, dia da semana",
+"araw ng trabaho",
+"ngày làm việc",
+"día laborable"
+],
+"to work part-time": [
+"पार्टटाइम काम गर्नु",
+"အချိန်ပိုင်း အလုပ်လုပ်သည်",
+"পার্টটাইম কাজ করা",
+"работать неполный рабочий день",
+"trabalhar meio período, fazer bico",
+"mag-part-time",
+"làm thêm, đi làm thuê",
+"trabajar a tiempo parcial"
+],
+"Ms.": [
+"सुश्री, श्रीमती (आदरार्थी)",
+"မစ္စ၊ ဒေါ် (ယဉ်ကျေးသောအခေါ်)",
+"মিস, মিসেস (সম্মানসূচক)",
+"госпожа (вежливое обращение к женщинам)",
+"senhora, Sra.",
+"Bb., Gng. (magalang na tawag)",
+"bà, cô (cách gọi lịch sự)",
+"señora, Sra."
+],
+"doctor (Ph.D.)": [
+"डाक्टर (पीएचडी)",
+"ဒေါက်တာ (ပါရဂူဘွဲ့ရ)",
+"ডক্টর (পিএইচডি ডিগ্রিধারী)",
+"доктор (обладатель степени доктора наук)",
+"doutor (titular de um doutorado)",
+"doktor (Ph.D.)",
+"tiến sĩ",
+"doctor (titular de un doctorado)"
+],
+"nurse": [
+"नर्स",
+"သူနာပြု",
+"নার্স",
+"медсестра",
+"enfermeira",
+"nars",
+"y tá",
+"enfermera"
+],
+"to rain": [
+"पानी पर्नु",
+"မိုးရွာသည်",
+"বৃষ্টি পড়া",
+"идти дождь",
+"chover",
+"umulan",
+"trời mưa",
+"llover"
+],
+"to get off work": [
+"कामबाट छुट्नु",
+"အလုပ်ဆင်းသည်",
+"কাজ শেষে বের হওয়া",
+"заканчивать работу",
+"sair do trabalho",
+"umuwi mula sa trabaho",
+"tan ca",
+"salir del trabajo"
+],
+"to finish class, class is over": [
+"कक्षा सकिनु",
+"အတန်းဆင်းသည်",
+"ক্লাস শেষ হওয়া",
+"урок закончился, закончить урок",
+"a aula acaba, terminar a aula",
+"matapos ang klase",
+"tan học, hết giờ học",
+"termina la clase"
+],
+"big, large": [
+"ठूलो",
+"ကြီးသော",
+"বড়",
+"большой",
+"grande",
+"malaki",
+"lớn, to",
+"grande"
+],
+"to go to work": [
+"काममा जानु",
+"အလုပ်သွားသည်",
+"কাজে যাওয়া",
+"идти на работу",
+"ir trabalhar, entrar no trabalho",
+"pumasok sa trabaho",
+"đi làm",
+"ir al trabajo"
+],
+"to attend class": [
+"कक्षामा जानु, पढ्न बस्नु",
+"အတန်းတက်သည်",
+"ক্লাস করা, ক্লাসে যাওয়া",
+"быть на уроке, идти на урок",
+"ter aula, assistir à aula",
+"pumasok sa klase",
+"vào học, lên lớp",
+"tener clase, asistir a clase"
+],
+"morning, a.m.": [
+"बिहान (मध्याह्नअघि)",
+"မနက်ပိုင်း (မွန်းမတည့်မီ)",
+"সকাল (দুপুরের আগে)",
+"утро, до полудня (первая половина дня)",
+"manhã (antes do meio-dia)",
+"umaga (bago magtanghali)",
+"buổi sáng (trước trưa)",
+"mañana (antes del mediodía)"
+],
+"hour": [
+"घण्टा",
+"နာရီ (ကြာချိန်)",
+"ঘণ্টা",
+"час",
+"hora",
+"oras",
+"tiếng, giờ đồng hồ",
+"hora"
+],
+"elementary school, primary school": [
+"प्राथमिक विद्यालय",
+"မူလတန်းကျောင်း",
+"প্রাথমিক বিদ্যালয়",
+"начальная школа",
+"escola primária",
+"paaralang elementarya",
+"trường tiểu học",
+"escuela primaria"
+],
+"small, little": [
+"सानो",
+"သေးငယ်သော",
+"ছোট",
+"маленький",
+"pequeno",
+"maliit",
+"nhỏ, bé",
+"pequeño"
+],
+"mouth; (measure) for family members; mouthful": [
+"मुख; (परिवारका सदस्य गन्ने); गाँस",
+"ပါးစပ်; (မိသားစုဝင် ရေတွက်); တစ်လုတ်",
+"মুখ; (পরিবারের সদস্য গোনার শব্দ); এক গ্রাস",
+"рот; (счётное слово) член семьи; глоток",
+"boca; (contador) pessoas da família; bocado",
+"bibig; (pambilang ng kapamilya); subo",
+"miệng; (lượng từ) người trong nhà; miếng, ngụm",
+"boca; (clasificador) miembros de la familia; bocado"
+],
+"entrance, doorway": [
+"ढोका, ढोकाअगाडि",
+"တံခါးဝ",
+"প্রবেশদ্বার, দরজার সামনে",
+"вход, у двери",
+"entrada, porta (local)",
+"pasukan, harap ng pinto",
+"cửa ra vào, trước cửa",
+"entrada, puerta (lugar)"
+],
+"intersection, crossing": [
+"सडक चौराहा",
+"လမ်းဆုံ",
+"রাস্তার মোড়",
+"перекрёсток",
+"cruzamento de ruas",
+"kanto, sangandaan",
+"ngã tư, giao lộ",
+"cruce de calles"
+],
+"kilogram": [
+"किलोग्राम",
+"ကီလိုဂရမ်",
+"কিলোগ্রাম",
+"килограмм",
+"quilograma",
+"kilogramo",
+"kilôgam",
+"kilogramo"
+],
+"be sure to; by all means (not)": [
+"पक्कै; कहिल्यै (नगर्नु)",
+"မဖြစ်မနေ; လုံးဝ (မလုပ်နှင့်)",
+"অবশ্যই; কখনোই (না)",
+"непременно; ни в коем случае (не)",
+"sem falta; de jeito nenhum (não)",
+"siguraduhin; huwag na huwag",
+"nhất định phải; tuyệt đối (đừng)",
+"sin falta; de ninguna manera (no)"
+],
+"that (one)": [
+"त्यो (एउटा)",
+"ဟိုဟာ၊ အဲဒါ",
+"ওটা, সেটা",
+"тот",
+"aquele, esse",
+"iyon",
+"cái kia, cái đó",
+"ese, aquel"
+],
+"which (one)": [
+"कुन (एउटा)",
+"ဘယ်ဟာ",
+"কোনটি",
+"который",
+"qual",
+"alin",
+"cái nào",
+"cuál"
+],
+"this, this one": [
+"यो (एउटा)",
+"ဒါ၊ ဒီဟာ",
+"এটা",
+"этот",
+"este",
+"ito",
+"cái này",
+"este"
+],
+"how": [
+"कसरी",
+"ဘယ်လို",
+"কীভাবে",
+"как",
+"como",
+"paano",
+"làm thế nào",
+"cómo"
+],
+"how (is it); how about": [
+"कस्तो, के कस्तो",
+"ဘယ်လိုလဲ",
+"কেমন",
+"как; каков",
+"como (é); que tal",
+"kumusta; ano ang lagay",
+"thế nào, ra sao",
+"cómo (es); qué tal"
+],
+"steamed stuffed bun": [
+"बाओजी (बाफमा पकाएको भरुवा रोटी)",
+"ပေါက်စီ",
+"বাওজি (ভাপে তৈরি পুরভরা বান)",
+"паровой пирожок с начинкой",
+"pãozinho recheado cozido no vapor",
+"siopao",
+"bánh bao",
+"bollo relleno al vapor"
+],
+"cup, glass": [
+"कप, गिलास",
+"ခွက်၊ ဖန်ခွက်",
+"কাপ, গ্লাস",
+"чашка, стакан",
+"xícara, copo",
+"tasa, baso",
+"cốc, ly",
+"taza, vaso"
+],
+"also, too": [
+"पनि",
+"လည်း",
+"ও, আরও",
+"также, тоже",
+"também",
+"din, rin",
+"cũng",
+"también"
+],
+"perhaps, maybe": [
+"सायद",
+"ဖြစ်နိုင်သည်၊ ပေါ့",
+"সম্ভবত, হয়তো",
+"возможно, может быть",
+"talvez",
+"marahil, baka",
+"có lẽ",
+"quizás, tal vez"
+],
+"may as well": [
+"त्यो पनि ठीक छ",
+"ဒါလည်း ကောင်းပါတယ်",
+"তাও ভালো",
+"можно и так",
+"também está bom; pode ser",
+"puwede na rin",
+"cũng được",
+"también está bien"
+],
+"daughter": [
+"छोरी",
+"သမီး",
+"মেয়ে",
+"дочь",
+"filha",
+"anak na babae",
+"con gái",
+"hija"
+],
+"female": [
+"महिला, स्त्री",
+"အမျိုးသမီး၊ မိန်းမ",
+"নারী, মেয়ে",
+"женский, женщина",
+"feminino, mulher",
+"babae",
+"nữ",
+"femenino, mujer"
+],
+"airplane": [
+"विमान",
+"လေယာဉ်",
+"বিমান",
+"самолёт",
+"avião",
+"eroplano",
+"máy bay",
+"avión"
+],
+"to take off": [
+"उडान भर्नु",
+"လေယာဉ်တက်သည်",
+"উড্ডয়ন করা (বিমান)",
+"взлетать (о самолёте)",
+"decolar (avião)",
+"lumipad, mag-take off",
+"cất cánh (máy bay)",
+"despegar (un avión)"
+],
+"to study, learn": [
+"पढ्नु, सिक्नु",
+"သင်ယူသည်၊ လေ့လာသည်",
+"পড়াশোনা করা, শেখা",
+"учиться, изучать",
+"estudar, aprender",
+"mag-aral, matuto",
+"học, tìm hiểu",
+"estudiar, aprender"
+],
+"to review": [
+"दोहोर्‍याएर पढ्नु",
+"ပြန်နွှေးသည် (စာ)",
+"আবার পড়া (পাঠ)",
+"повторять (уроки)",
+"revisar uma lição",
+"magrepaso",
+"ôn bài",
+"repasar una lección"
+],
+"to practice": [
+"अभ्यास गर्नु",
+"လေ့ကျင့်သည်",
+"অনুশীলন করা",
+"упражняться, тренироваться",
+"praticar",
+"magsanay",
+"luyện tập",
+"practicar"
+],
+"to drive (a car)": [
+"गाडी चलाउनु",
+"ကားမောင်းသည်",
+"গাড়ি চালানো",
+"водить машину",
+"dirigir um carro",
+"magmaneho ng kotse",
+"lái xe",
+"manejar, conducir"
+],
+"today": [
+"आज",
+"ယနေ့",
+"আজ",
+"сегодня",
+"hoje",
+"ngayon",
+"hôm nay",
+"hoy"
+],
+"tomorrow": [
+"भोलि",
+"မနက်ဖြန်",
+"আগামীকাল",
+"завтра",
+"amanhã",
+"bukas",
+"ngày mai",
+"mañana"
+],
+"yuan (unit of Chinese money)": [
+"युआन (चीनको पैसा)",
+"ယွမ် (တရုတ်ငွေကြေးယူနစ်)",
+"ইউয়ান (চীনা মুদ্রা)",
+"юань (денежная единица Китая)",
+"yuan (unidade monetária chinesa)",
+"yuan (yunit ng perang Tsino)",
+"đồng (nhân dân tệ)",
+"yuan (unidad monetaria china)"
+],
+"unit (of lessons)": [
+"एकाइ (पाठको)",
+"သင်ခန်းစာအခန်း",
+"ইউনিট (পাঠের)",
+"раздел, урок (в учебнике)",
+"unidade (do livro)",
+"yunit (sa aklat)",
+"bài, đơn vị bài học",
+"unidad (del libro)"
+],
+"colorful": [
+"रङ्गीन",
+"အရောင်စုံ",
+"রঙিন",
+"красочный",
+"colorido",
+"makulay",
+"sặc sỡ",
+"colorido"
+],
+"five sense organs": [
+"पाँच ज्ञानेन्द्रिय",
+"အာရုံငါးပါး အင်္ဂါ",
+"পাঁচ ইন্দ্রিয়",
+"пять органов чувств",
+"os cinco órgãos dos sentidos",
+"limang pandama",
+"ngũ quan",
+"los cinco órganos de los sentidos"
+],
+"don't (do)": [
+"नगर्नु, नगर",
+"မလုပ်နဲ့",
+"কোরো না",
+"не надо, не (делай)",
+"não (faça)",
+"huwag",
+"đừng, không được",
+"no (hagas)"
+],
+"not, no": [
+"होइन, न-",
+"မ- … ဘူး (မဟုတ်)",
+"না, নয়",
+"не, нет",
+"não",
+"hindi",
+"không",
+"no"
+],
+"you're welcome": [
+"स्वागत छ (धन्यवादको जवाफ)",
+"ရပါတယ် (ကျေးဇူးတင်စကားအဖြေ)",
+"স্বাগতম (ধন্যবাদের জবাবে)",
+"пожалуйста (ответ на благодарность)",
+"de nada (resposta a um agradecimento)",
+"walang anuman",
+"đừng khách sáo",
+"de nada (respuesta a un agradecimiento)"
+],
+"too, excessively": [
+"अति, धेरै नै",
+"အရမ်း၊ လွန်လွန်းသော",
+"খুব বেশি, অতিরিক্ত",
+"слишком, чрезмерно",
+"demais, excessivamente",
+"sobra, masyado",
+"quá, quá mức",
+"demasiado, en exceso"
+],
+"sun; sunlight": [
+"सूर्य; सूर्यको प्रकाश",
+"နေ; နေရောင်",
+"সূর্য; সূর্যালোক",
+"солнце; солнечный свет",
+"sol; luz do sol",
+"araw; sikat ng araw",
+"mặt trời; ánh nắng",
+"sol; luz del sol"
+],
+"wife": [
+"श्रीमती",
+"ဇနီး",
+"স্ত্রী",
+"жена, госпожа",
+"esposa, senhora",
+"asawang babae, ginang",
+"vợ, bà",
+"esposa, señora"
+],
+"boyfriend": [
+"प्रेमी",
+"ရည်းစား (ယောက်ျား)",
+"বয়ফ্রেন্ড",
+"парень",
+"namorado",
+"kasintahan (lalaki)",
+"bạn trai",
+"novio"
+],
+"girlfriend": [
+"प्रेमिका",
+"ရည်းစား (မိန်းမ)",
+"গার্লফ্রেন্ড",
+"девушка",
+"namorada",
+"kasintahan (babae)",
+"bạn gái",
+"novia"
+],
+"how many, how much": [
+"कति",
+"ဘယ်လောက်၊ ဘယ်နှ",
+"কত",
+"сколько",
+"quanto, quantos",
+"ilan, magkano",
+"bao nhiêu",
+"cuánto, cuántos"
+],
+"few, little": [
+"थोरै",
+"နည်းသော",
+"কম",
+"мало, немного",
+"pouco, poucos",
+"iilan, kaunti",
+"ít",
+"pocos, poco"
+],
+"to decrease": [
+"घट्नु, घटाउनु",
+"လျော့နည်းသည်၊ လျှော့သည်",
+"কমা, কমানো",
+"уменьшать(ся)",
+"diminuir, reduzir",
+"bumaba, bawasan",
+"giảm, giảm bớt",
+"disminuir, reducir"
+],
+"day of the month (written); (n.) day; sun": [
+"गते, तारिख; दिन; सूर्य",
+"ရက်စွဲ; နေ့; နေ",
+"তারিখ; দিন; সূর্য",
+"число месяца (письм.); солнце; день",
+"dia do mês; dia; sol",
+"petsa; araw",
+"ngày (trong tháng); ngày; mặt trời",
+"día del mes; día; sol"
+],
+"birthday": [
+"जन्मदिन",
+"မွေးနေ့",
+"জন্মদিন",
+"день рождения",
+"aniversário",
+"kaarawan",
+"sinh nhật",
+"cumpleaños"
+],
+"Chinese (language)": [
+"चिनियाँ भाषा",
+"တရုတ်စာ၊ တရုတ်စကား",
+"চীনা ভাষা",
+"китайский язык",
+"língua chinesa",
+"wikang Tsino",
+"tiếng Trung",
+"chino (idioma)"
+],
+"noon, midday": [
+"मध्याह्न, दिउँसो",
+"မွန်းတည့်",
+"দুপুর",
+"полдень",
+"meio-dia",
+"tanghaling-tapat",
+"buổi trưa",
+"mediodía"
+],
+"fruit": [
+"फलफूल",
+"သစ်သီး",
+"ফল",
+"фрукт, фрукты",
+"fruta",
+"prutas",
+"trái cây",
+"fruta"
+],
+"level, standard": [
+"स्तर",
+"အဆင့်၊ စံ",
+"স্তর, মান",
+"уровень, стандарт",
+"nível, padrão",
+"antas, pamantayan",
+"trình độ, tiêu chuẩn",
+"nivel, estándar"
+],
+"to see, catch sight of": [
+"देख्नु",
+"မြင်သည်",
+"দেখা, দেখতে পাওয়া",
+"видеть, замечать",
+"ver, avistar",
+"makita",
+"thấy, nhìn thấy",
+"ver, divisar"
+],
+"to hear": [
+"सुन्नु",
+"ကြားသည်",
+"শুনতে পাওয়া",
+"слышать",
+"ouvir",
+"marinig",
+"nghe thấy",
+"oír"
+],
+"goodbye, see you": [
+"फेरि भेटौँला, बिदा",
+"နောက်မှတွေ့မယ်",
+"আবার দেখা হবে, বিদায়",
+"до свидания, до встречи",
+"tchau, até logo",
+"paalam, hanggang sa muli",
+"tạm biệt, hẹn gặp lại",
+"adiós, hasta luego"
+],
+"lunch": [
+"दिउँसोको खाना",
+"နေ့လည်စာ",
+"দুপুরের খাবার",
+"обед",
+"almoço",
+"tanghalian",
+"bữa trưa",
+"almuerzo"
+],
+"afternoon, p.m.": [
+"दिउँसो (मध्याह्नपछि)",
+"နေ့လယ်ပိုင်း (မွန်းလွဲ)",
+"বিকেল (দুপুরের পর)",
+"день, после полудня",
+"tarde (depois do meio-dia)",
+"hapon",
+"buổi chiều",
+"tarde (después del mediodía)"
+],
+"cow, ox": [
+"गाई, गोरु",
+"နွား",
+"গরু",
+"корова, бык, вол",
+"vaca, boi",
+"baka, toro",
+"bò, trâu",
+"vaca, buey"
+],
+"jeans": [
+"जीन्स",
+"ဂျင်းဘောင်းဘီ",
+"জিন্স",
+"джинсы",
+"jeans",
+"maong",
+"quần jean",
+"jeans"
+],
+"mobile phone": [
+"मोबाइल फोन",
+"လက်ကိုင်ဖုန်း",
+"মোবাইল ফোন",
+"мобильный телефон",
+"celular",
+"cellphone",
+"điện thoại di động",
+"celular"
+],
+"wristwatch": [
+"नाडी घडी",
+"လက်ပတ်နာရီ",
+"হাতঘড়ি",
+"наручные часы",
+"relógio de pulso",
+"relo",
+"đồng hồ đeo tay",
+"reloj de pulsera"
+],
+"to get angry": [
+"रिसाउनु",
+"စိတ်ဆိုးသည်",
+"রাগ করা",
+"сердиться",
+"ficar com raiva, zangar-se",
+"magalit",
+"tức giận",
+"enojarse"
+],
+"why": [
+"किन",
+"ဘာကြောင့်",
+"কেন",
+"почему",
+"por que",
+"bakit",
+"tại sao",
+"por qué"
+],
+"what to do": [
+"के गर्ने",
+"ဘာလုပ်",
+"কী করা",
+"что делать, зачем",
+"fazer o quê, para quê",
+"gawin ang ano",
+"làm gì",
+"hacer qué, para qué"
+],
+"from now on, in the future": [
+"अबदेखि, भविष्यमा",
+"နောင်တွင်၊ ယခုမှစ၍",
+"এখন থেকে, ভবিষ্যতে",
+"впредь, в будущем",
+"daqui em diante, no futuro",
+"mula ngayon, sa hinaharap",
+"từ nay trở đi, trong tương lai",
+"de ahora en adelante, en el futuro"
+],
+"minute(s) (length of time)": [
+"मिनेट (अवधि)",
+"မိနစ် (ကြာချိန်)",
+"মিনিট (সময়কাল)",
+"минуты (длительность)",
+"minutos (duração)",
+"minuto (tagal ng oras)",
+"phút (khoảng thời gian)",
+"minutos (duración)"
+],
+"minute": [
+"मिनेट",
+"မိနစ်",
+"মিনিট",
+"минута",
+"minuto",
+"minuto",
+"phút",
+"minuto"
+],
+"to score": [
+"अङ्क पाउनु",
+"အမှတ်ရသည်",
+"নম্বর পাওয়া",
+"набрать очко",
+"marcar pontos",
+"makapuntos",
+"ghi điểm",
+"anotar un punto"
+],
+"(public) bus": [
+"बस (सहरी)",
+"ဘတ်စ်ကား",
+"বাস (শহরের)",
+"автобус (городской)",
+"ônibus (urbano)",
+"bus",
+"xe buýt",
+"autobús (urbano)"
+],
+"month (January, one month)": [
+"महिना",
+"လ (လပိုင်း)",
+"মাস",
+"месяц",
+"mês",
+"buwan",
+"tháng",
+"mes"
+],
+"mooncake": [
+"मुनकेक (चन्द्र केक)",
+"လမုန့်",
+"মুনকেক (চাঁদের কেক)",
+"лунный пирог",
+"bolo lunar",
+"mooncake",
+"bánh trung thu",
+"pastel de luna"
+],
+"text (of a lesson)": [
+"पाठ (पाठ्यपुस्तकको)",
+"ဖတ်စာ (သင်ခန်းစာ)",
+"পাঠ (বইয়ের)",
+"текст урока",
+"texto (da lição)",
+"teksto (ng aralin)",
+"bài khóa",
+"texto (de la lección)"
+],
+"to catch fire": [
+"आगो लाग्नु",
+"မီးလောင်သည်",
+"আগুন ধরা",
+"загореться, начаться (о пожаре)",
+"pegar fogo",
+"magliyab, masunog",
+"bốc cháy",
+"incendiarse, prender fuego"
+],
+"to know (a person)": [
+"चिन्नु (मानिसलाई)",
+"(လူကို) သိသည်၊ ခင်သည်",
+"চেনা (মানুষকে)",
+"быть знакомым, знать (человека)",
+"conhecer uma pessoa",
+"makilala, kakilala",
+"quen, biết (người)",
+"conocer (a alguien)"
+],
+"to recognize, know": [
+"चिन्नु, थाहा हुनु",
+"မှတ်မိသည်၊ သိသည်",
+"চিনতে পারা",
+"узнавать, знать в лицо",
+"reconhecer, conhecer",
+"makilala, maalala",
+"nhận ra, biết",
+"reconocer, conocer"
+],
+"to think, believe": [
+"ठान्नु, सोच्नु",
+"ထင်သည်၊ ယူဆသည်",
+"মনে করা",
+"считать, полагать",
+"achar, considerar",
+"isipin, ituring",
+"cho rằng, nghĩ",
+"creer, considerar"
+],
+"may, can (permission)": [
+"गर्न हुन्छ (अनुमति)",
+"လုပ်နိုင်သည် (ခွင့်ပြု)",
+"পারা (অনুমতি)",
+"может, можно (разрешение)",
+"poder (permissão)",
+"maaari, puwede",
+"có thể, được (phép)",
+"poder (permiso)"
+],
+"so, therefore": [
+"त्यसैले, त्यसकारण",
+"ဒါကြောင့်",
+"তাই, সেজন্য",
+"поэтому",
+"por isso, portanto",
+"kaya, kung kaya",
+"cho nên, vì vậy",
+"por eso, por lo tanto"
+],
+"after": [
+"पछि",
+"နောက်၊ ပြီးနောက်",
+"পরে",
+"после, потом",
+"depois, depois de",
+"pagkatapos",
+"sau, về sau",
+"después, después de"
+],
+"to read books": [
+"किताब पढ्नु",
+"စာဖတ်သည်",
+"বই পড়া",
+"читать книги, учиться",
+"ler livros, estudar",
+"magbasa ng mga libro",
+"đọc sách",
+"leer libros, estudiar"
+],
+"to make a phone call": [
+"फोन गर्नु",
+"ဖုန်းဆက်သည်",
+"ফোন করা",
+"позвонить по телефону",
+"fazer uma ligação",
+"tumawag sa telepono",
+"gọi điện thoại",
+"hacer una llamada telefónica"
+],
+"to take a taxi": [
+"ट्याक्सी चढ्नु",
+"တက္ကစီစီးသည်",
+"ট্যাক্সি ধরা",
+"взять такси",
+"pegar um táxi",
+"sumakay ng taxi",
+"đi taxi",
+"tomar un taxi"
+],
+"(be) in the middle of (doing)": [
+"गर्दै गर्नु, गरिरहेको",
+"လုပ်နေဆဲ",
+"(কাজ) করতে থাকা",
+"как раз (что-то делать), в процессе",
+"estar (fazendo)",
+"kasalukuyang (ginagawa)",
+"đang (làm)",
+"estar (haciendo)"
+],
+"(be) just doing": [
+"ठीक त्यही गरिरहेको",
+"လုပ်နေဆဲ",
+"ঠিক তখন করতে থাকা",
+"как раз (что-то делать)",
+"estar justamente (fazendo)",
+"kasalukuyang (ginagawa)",
+"đang, vừa đúng lúc",
+"estar justo (haciendo)"
+],
+"normal": [
+"सामान्य",
+"ပုံမှန်",
+"স্বাভাবিক",
+"нормальный",
+"normal",
+"normal",
+"bình thường",
+"normal"
+],
+"(measure word for books, notebooks)": [
+"(किताब, कापी गन्ने शब्द)",
+"အုပ် (စာအုပ် ရေတွက်)",
+"(বই, খাতা গোনার শব্দ)",
+"(счётное слово для книг и тетрадей)",
+"(contador para livros e cadernos)",
+"(pambilang ng aklat at kuwaderno)",
+"quyển, cuốn (lượng từ cho sách, vở)",
+"(clasificador para libros y cuadernos)"
+],
+"notebook": [
+"कापी",
+"ဗလာစာအုပ်",
+"খাতা",
+"тетрадь",
+"caderno",
+"kuwaderno",
+"vở",
+"cuaderno"
+],
+"possible": [
+"सम्भव",
+"ဖြစ်နိုင်သော",
+"সম্ভব",
+"возможный, возможно",
+"possível",
+"posible",
+"có thể, có khả năng",
+"posible"
+],
+"cute, lovely": [
+"प्यारो",
+"ချစ်စရာကောင်းသော",
+"মিষ্টি, সুন্দর",
+"милый, симпатичный",
+"fofo, adorável",
+"cute, kaibig-ibig",
+"dễ thương, đáng yêu",
+"lindo, encantador"
+],
+"thing, stuff": [
+"कुरा, सामान",
+"ပစ္စည်း",
+"জিনিস",
+"вещь",
+"coisa",
+"bagay",
+"đồ, thứ, đồ vật",
+"cosa"
+],
+"northeast": [
+"उत्तर-पूर्व",
+"အရှေ့မြောက်",
+"উত্তর-পূর্ব",
+"северо-восток",
+"nordeste",
+"hilagang-silangan",
+"đông bắc",
+"noreste"
+],
+"computer": [
+"कम्प्युटर",
+"ကွန်ပျူတာ",
+"কম্পিউটার",
+"компьютер",
+"computador",
+"kompyuter",
+"máy tính",
+"computadora"
+],
+"television, TV": [
+"टेलिभिजन, टिभी",
+"တီဗွီ၊ ရုပ်မြင်သံကြား",
+"টেলিভিশন, টিভি",
+"телевидение, телевизор",
+"televisão, TV",
+"telebisyon",
+"tivi, truyền hình",
+"televisión, TV"
+],
+"day of the month": [
+"गते, तारिख",
+"ရက်စွဲ",
+"তারিখ",
+"число (день месяца)",
+"dia do mês",
+"petsa, araw ng buwan",
+"ngày, mồng (trong tháng)",
+"día del mes"
+],
+"number": [
+"नम्बर",
+"နံပါတ်",
+"নম্বর",
+"номер",
+"número",
+"numero",
+"số",
+"número"
+],
+"signal": [
+"संकेत",
+"အချက်ပြ",
+"সংকেত",
+"сигнал",
+"sinal",
+"sinyal",
+"tín hiệu",
+"señal"
+],
+"(measure word for animals, birds)": [
+"(जनावर, चरा गन्ने शब्द)",
+"ကောင် (တိရစ္ဆာန်၊ ငှက် ရေတွက်)",
+"(প্রাণী, পাখি গোনার শব্দ)",
+"(счётное слово для животных и птиц)",
+"(contador para animais e aves)",
+"(pambilang ng hayop at ibon)",
+"con (lượng từ cho động vật, chim)",
+"(clasificador para animales y aves)"
+],
+"can only": [
+"मात्र गर्न सकिने",
+"… ပဲ လုပ်လို့ရသည်",
+"শুধু … করা যায়",
+"можно только, приходится",
+"só poder",
+"hanggang … lang ang puwede",
+"chỉ có thể, đành phải",
+"solo poder"
+],
+"only, merely": [
+"मात्र, केवल",
+"သာ၊ မျှသာ",
+"শুধু, কেবল",
+"только, лишь",
+"apenas, meramente",
+"lamang, basta",
+"chỉ là",
+"solo, simplemente"
+],
+"to be called": [
+"नाम हुनु, भनिनु",
+"ခေါ်သည် (အမည်)",
+"নাম হওয়া, ডাকা হওয়া",
+"называться, зваться",
+"chamar-se",
+"tawagin, pangalan ay",
+"tên là, gọi là",
+"llamarse"
+],
+"to challenge": [
+"चुनौती दिनु",
+"စိန်ခေါ်သည်",
+"চ্যালেঞ্জ করা",
+"бросать вызов",
+"desafiar",
+"hamunin",
+"thách thức",
+"desafiar"
+],
+"four seasons": [
+"चार ऋतु",
+"ရာသီလေးပါး",
+"চার ঋতু",
+"четыре времени года",
+"quatro estações",
+"apat na panahon",
+"bốn mùa",
+"cuatro estaciones"
+],
+"everywhere": [
+"सबैतिर",
+"နေရာတိုင်း",
+"সর্বত্র",
+"везде",
+"por toda parte",
+"kahit saan",
+"khắp nơi",
+"en todas partes"
+],
+"to get sick": [
+"बिरामी पर्नु",
+"နေမကောင်းဖြစ်သည်",
+"অসুস্থ হওয়া",
+"заболеть",
+"ficar doente",
+"magkasakit",
+"bị ốm",
+"enfermarse"
+],
+"Mr., sir": [
+"श्रीमान्, महोदय",
+"ဦး၊ မစ္စတာ",
+"জনাব, মিস্টার",
+"господин",
+"senhor, Sr.",
+"G., ginoo",
+"ông, ngài",
+"Sr., señor"
+],
+"you (plural)": [
+"तिमीहरू, तपाईंहरू",
+"မင်းတို့၊ ခင်ဗျားတို့",
+"তোমরা, আপনারা",
+"вы (множественное число)",
+"vocês",
+"kayo",
+"các bạn",
+"ustedes"
+],
+"they, them": [
+"उनीहरू",
+"သူတို့",
+"তারা",
+"они",
+"eles, elas",
+"sila",
+"họ",
+"ellos, ellas"
+],
+"they, them (things, animals)": [
+"ती, तिनीहरू (वस्तु, जनावर)",
+"၎င်းတို့ (ပစ္စည်း၊ တိရစ္ဆာန်)",
+"সেগুলো (জিনিস, প্রাণী)",
+"они (о предметах, животных)",
+"eles, elas (coisas, animais)",
+"sila, mga iyon (bagay, hayop)",
+"chúng, chúng nó (vật, động vật)",
+"ellos, ellas (cosas, animales)"
+],
+"clear, obvious": [
+"स्पष्ट, प्रस्ट",
+"ရှင်းလင်းသော",
+"স্পষ্ট, পরিষ্কার",
+"ясный, понятный",
+"claro, óbvio",
+"malinaw",
+"rõ ràng",
+"claro, obvio"
+],
+"he, him": [
+"ऊ, उनी (पुरुष)",
+"သူ (ယောက်ျား)",
+"সে (পুরুষ)",
+"он",
+"ele",
+"siya (lalaki)",
+"anh ấy",
+"él"
+],
+"other": [
+"अर्को, अरू",
+"အခြား",
+"অন্য",
+"другой",
+"outro",
+"iba",
+"khác",
+"otro"
+],
+"bread": [
+"पाउरोटी",
+"ပေါင်မုန့်",
+"পাউরুটি",
+"хлеб",
+"pão",
+"tinapay",
+"bánh mì",
+"pan"
+],
+"schoolbag": [
+"स्कुल ब्याग",
+"ကျောင်းလွယ်အိတ်",
+"স্কুলব্যাগ",
+"школьная сумка, рюкзак",
+"mochila escolar",
+"bag pang-eskuwela",
+"cặp sách",
+"mochila escolar"
+],
+"supermarket": [
+"सुपरमार्केट",
+"စူပါမားကက်",
+"সুপারমার্কেট",
+"супермаркет",
+"supermercado",
+"supermarket",
+"siêu thị",
+"supermercado"
+],
+"city": [
+"सहर",
+"မြို့",
+"শহর",
+"город",
+"cidade",
+"lungsod",
+"thành phố",
+"ciudad"
+],
+"half a day": [
+"आधा दिन",
+"နေ့တစ်ဝက်",
+"আধা বেলা",
+"полдня",
+"meio período do dia",
+"kalahating araw",
+"nửa ngày",
+"medio día (rato)"
+],
+"Chinese character": [
+"चिनियाँ अक्षर",
+"တရုတ်စာလုံး",
+"চীনা অক্ষর",
+"иероглиф, китайские иероглифы",
+"caractere chinês",
+"karakter na Tsino",
+"chữ Hán",
+"carácter chino"
+],
+"Han clothing": [
+"हान पोसाक (परम्परागत)",
+"ဟန်ဝတ်စုံ (ရိုးရာ)",
+"হান পোশাক (ঐতিহ্যবাহী)",
+"ханьфу (традиционная одежда ханьцев)",
+"hanfu (roupa tradicional han)",
+"hanfu (tradisyonal na damit ng Han)",
+"Hán phục (trang phục truyền thống)",
+"hanfu (ropa tradicional han)"
+],
+"it": [
+"यो, त्यो (वस्तु, जनावर)",
+"၎င်း၊ အဲဒါ",
+"এটা, সেটা (জিনিস, প্রাণী)",
+"он, она, оно (о предметах, животных)",
+"ele, ela, isso (coisas, animais)",
+"ito, iyon (bagay, hayop)",
+"nó (vật, động vật)",
+"él, ella, ello (cosas, animales)"
+],
+"to fill in (a form)": [
+"भर्नु (फारम)",
+"ဖြည့်သည် (ပုံစံ)",
+"পূরণ করা (ফর্ম)",
+"заполнять (бланк)",
+"preencher (formulário)",
+"punan (ang form)",
+"điền (vào mẫu)",
+"llenar (un formulario)"
+],
+"driver": [
+"चालक",
+"ယာဉ်မောင်း",
+"চালক",
+"водитель",
+"motorista",
+"drayber",
+"tài xế",
+"conductor"
+],
+"lawsuit": [
+"मुद्दा",
+"တရားမှု",
+"মামলা",
+"судебный иск",
+"processo judicial",
+"kaso sa hukuman",
+"vụ kiện",
+"demanda"
+],
+"taxi": [
+"ट्याक्सी",
+"တက္ကစီ",
+"ট্যাক্সি",
+"такси",
+"táxi",
+"taksi",
+"taxi",
+"taxi"
+],
+"to go abroad": [
+"विदेश जानु",
+"နိုင်ငံခြားသွားသည်",
+"বিদেশে যাওয়া",
+"ехать за границу",
+"ir para o exterior",
+"mangibang-bansa",
+"ra nước ngoài",
+"ir al extranjero"
+],
+"to come out": [
+"बाहिर आउनु",
+"ထွက်လာသည်",
+"বেরিয়ে আসা",
+"выйти",
+"sair (para cá)",
+"lumabas",
+"đi ra (phía người nói)",
+"salir (hacia acá)"
+],
+"milk tea": [
+"दूध चिया",
+"နို့လက်ဖက်ရည် (milk tea)",
+"মিল্ক টি",
+"чай с молоком",
+"chá com leite",
+"milk tea",
+"trà sữa",
+"té con leche"
+],
+"(paternal) grandmother": [
+"हजुरआमा (बुबाकी आमा)",
+"အဘွား (အဖေ့ဘက်)",
+"দাদি",
+"бабушка (по отцу)",
+"avó (mãe do pai)",
+"lola (sa ama)",
+"bà nội",
+"abuela (madre del padre)"
+],
+"over there": [
+"उता, त्यता",
+"ဟိုဘက်",
+"ওখানে",
+"вон там",
+"ali, lá, daquele lado",
+"doon",
+"bên kia, đằng kia",
+"por allá"
+],
+"here, this side": [
+"यहाँ, यसतिर",
+"ဒီဘက်",
+"এখানে, এদিকে",
+"здесь, эта сторона",
+"aqui, deste lado",
+"dito, sa panig na ito",
+"bên này",
+"aquí, por este lado"
+],
+"correct, right": [
+"सही",
+"မှန်သော",
+"সঠিক",
+"правильный, верно",
+"certo, correto",
+"tama",
+"đúng",
+"correcto, cierto"
+],
+"sorry; excuse me": [
+"माफ गर्नुहोस्",
+"တောင်းပန်ပါတယ်",
+"দুঃখিত, মাফ করবেন",
+"извините; простите",
+"desculpe",
+"pasensiya na, paumanhin",
+"xin lỗi",
+"perdón, lo siento"
+],
+"to have a dialogue, talk": [
+"कुराकानी गर्नु",
+"စကားပြောသည်၊ ဆွေးနွေးသည်",
+"কথোপকথন করা",
+"вести диалог, беседовать",
+"dialogar, conversar",
+"makipag-usap",
+"đối thoại, nói chuyện",
+"dialogar, conversar"
+],
+"old, aged": [
+"बुढो, वृद्ध",
+"အသက်ကြီးသော",
+"বৃদ্ধ",
+"старый, пожилой",
+"velho, idoso",
+"matanda",
+"già, cao tuổi",
+"viejo, anciano"
+],
+"airport": [
+"विमानस्थल",
+"လေဆိပ်",
+"বিমানবন্দর",
+"аэропорт",
+"aeroporto",
+"paliparan",
+"sân bay",
+"aeropuerto"
+],
+"again, once more": [
+"फेरि, पुनः",
+"ထပ်၊ နောက်တစ်ခါ",
+"আবার, পুনরায়",
+"снова, ещё раз",
+"de novo, mais uma vez",
+"muli, ulit",
+"lại, nữa",
+"de nuevo, otra vez"
+],
+"once again": [
+"फेरि एकपटक",
+"နောက်တစ်ကြိမ်",
+"আবার একবার",
+"ещё раз",
+"mais uma vez",
+"minsan pa, muli",
+"một lần nữa",
+"una vez más"
+],
+"northwest": [
+"उत्तर-पश्चिम",
+"အနောက်မြောက်",
+"উত্তর-পশ্চিম",
+"северо-запад",
+"noroeste",
+"hilagang-kanluran",
+"tây bắc",
+"noroeste"
+],
+"now, at present": [
+"अहिले, वर्तमानमा",
+"အခု၊ ယခု",
+"এখন, বর্তমানে",
+"сейчас, теперь",
+"agora",
+"ngayon, sa kasalukuyan",
+"bây giờ, hiện nay",
+"ahora, en este momento"
+],
+"to be (at, in)": [
+"हुनु, छ (कुनै ठाउँमा)",
+"ရှိသည် (နေရာတွင်)",
+"থাকা, আছে (কোথাও)",
+"быть, находиться (где-то)",
+"estar (em)",
+"nasa, nasa isang lugar",
+"ở, có mặt",
+"estar (en)"
+],
+"ordinary people": [
+"साधारण जनता",
+"သာမန်ပြည်သူ",
+"সাধারণ মানুষ",
+"простой народ",
+"pessoas comuns",
+"karaniwang mamamayan",
+"dân thường",
+"gente común"
+],
+"general merchandise": [
+"विविध सामान",
+"ကုန်စုံပစ္စည်း",
+"নানা রকম পণ্য",
+"товары, универсальный ассортимент",
+"mercadorias variadas",
+"sari-saring paninda",
+"bách hóa",
+"mercancías variadas"
+],
+"not to have; there is not; (adv.) did not, have not (yet)": [
+"छैन, नहुनु",
+"မရှိ",
+"নেই, না থাকা",
+"не иметь; нет",
+"não ter; não há",
+"wala",
+"không có",
+"no tener; no hay"
+],
+"some (some people)": [
+"कोही, केही (मानिस)",
+"တချို့ (လူ)",
+"কিছু (কিছু মানুষ)",
+"некоторые (некоторые люди)",
+"algumas (algumas pessoas)",
+"may ilan (ilang tao)",
+"có (người…), một số",
+"algunos (algunas personas)"
+],
+"some, a few": [
+"केही, अलिकति",
+"တချို့၊ အနည်းငယ်",
+"কিছু, কয়েকজন",
+"несколько, немного",
+"alguns, uns poucos",
+"ilan, kaunti",
+"một số, vài",
+"algunos, unos cuantos"
+],
+"cook, chef": [
+"भान्से",
+"စားဖိုမှူး",
+"রাঁধুনি",
+"повар",
+"cozinheiro, chef",
+"kusinero, chef",
+"đầu bếp",
+"cocinero, chef"
+],
+"(early) morning": [
+"बिहान सबेरै",
+"မနက်စောစော",
+"ভোরবেলা",
+"утро, рано утром",
+"de manhã (cedo)",
+"umaga (maaga)",
+"sáng sớm",
+"por la mañana (temprano)"
+],
+"classmate, schoolmate": [
+"सहपाठी",
+"အတန်းဖော်",
+"সহপাঠী",
+"одноклассник, однокурсник",
+"colega de classe, colega de escola",
+"kaklase",
+"bạn cùng lớp, bạn học",
+"compañero de clase"
+],
+"different, not the same": [
+"फरक",
+"မတူသော၊ ကွဲပြားသော",
+"আলাদা, ভিন্ন",
+"разный, другой",
+"diferente",
+"iba, magkaiba",
+"khác, không giống",
+"diferente"
+],
+"colleague": [
+"सहकर्मी",
+"လုပ်ဖော်ကိုင်ဖက်",
+"সহকর্মী",
+"коллега, сотрудник",
+"colega, colega de trabalho",
+"kasamahan sa trabaho",
+"đồng nghiệp",
+"colega, compañero de trabajo"
+],
+"delicious, tasty": [
+"स्वादिष्ट, मिठो",
+"အရသာရှိသော",
+"সুস্বাদু",
+"вкусный",
+"gostoso, delicioso",
+"masarap",
+"ngon",
+"rico, delicioso"
+],
+"to be surprised": [
+"छक्क पर्नु",
+"အံ့သြသည်၊ လန့်သည်",
+"অবাক হওয়া",
+"удивляться",
+"assustar-se, surpreender-se",
+"magulat",
+"ngạc nhiên, giật mình",
+"asustarse, sorprenderse"
+],
+"(question particle)": [
+"(प्रश्नवाचक कण)",
+"(မေးခွန်းစကားလုံး) … လား",
+"(প্রশ্নসূচক অব্যয়) কি?",
+"(вопросительная частица)",
+"(partícula interrogativa)",
+"(partikulo ng tanong) ba?",
+"(trợ từ nghi vấn) … không?",
+"(partícula interrogativa)"
+],
+"years old": [
+"वर्ष (उमेर)",
+"နှစ် (အသက်)",
+"বছর (বয়স)",
+"лет",
+"anos (de idade)",
+"taong gulang",
+"tuổi",
+"años (de edad)"
+],
+"New Year money gift": [
+"नयाँ वर्षको दक्षिणा (बालबालिकालाई)",
+"နှစ်သစ်ကူး မုန့်ဖိုး",
+"নববর্ষের সালামি (শিশুদের)",
+"новогодний денежный подарок детям",
+"dinheiro de presente de Ano Novo para crianças",
+"aginaldo sa Bagong Taon",
+"tiền mừng tuổi, tiền lì xì",
+"dinero de regalo de Año Nuevo"
+],
+"age (spoken)": [
+"उमेर",
+"အသက်",
+"বয়স",
+"возраст",
+"idade",
+"edad",
+"tuổi",
+"edad"
+],
+"to return, go back": [
+"फर्कनु",
+"ပြန်သည်",
+"ফেরা",
+"возвращаться",
+"voltar",
+"bumalik, umuwi",
+"về, trở về",
+"volver, regresar"
+],
+"to come back": [
+"फर्केर आउनु",
+"ပြန်လာသည်",
+"ফিরে আসা",
+"вернуться (сюда)",
+"voltar (para cá)",
+"bumalik (papunta rito)",
+"về đây, quay lại đây",
+"regresar (hacia acá)"
+],
+"to go back": [
+"फर्केर जानु",
+"ပြန်သွားသည်",
+"ফিরে যাওয়া",
+"вернуться (туда)",
+"voltar (para lá)",
+"bumalik (papunta roon)",
+"đi về, quay về đó",
+"regresar (hacia allá)"
+],
+"first, in advance": [
+"पहिले, अगाडि नै",
+"အရင်၊ ကြိုတင်၍",
+"আগে, প্রথমে",
+"сначала, заранее",
+"primeiro, antes",
+"una, muna",
+"trước, trước tiên",
+"primero, antes"
+],
+"first of all": [
+"सबैभन्दा पहिले",
+"ပထမဆုံးအနေဖြင့်",
+"প্রথমে",
+"прежде всего",
+"em primeiro lugar",
+"una sa lahat",
+"trước hết",
+"en primer lugar"
+],
+"to rest, take a break": [
+"आराम गर्नु",
+"အနားယူသည်",
+"বিশ্রাম নেওয়া",
+"отдыхать",
+"descansar, fazer uma pausa",
+"magpahinga",
+"nghỉ ngơi, nghỉ giải lao",
+"descansar, tomarse un descanso"
+],
+"to take a vacation": [
+"बिदा लिनु",
+"ခွင့်ယူသည်",
+"ছুটি নেওয়া",
+"взять отпуск",
+"tirar férias",
+"magbakasyon",
+"nghỉ phép",
+"tomarse unas vacaciones"
+],
+"to retire": [
+"अवकाश लिनु (सेवानिवृत्त)",
+"အငြိမ်းစားယူသည်",
+"অবসর নেওয়া",
+"выйти на пенсию",
+"aposentar-se",
+"magretiro",
+"nghỉ hưu",
+"jubilarse"
+],
+"(measure word for clothes, matters)": [
+"(लुगा, कुरा गन्ने शब्द)",
+"ထည်၊ ခု (အဝတ်၊ ကိစ္စ ရေတွက်)",
+"(কাপড়, বিষয় গোনার শব্দ)",
+"(счётное слово для одежды и дел)",
+"(contador para roupas e assuntos)",
+"(pambilang ng damit at mga bagay-bagay)",
+"cái, chiếc; việc (lượng từ cho quần áo, sự việc)",
+"(clasificador para ropa y asuntos)"
+],
+"mail": [
+"हुलाक, चिठीपत्र",
+"စာ၊ စာပို့ပစ္စည်း",
+"ডাক, চিঠিপত্র",
+"почта",
+"correio",
+"koreo",
+"bưu phẩm, thư",
+"correo"
+],
+"condition": [
+"सर्त, अवस्था",
+"အခြေအနေ၊ သတ်မှတ်ချက်",
+"শর্ত, অবস্থা",
+"условие",
+"condição",
+"kondisyon",
+"điều kiện",
+"condición"
+],
+"back, behind": [
+"पछाडि",
+"နောက်ဘက်",
+"পেছনে",
+"сзади, задняя часть",
+"atrás, parte de trás",
+"likod, sa likod",
+"phía sau, đằng sau",
+"atrás, parte de atrás"
+],
+"afterwards, later": [
+"त्यसपछि, पछि",
+"နောက်ပိုင်း၊ အဲဒီနောက်",
+"তারপর, পরে",
+"после, позже",
+"depois, mais tarde",
+"pagkatapos, kalaunan",
+"sau đó, sau này",
+"después, más tarde"
+],
+"can (learned skill)": [
+"गर्न जान्नु",
+"တတ်သည်",
+"পারা (শেখা দক্ষতা)",
+"уметь",
+"saber (fazer)",
+"marunong",
+"biết (làm)",
+"saber (hacer)"
+],
+"a moment, a little while": [
+"एकछिन",
+"ခဏ",
+"কিছুক্ষণ",
+"некоторое время, минутка",
+"um momento, um tempinho",
+"sandali, saglit",
+"một lát",
+"un momento, un rato"
+],
+"meeting, conference": [
+"बैठक, सम्मेलन",
+"အစည်းအဝေး",
+"সভা, সম্মেলন",
+"собрание, конференция",
+"reunião, conferência",
+"pulong, kumperensya",
+"cuộc họp, hội nghị",
+"reunión, conferencia"
+],
+"full name": [
+"पूरा नाम",
+"အမည်အပြည့်အစုံ",
+"পূর্ণ নাম",
+"фамилия и имя",
+"nome completo",
+"buong pangalan",
+"họ tên",
+"nombre completo"
+],
+"name; (measure) for people; place, rank (first place)": [
+"नाम; (मानिस गन्ने); स्थान",
+"အမည်; (လူ ရေတွက်); အဆင့်နေရာ",
+"নাম; (মানুষ গোনার শব্দ); স্থান",
+"имя; (счётное слово для людей); место (в рейтинге)",
+"nome; (contador para pessoas); colocação",
+"pangalan; (pambilang ng tao); puwesto",
+"tên; (lượng từ cho người); thứ hạng",
+"nombre; (clasificador para personas); puesto"
+],
+"many, much": [
+"धेरै",
+"များသော",
+"অনেক",
+"много",
+"muito, muitos",
+"marami",
+"nhiều",
+"muchos, mucho"
+],
+"many, a lot of": [
+"थुप्रै",
+"အများကြီး",
+"অনেক, প্রচুর",
+"очень много",
+"muitos, um monte de",
+"napakarami",
+"nhiều, rất nhiều",
+"muchos, un montón de"
+],
+"overcoat": [
+"ओभरकोट",
+"ကုတ်အင်္ကျီရှည်",
+"ওভারকোট",
+"пальто",
+"casaco",
+"overcoat, makapal na amerikana",
+"áo khoác",
+"abrigo"
+],
+"jacket, top": [
+"माथि लगाउने लुगा, ज्याकेट",
+"အင်္ကျီ၊ ဂျာကင်",
+"জ্যাকেট, ওপরের জামা",
+"куртка, верх (одежды)",
+"jaqueta, parte de cima (roupa)",
+"dyaket, pang-itaas",
+"áo khoác, áo",
+"chaqueta, prenda de arriba"
+],
+"excuse me, may I ask": [
+"एउटा कुरा सोधौँ, माफ गर्नुहोस्",
+"တစ်ဆိတ်လောက် မေးပါရစေ",
+"মাফ করবেন, একটা কথা জিজ্ঞেস করি",
+"скажите, пожалуйста; можно спросить",
+"com licença, posso perguntar?",
+"mawalang-galang, puwedeng magtanong",
+"xin hỏi, cho hỏi",
+"disculpe, ¿puedo preguntarle?"
+],
+"to ask": [
+"सोध्नु",
+"မေးသည်",
+"জিজ্ঞাসা করা",
+"спрашивать",
+"perguntar",
+"magtanong",
+"hỏi",
+"preguntar"
+],
+"it doesn't matter; that's all right": [
+"केही छैन, ठीकै छ",
+"ကိစ္စမရှိပါဘူး",
+"কোনো ব্যাপার না",
+"ничего страшного; неважно",
+"não faz mal; tudo bem",
+"walang problema; ayos lang",
+"không sao",
+"no importa; no pasa nada"
+],
+"to turn off (a phone, computer)": [
+"बन्द गर्नु (फोन, कम्प्युटर)",
+"ပိတ်သည် (ဖုန်း၊ ကွန်ပျူတာ)",
+"বন্ধ করা (ফোন, কম্পিউটার)",
+"выключать (телефон, компьютер)",
+"desligar (celular, computador)",
+"patayin (telepono, kompyuter)",
+"tắt máy (điện thoại, máy tính)",
+"apagar (teléfono, computadora)"
+],
+"relation, relationship": [
+"सम्बन्ध",
+"ဆက်ဆံရေး၊ ဆက်စပ်မှု",
+"সম্পর্ক",
+"отношение, связь",
+"relação, relacionamento",
+"relasyon, kaugnayan",
+"quan hệ",
+"relación, vínculo"
+],
+"(cooked) rice": [
+"भात",
+"ထမင်း",
+"ভাত",
+"варёный рис",
+"arroz cozido",
+"kanin",
+"cơm",
+"arroz cocido"
+],
+"meter": [
+"मिटर",
+"မီတာ",
+"মিটার",
+"метр",
+"metro",
+"metro",
+"mét",
+"metro"
+],
+"rice (uncooked)": [
+"चामल",
+"ဆန်",
+"চাল",
+"рис (сырой)",
+"arroz cru",
+"bigas",
+"gạo",
+"arroz crudo"
+],
+"busy": [
+"व्यस्त",
+"အလုပ်များသော",
+"ব্যস্ত",
+"занятый",
+"ocupado",
+"abala",
+"bận",
+"ocupado"
+],
+"to help, do a favor": [
+"मद्दत गर्नु",
+"ကူညီသည်",
+"সাহায্য করা",
+"помогать",
+"ajudar",
+"tumulong",
+"giúp đỡ",
+"ayudar"
+],
+"hurriedly": [
+"हतार-हतार",
+"အလျင်အမြန်",
+"তাড়াহুড়ো করে",
+"торопливо, поспешно",
+"apressadamente",
+"nagmamadali",
+"vội vàng",
+"apresuradamente"
+],
+"happy, glad": [
+"खुसी, प्रसन्न",
+"ပျော်ရွှင်၊ ဝမ်းသာ",
+"খুশি, আনন্দিত",
+"радостный, довольный",
+"feliz, contente",
+"masaya, tuwang-tuwa",
+"vui, mừng",
+"feliz, contento"
+],
+"interest": [
+"रुचि",
+"စိတ်ဝင်စားမှု",
+"আগ্রহ",
+"интерес",
+"interesse",
+"interes",
+"hứng thú, sở thích",
+"interés"
+],
+"to be interested (in)": [
+"रुचि हुनु",
+"စိတ်ဝင်စားသည်",
+"আগ্রহী হওয়া",
+"интересоваться",
+"ter interesse (em)",
+"maging interesado",
+"có hứng thú (với)",
+"interesarse (por)"
+],
+"character, written word": [
+"अक्षर",
+"စာလုံး",
+"অক্ষর",
+"иероглиф, письменный знак",
+"caractere, letra",
+"karakter, titik",
+"chữ",
+"carácter, letra"
+],
+"good-looking": [
+"सुन्दर",
+"လှသော၊ ကြည့်ကောင်းသော",
+"সুন্দর",
+"красивый",
+"bonito",
+"maganda, guwapo",
+"đẹp",
+"bonito, guapo"
+],
+"pleasant to hear": [
+"सुन्दा मीठो",
+"နားထောင်ကောင်းသော",
+"শুনতে ভালো",
+"приятный на слух",
+"agradável de ouvir",
+"kaaya-ayang pakinggan",
+"hay, êm tai",
+"agradable de escuchar"
+],
+"they, them (female)": [
+"उनीहरू (महिला)",
+"သူမတို့",
+"তারা (নারী)",
+"они (о женщинах)",
+"elas",
+"sila (kababaihan)",
+"họ, các cô ấy",
+"ellas"
+],
+"she, her": [
+"उनी (महिला)",
+"သူမ",
+"সে (নারী)",
+"она",
+"ela",
+"siya (babae)",
+"cô ấy",
+"ella"
+],
+"mom, mother": [
+"आमा",
+"အမေ",
+"মা",
+"мама",
+"mãe, mamãe",
+"nanay",
+"mẹ",
+"mamá"
+],
+"auntie (older woman)": [
+"आन्टी (पाको महिलालाई)",
+"အဒေါ်၊ အန်တီ",
+"খালা, চাচি (বয়স্ক নারীকে)",
+"тётя, тётушка (обращение к пожилой женщине)",
+"tia, senhora (tratamento)",
+"ale, tiya (sa nakatatandang babae)",
+"bác gái (cách gọi phụ nữ lớn tuổi)",
+"tía, señora (tratamiento)"
+],
+"to like, be fond of": [
+"मन पराउनु",
+"ကြိုက်သည်",
+"পছন্দ করা",
+"нравиться, любить",
+"gostar de",
+"gusto, magustuhan",
+"thích",
+"gustar"
+],
+"to welcome": [
+"स्वागत गर्नु",
+"ကြိုဆိုသည်",
+"স্বাগত জানানো",
+"приветствовать, встречать",
+"dar as boas-vindas",
+"salubungin",
+"chào đón",
+"dar la bienvenida"
+],
+"joyful": [
+"रमाइलो, आनन्दित",
+"ပျော်ရွှင်သော",
+"আনন্দময়",
+"радостный",
+"alegre",
+"masaya",
+"vui vẻ",
+"alegre"
+],
+"to purchase": [
+"किन्नु",
+"ဝယ်ယူသည်",
+"কেনা",
+"покупать",
+"comprar",
+"bumili",
+"mua, mua sắm",
+"comprar"
+],
+"business, trade": [
+"व्यापार",
+"အရောင်းအဝယ်",
+"ব্যবসা, বাণিজ্য",
+"торговля, бизнес",
+"negócio, comércio",
+"negosyo, kalakalan",
+"buôn bán",
+"negocios, comercio"
+],
+"to look for": [
+"खोज्नु",
+"ရှာသည်",
+"খোঁজা",
+"искать",
+"procurar",
+"hanapin",
+"tìm",
+"buscar"
+],
+"to look for, search": [
+"खोजी गर्नु",
+"ရှာဖွေစစ်ဆေးသည်",
+"খুঁজে দেখা",
+"искать, находить (информацию)",
+"pesquisar, procurar",
+"hanapin, saliksikin",
+"tra tìm",
+"buscar, consultar"
+],
+"yuan (spoken)": [
+"युआन (बोलीचाली)",
+"ယွမ် (ပြောစကား)",
+"ইউয়ান (কথ্য)",
+"юань (разговорное)",
+"yuan (coloquial)",
+"yuan (sa usapan)",
+"đồng (tệ, khẩu ngữ)",
+"yuan (coloquial)"
+],
+"the same place": [
+"एउटै ठाउँ",
+"တစ်နေရာတည်း",
+"একই জায়গা",
+"то же место",
+"o mesmo lugar",
+"iisang lugar",
+"cùng một chỗ",
+"el mismo lugar"
+],
+"plate": [
+"प्लेट (टेक्टोनिक)",
+"မြေထုချပ်",
+"প্লেট (টেকটনিক)",
+"плита (литосферная)",
+"placa (tectônica)",
+"plate (tektoniko)",
+"mảng (kiến tạo)",
+"placa (tectónica)"
+],
+"two (used before measure words)": [
+"दुई (गन्ने शब्दअघि)",
+"နှစ် (ရေတွက်ပုဒ်ရှေ့)",
+"দুই (গোনার শব্দের আগে)",
+"два (со счётными словами)",
+"dois (com contadores)",
+"dalawa (bago ang pambilang)",
+"hai (dùng trước lượng từ)",
+"dos (con clasificadores)"
+],
+"both banks, both sides": [
+"दुवै किनार, दुवै पक्ष",
+"ကမ်းနှစ်ဖက်၊ နှစ်ဖက်",
+"দুই পাড়, দুই পক্ষ",
+"оба берега реки, обе стороны",
+"as duas margens, os dois lados",
+"magkabilang pampang, magkabilang panig",
+"hai bờ",
+"ambas orillas, ambos lados"
+],
+"two poles": [
+"दुई ध्रुव",
+"ဝင်ရိုးစွန်းနှစ်ဖက်",
+"দুই মেরু",
+"два полюса",
+"dois polos",
+"dalawang polo",
+"hai cực",
+"dos polos"
+],
+"to give medical treatment": [
+"उपचार गर्नु",
+"ဆေးကုသည်",
+"চিকিৎসা করা",
+"оказывать медицинскую помощь",
+"tratar (medicina)",
+"manggamot",
+"chữa bệnh, y tế",
+"dar tratamiento médico"
+],
+"still": [
+"अझै",
+"… သေးသည်၊ ဆဲ",
+"এখনও",
+"всё ещё",
+"ainda",
+"pa rin, pa",
+"vẫn, còn",
+"todavía"
+],
+"to return": [
+"फिर्ता गर्नु",
+"ပြန်ပေးသည်",
+"ফেরত দেওয়া",
+"возвращать что-либо",
+"devolver algo",
+"isauli",
+"trả lại",
+"devolver algo"
+],
+"to come over": [
+"यता आउनु",
+"လာသည် (ဒီဘက်)",
+"এদিকে আসা",
+"подходить (сюда)",
+"vir aqui",
+"lumapit (papunta rito)",
+"qua đây",
+"venir"
+],
+"time, moment (when …)": [
+"बेला, समय",
+"အချိန်၊ … တုန်းက",
+"সময় (যখন…)",
+"время, момент (когда…)",
+"momento, hora (quando…)",
+"oras, panahon (kapag…)",
+"lúc, khi",
+"momento (cuando…)"
+],
+"here": [
+"यहाँ",
+"ဒီမှာ",
+"এখানে",
+"здесь",
+"aqui",
+"dito",
+"ở đây",
+"aquí"
+],
+"male": [
+"पुरुष",
+"ယောက်ျား၊ အမျိုးသား",
+"পুরুষ",
+"мужской, мужчина",
+"masculino, homem",
+"lalaki",
+"nam",
+"masculino, hombre"
+],
+"to listen, hear": [
+"सुन्नु",
+"နားထောင်သည်",
+"শোনা",
+"слушать, слышать",
+"ouvir, escutar",
+"makinig",
+"nghe, lắng nghe",
+"escuchar, oír"
+],
+"(particle) let's …": [
+"(निपात) …औँ (प्रस्ताव)",
+"(ဝိဘတ်) … ရအောင်",
+"(অব্যয়) চলো …",
+"(частица) давай(те)…",
+"(partícula) vamos…",
+"(partikulo) … tayo",
+"(trợ từ) … đi, … nào",
+"(partícula) vamos a…"
+],
+"bar": [
+"बार (रक्सी पसल)",
+"ဘား (အရက်ဆိုင်)",
+"বার (পানশালা)",
+"бар",
+"bar",
+"bar",
+"quán bar",
+"bar"
+],
+"internet cafe": [
+"इन्टरनेट क्याफे",
+"အင်တာနက်ကဖေး",
+"ইন্টারনেট ক্যাফে",
+"интернет-кафе",
+"cybercafé",
+"internet cafe",
+"quán cà phê internet",
+"cibercafé"
+],
+"we, us": [
+"हामी",
+"ကျွန်တော်တို့၊ ကျွန်မတို့",
+"আমরা",
+"мы",
+"nós",
+"tayo, kami",
+"chúng tôi, chúng ta",
+"nosotros"
+],
+"I, me": [
+"म",
+"ကျွန်တော်၊ ကျွန်မ",
+"আমি",
+"я",
+"eu",
+"ako",
+"tôi",
+"yo"
+],
+"hello": [
+"नमस्ते",
+"မင်္ဂလာပါ",
+"হ্যালো",
+"здравствуйте",
+"olá",
+"kumusta",
+"xin chào",
+"hola"
+],
+"you": [
+"तिमी, तपाईं",
+"မင်း၊ ခင်ဗျား၊ ရှင်",
+"তুমি",
+"ты",
+"você",
+"ikaw",
+"bạn",
+"tú"
+],
+"to live, reside": [
+"बस्नु (बसोबास)",
+"နေထိုင်သည်",
+"বাস করা, থাকা",
+"жить, проживать",
+"morar, residir",
+"manirahan, tumira",
+"sống, cư trú",
+"vivir, residir"
+],
+"to be hospitalized": [
+"अस्पताल भर्ना हुनु",
+"ဆေးရုံတက်သည်",
+"হাসপাতালে ভর্তি হওয়া",
+"лечь в больницу",
+"ser internado",
+"maospital",
+"nằm viện, nhập viện",
+"ser internado en el hospital"
+],
+"to check in (at a hotel)": [
+"होटलमा चेक-इन गर्नु",
+"ဟိုတယ်ဝင်သည် (check in)",
+"হোটেলে ওঠা",
+"заселяться в отель",
+"fazer o check-in em um hotel",
+"mag-check in sa hotel",
+"nhận phòng (khách sạn)",
+"registrarse en un hotel"
+],
+"to sit": [
+"बस्नु (सिटमा)",
+"ထိုင်သည်",
+"বসা",
+"сидеть",
+"sentar-se",
+"umupo",
+"ngồi",
+"sentarse"
+],
+"to ride, take (a vehicle)": [
+"चढ्नु (सवारी)",
+"စီးသည် (ယာဉ်)",
+"চড়া (গাড়িতে)",
+"ехать (на транспорте)",
+"ir de, pegar (transporte)",
+"sumakay",
+"đi, lên (xe, tàu…)",
+"ir en, tomar (transporte)"
+],
+"to be located": [
+"अवस्थित हुनु",
+"တည်ရှိသည်",
+"অবস্থিত হওয়া",
+"находиться",
+"estar localizado",
+"matatagpuan sa",
+"tọa lạc, nằm ở",
+"estar ubicado"
+],
+"noodles": [
+"नुडल्स",
+"ခေါက်ဆွဲ",
+"নুডলস",
+"лапша",
+"macarrão",
+"pansit, noodles",
+"mì",
+"fideos"
+],
+"(measure word for long, narrow things: rivers, roads, fish)": [
+"(लामो वस्तु गन्ने शब्द: नदी, बाटो, माछा)",
+"သွယ်၊ ချောင်း (ရှည်သောအရာ ရေတွက်)",
+"(লম্বা জিনিস গোনার শব্দ: নদী, রাস্তা, মাছ)",
+"(счётное слово для длинных предметов: рек, дорог, рыб)",
+"(contador para coisas longas: rios, ruas, peixes)",
+"(pambilang ng mahahabang bagay: ilog, daan, isda)",
+"con, cái (lượng từ cho vật dài: sông, đường, cá)",
+"(clasificador para cosas largas: ríos, caminos, peces)"
+],
+"hotel": [
+"होटल",
+"ဟိုတယ်",
+"হোটেল",
+"отель",
+"hotel",
+"hotel",
+"khách sạn, nhà hàng",
+"hotel"
+],
+"dinner, supper": [
+"बेलुकाको खाना",
+"ညစာ",
+"রাতের খাবার",
+"ужин",
+"jantar",
+"hapunan",
+"bữa tối",
+"cena"
+],
+"to contact, connect": [
+"सम्पर्क गर्नु",
+"ဆက်သွယ်သည်",
+"যোগাযোগ করা",
+"связаться",
+"entrar em contato",
+"makipag-ugnayan",
+"liên lạc",
+"contactar"
+],
+"bed": [
+"खाट, ओछ्यान",
+"ကုတင်",
+"বিছানা",
+"кровать",
+"cama",
+"kama",
+"giường",
+"cama"
+],
+"bed sheet": [
+"तन्ना",
+"အိပ်ရာခင်း",
+"বিছানার চাদর",
+"простыня",
+"lençol",
+"kobre-kama",
+"ga giường",
+"sábana"
+],
+"cold": [
+"जाडो, चिसो",
+"အေး",
+"ঠান্ডা",
+"холодный",
+"frio",
+"malamig",
+"lạnh",
+"frío"
+],
+"calm, sober": [
+"शान्त, धैर्यवान्",
+"တည်ငြိမ်သော",
+"শান্ত, ধীরস্থির",
+"спокойный, хладнокровный",
+"calmo, sereno",
+"kalmado",
+"bình tĩnh",
+"tranquilo, sereno"
+],
+"(measure word for rooms)": [
+"(कोठा गन्ने शब्द)",
+"ခန်း (အခန်း ရေတွက်)",
+"(ঘর গোনার শব্দ)",
+"(счётное слово для комнат)",
+"(contador para cômodos)",
+"(pambilang ng silid)",
+"căn, phòng (lượng từ cho phòng)",
+"(clasificador para habitaciones)"
+],
+"brothers": [
+"दाजुभाइ",
+"ညီအစ်ကိုများ",
+"ভাই",
+"братья",
+"irmãos",
+"mga kapatid na lalaki",
+"anh em",
+"hermanos"
+],
+"it's nothing, I'm fine": [
+"केही छैन, म ठीक छु",
+"ကိစ္စမရှိဘူး၊ အဆင်ပြေပါတယ်",
+"কিছু না, ঠিক আছি",
+"ничего, всё в порядке",
+"não foi nada, está tudo bem",
+"wala iyon, ayos lang ako",
+"không sao, không có gì",
+"no es nada, estoy bien"
+],
+"knowledge": [
+"ज्ञान",
+"ဗဟုသုတ",
+"জ্ঞান",
+"знание",
+"conhecimento",
+"kaalaman",
+"kiến thức",
+"conocimiento"
+],
+"common sense, general knowledge": [
+"सामान्य ज्ञान",
+"အထွေထွေဗဟုသုတ",
+"সাধারণ জ্ঞান",
+"общеизвестные знания, здравый смысл",
+"conhecimento geral, senso comum",
+"karaniwang kaalaman",
+"kiến thức phổ thông, thường thức",
+"conocimientos generales, sentido común"
+],
+"(chicken) egg": [
+"कुखुराको अण्डा",
+"ကြက်ဥ",
+"মুরগির ডিম",
+"куриное яйцо",
+"ovo de galinha",
+"itlog ng manok",
+"trứng gà",
+"huevo de gallina"
+],
+"chicken": [
+"कुखुरा",
+"ကြက်",
+"মুরগি",
+"курица",
+"galinha, frango",
+"manok",
+"gà",
+"gallina, pollo"
+],
+"to stand out from the crowd": [
+"भीडबाट फरक देखिनु",
+"လူအများထဲတွင် ထင်ရှားသည်",
+"ভিড়ের মধ্যে আলাদা হয়ে ওঠা",
+"выделяться из толпы",
+"destacar-se da multidão",
+"namumukod-tangi",
+"hạc giữa bầy gà, nổi bật",
+"destacar entre la multitud"
+],
+"fun, amusing": [
+"रमाइलो",
+"ပျော်စရာကောင်းသော",
+"মজার",
+"забавный, весёлый",
+"divertido, engraçado",
+"nakakatuwa, masaya",
+"vui, thú vị",
+"divertido, entretenido"
+],
+"to play, have fun": [
+"खेल्नु, रमाइलो गर्नु",
+"ကစားသည်",
+"খেলা, মজা করা",
+"играть, развлекаться",
+"brincar, divertir-se",
+"maglaro, magsaya",
+"chơi",
+"jugar, divertirse"
+],
+"to play, go sightseeing": [
+"घुमफिर गर्नु",
+"လည်ပတ်သည်",
+"বেড়ানো",
+"гулять, осматривать достопримечательности",
+"passear",
+"mamasyal",
+"đi chơi, du ngoạn",
+"pasear, hacer turismo"
+],
+"to discover, find, notice": [
+"पत्ता लगाउनु, थाहा पाउनु",
+"ရှာတွေ့သည်၊ သတိထားမိသည်",
+"আবিষ্কার করা, টের পাওয়া",
+"открыть, заметить",
+"descobrir, perceber",
+"matuklasan, mapansin",
+"phát hiện, nhận ra",
+"descubrir, notar"
+],
+"to show, express": [
+"देखाउनु, व्यक्त गर्नु",
+"ပြသည်၊ ဖော်ပြသည်",
+"দেখানো, প্রকাশ করা",
+"показывать, выражать",
+"mostrar, expressar",
+"ipakita, ipahayag",
+"thể hiện, bày tỏ",
+"mostrar, expresar"
+],
+"apple": [
+"स्याउ",
+"ပန်းသီး",
+"আপেল",
+"яблоко",
+"maçã",
+"mansanas",
+"táo",
+"manzana"
+],
+"to drink a toast, cheers": [
+"चियर्स गर्नु",
+"ခွက်ချင်းတိုက် သောက်သည်",
+"চিয়ার্স করা, পান করা",
+"пить до дна, «за здоровье!»",
+"brindar; saúde!",
+"mag-toast, tagay",
+"cạn ly, nâng cốc",
+"brindar; ¡salud!"
+],
+"trophy": [
+"ट्रफी",
+"ဆုဖလား",
+"ট্রফি, কাপ",
+"кубок (приз)",
+"troféu, taça",
+"tropeo",
+"cúp (giải thưởng)",
+"trofeo, copa"
+],
+"matter, thing": [
+"कुरा, काम",
+"ကိစ္စ၊ အရေး",
+"বিষয়, কাজ",
+"дело",
+"assunto, coisa",
+"bagay, pangyayari",
+"việc, chuyện",
+"asunto, cosa"
+],
+"raincoat": [
+"रेनकोट",
+"မိုးကာ",
+"রেইনকোট",
+"дождевик",
+"capa de chuva",
+"kapote",
+"áo mưa",
+"impermeable"
+],
+"to deliver (food)": [
+"खाना डेलिभरी",
+"အစားအစာ အိမ်အရောက်ပို့",
+"খাবার ডেলিভারি",
+"доставка еды",
+"entrega de comida",
+"food delivery",
+"đồ ăn giao tận nơi",
+"comida a domicilio"
+],
+"to be late": [
+"ढिलो आउनु",
+"နောက်ကျသည်",
+"দেরিতে আসা",
+"опаздывать",
+"chegar atrasado",
+"mahuli sa oras",
+"đến muộn",
+"llegar tarde"
+],
+"Africa": [
+"अफ्रिका",
+"အာဖရိက",
+"আফ্রিকা",
+"Африка",
+"África",
+"Aprika",
+"châu Phi",
+"África"
+],
+"unless": [
+"…बाहेक, नभएसम्म",
+"မဟုတ်လျှင်၊ … မှလွဲ၍",
+"যদি না",
+"если только",
+"a menos que",
+"maliban kung",
+"trừ khi",
+"a menos que"
+],
+"those": [
+"ती",
+"ဟိုဟာတွေ၊ အဲဒါတွေ",
+"সেগুলো",
+"те",
+"aqueles",
+"mga iyon",
+"những cái đó",
+"esos"
+],
+"which (ones)": [
+"कुन-कुन",
+"ဘယ်ဟာတွေ",
+"কোনগুলো",
+"какие",
+"quais",
+"alin-alin",
+"những … nào",
+"cuáles"
+],
+"if": [
+"यदि",
+"အကယ်၍ … လျှင်",
+"যদি",
+"если",
+"se",
+"kung",
+"nếu",
+"si"
+],
+"country, nation": [
+"देश",
+"နိုင်ငံ",
+"দেশ",
+"страна",
+"país, nação",
+"bansa",
+"quốc gia, đất nước",
+"país, nación"
+],
+"smart, clever": [
+"चतुर, चलाख",
+"ဉာဏ်ကောင်းသော",
+"বুদ্ধিমান",
+"умный, сообразительный",
+"inteligente, esperto",
+"matalino",
+"thông minh, khôn ngoan",
+"inteligente, astuto"
+],
+"(particle) and …? what about …?": [
+"(निपात) … नि?",
+"(ဝိဘတ်) … ကော။",
+"(অব্যয়) আর … ?",
+"(частица) а …?",
+"(partícula) e …?",
+"(partikulo) paano naman ang …?",
+"(trợ từ) còn … thì sao?",
+"(partícula) ¿y …?"
+],
+"to notify": [
+"सूचना दिनु",
+"အကြောင်းကြားသည်",
+"জানানো",
+"уведомлять",
+"notificar",
+"magpaabot, ipaalam",
+"thông báo",
+"notificar"
+],
+"with": [
+"र, सँग",
+"နှင့်",
+"এবং, সঙ্গে",
+"и, с",
+"e, com",
+"at, kasama",
+"và, với",
+"y, con"
+],
+"warm": [
+"न्यानो",
+"နွေးသော",
+"গরম, উষ্ণ",
+"тёплый",
+"morno, quentinho",
+"mainit-init",
+"ấm áp",
+"cálido"
+],
+"peace": [
+"शान्ति",
+"ငြိမ်းချမ်းရေး",
+"শান্তি",
+"мир",
+"paz",
+"kapayapaan",
+"hòa bình",
+"paz"
+],
+"(particle) 's; links a modifier to a noun": [
+"(निपात) को; विशेषणलाई नामसँग जोड्छ",
+"(ဝိဘတ်) ၏၊ သော; နာမ်ကို ဆက်စပ်ပေးသည်",
+"(অব্যয়) -র; বিশেষণকে বিশেষ্যের সঙ্গে জোড়ে",
+"(частица) связывает определение с существительным",
+"(partícula) de; liga o modificador ao substantivo",
+"(partikulo) na/ng; nag-uugnay ng panuring sa pangngalan",
+"(trợ từ) của; nối định ngữ với danh từ",
+"(partícula) de; une el modificador con el sustantivo"
+],
+"dad, father": [
+"बुबा",
+"အဖေ",
+"বাবা",
+"папа, отец",
+"pai",
+"tatay",
+"bố, cha",
+"papá, padre"
+],
+"comfortable": [
+"आरामदायी",
+"သက်သောင့်သက်သာရှိသော",
+"আরামদায়ক",
+"удобный",
+"confortável",
+"komportable",
+"thoải mái",
+"cómodo"
+],
+"to serve, provide service": [
+"सेवा गर्नु",
+"ဝန်ဆောင်မှုပေးသည်",
+"সেবা দেওয়া",
+"обслуживать, предоставлять услуги",
+"servir, prestar serviço",
+"maglingkod",
+"phục vụ, cung cấp dịch vụ",
+"servir, prestar servicio"
+],
+"desperate people take desperate measures": [
+"बाध्य परेपछि मानिस जे पनि गर्छ",
+"အကျပ်ရောက်လျှင် ဘာမဆို လုပ်တတ်သည်",
+"মরিয়া হলে মানুষ সব করতে পারে",
+"в отчаянии пойдёшь на всё",
+"quem está desesperado é capaz de tudo",
+"kapag desperado, kahit ano ay gagawin",
+"chó cùng rứt giậu",
+"quien está desesperado es capaz de todo"
+],
+"shop, store": [
+"पसल",
+"ဆိုင်",
+"দোকান",
+"магазин",
+"loja",
+"tindahan",
+"cửa hàng",
+"tienda"
+],
+"to go to school": [
+"विद्यालय जानु",
+"ကျောင်းသွားသည်",
+"স্কুলে যাওয়া",
+"ходить в школу",
+"ir à escola",
+"pumasok sa paaralan",
+"đi học",
+"ir a la escuela"
+],
+"cheap, inexpensive": [
+"सस्तो",
+"ဈေးပေါသော",
+"সস্তা",
+"дешёвый",
+"barato, de baixo custo",
+"mura",
+"rẻ",
+"barato, económico"
+],
+"to be unsuitable": [
+"उपयुक्त नहुनु",
+"မသင့်လျော်",
+"উপযুক্ত না হওয়া",
+"не подходить",
+"não ser adequado",
+"hindi angkop",
+"không nên, không thích hợp",
+"no ser adecuado"
+],
+"suitable": [
+"अनुकूल",
+"သင့်လျော်သော",
+"উপযুক্ত",
+"подходящий",
+"adequado",
+"angkop",
+"phù hợp",
+"adecuado"
+],
+"house, building": [
+"घर",
+"အိမ်",
+"বাড়ি",
+"дом",
+"casa, prédio",
+"bahay",
+"nhà",
+"casa, edificio"
+],
+"video": [
+"भिडियो",
+"ဗီဒီယို",
+"ভিডিও",
+"видео",
+"vídeo",
+"video",
+"video",
+"video"
+],
+"to value, attach importance to": [
+"महत्त्व दिनु",
+"အလေးထားသည်",
+"গুরুত্ব দেওয়া",
+"ценить, придавать значение",
+"dar importância, valorizar",
+"bigyang-halaga",
+"coi trọng",
+"valorar, dar importancia"
+],
+"to talk, speak": [
+"बोल्नु, कुरा गर्नु",
+"စကားပြောသည်",
+"কথা বলা",
+"говорить, разговаривать",
+"falar, conversar",
+"magsalita",
+"nói, nói chuyện",
+"hablar"
+],
+"elder sister": [
+"दिदी",
+"အစ်မ",
+"বড় বোন",
+"старшая сестра",
+"irmã mais velha",
+"ate",
+"chị gái",
+"hermana mayor"
+],
+"black tea": [
+"कालो चिया",
+"လက်ဖက်ရည်အနီ (black tea)",
+"লাল চা (কালো চা)",
+"чёрный чай",
+"chá preto",
+"itim na tsaa",
+"trà đen",
+"té negro"
+],
+"green tea": [
+"हरियो चिया",
+"လက်ဖက်စိမ်း",
+"সবুজ চা",
+"зелёный чай",
+"chá verde",
+"berdeng tsaa",
+"trà xanh",
+"té verde"
+],
+"to want, need": [
+"चाहिनु",
+"လိုချင်သည်၊ လိုသည်",
+"চাওয়া, দরকার হওয়া",
+"хотеть, нуждаться",
+"querer, precisar",
+"gusto, kailangan",
+"muốn, cần",
+"querer, necesitar"
+],
+"about to, soon": [
+"छिट्टै, लाग्नु",
+"မကြာမီ … တော့မည်",
+"শিগগির, প্রায়",
+"скоро, вот-вот",
+"logo, prestes a",
+"malapit na",
+"sắp",
+"pronto, a punto de"
+],
+"o'clock; a little (一点儿); (n.) dot, point; (v., 点2) to order (food); to light, switch on": [
+"… बजे; अलिकति; थोप्लो; अर्डर गर्नु",
+"… နာရီ; နည်းနည်း; အစက်; မှာသည်",
+"… টা (সময়); একটু; বিন্দু; অর্ডার করা",
+"… часов; немного; точка; заказать (еду)",
+"… horas; um pouco; ponto; pedir (comida)",
+"alas-…; kaunti; tuldok; umorder",
+"… giờ; một chút; điểm; gọi (món)",
+"… en punto; un poco; punto; pedir (comida)"
+],
+"a little, a bit": [
+"अलिकति",
+"နည်းနည်း၊ အနည်းငယ်",
+"একটু",
+"немного, чуть-чуть",
+"um pouco, um pouquinho",
+"kaunti",
+"một chút, một ít",
+"un poco, algo"
+],
+"a bit, somewhat (often of something unwelcome)": [
+"अलि, केही (नराम्रो कुरामा)",
+"နည်းနည်း (မကြိုက်သောအရာ)",
+"একটু, কিছুটা (অপছন্দের বিষয়ে)",
+"немного, слегка (о неприятном)",
+"um pouco (coisa desagradável)",
+"medyo (di-kanais-nais)",
+"hơi, có chút (không hay)",
+"un poco (algo desagradable)"
+],
+"to be": [
+"हो, हुनु",
+"ဖြစ်သည်",
+"হওয়া (হলো)",
+"быть",
+"ser",
+"ay (maging)",
+"là",
+"ser"
+],
+"but, however": [
+"तर",
+"ဒါပေမယ့်၊ သို့သော်",
+"কিন্তু, তবে",
+"но, однако",
+"mas, no entanto",
+"ngunit, pero",
+"nhưng, tuy nhiên",
+"pero, sin embargo"
+],
+"Sunday (spoken)": [
+"आइतबार (बोलीचाली)",
+"တနင်္ဂနွေနေ့ (အပြော)",
+"রবিবার (কথ্য)",
+"воскресенье (разг.)",
+"domingo (coloquial)",
+"Linggo (sa usapan)",
+"Chủ nhật (khẩu ngữ)",
+"domingo (coloquial)"
+],
+"yesterday": [
+"हिजो",
+"မနေ့က",
+"গতকাল",
+"вчера",
+"ontem",
+"kahapon",
+"hôm qua",
+"ayer"
+],
+"expensive": [
+"महँगो",
+"ဈေးကြီးသော",
+"দামি",
+"дорогой",
+"caro",
+"mahal",
+"đắt",
+"caro"
+],
+"valuable, precious": [
+"बहुमूल्य",
+"အဖိုးတန်သော",
+"মূল্যবান",
+"ценный, драгоценный",
+"valioso, precioso",
+"mahalaga, mamahalin",
+"có giá trị, quý giá",
+"valioso, precioso"
+],
+"your (honorable) surname": [
+"तपाईंको थर (आदरार्थी)",
+"သင့်မျိုးရိုးအမည် (ယဉ်ကျေး)",
+"আপনার পদবি (সম্মানসূচক)",
+"ваша фамилия (вежл.)",
+"seu sobrenome (respeitoso)",
+"ang apelyido ninyo (magalang)",
+"quý danh, họ của ông/bà",
+"su apellido (formal)"
+],
+"alarm clock": [
+"अलार्म घडी",
+"နှိုးစက်နာရီ",
+"অ্যালার্ম ঘড়ি",
+"будильник",
+"despertador",
+"alarma",
+"đồng hồ báo thức",
+"despertador"
+],
+"hour (spoken)": [
+"घण्टा (बोलीचाली)",
+"နာရီ (အပြော)",
+"ঘণ্টা (কথ্য)",
+"час (разг.)",
+"hora (coloquial)",
+"oras (sa usapan)",
+"tiếng đồng hồ (khẩu ngữ)",
+"hora (coloquial)"
+],
+"to see a doctor": [
+"डाक्टरलाई देखाउनु",
+"ဆရာဝန်ပြသည်",
+"ডাক্তার দেখানো",
+"обратиться к врачу",
+"consultar um médico",
+"magpatingin sa doktor",
+"khám bệnh",
+"ir al médico"
+],
+"convenient": [
+"सजिलो, सुविधाजनक",
+"အဆင်ပြေသော၊ လွယ်ကူသော",
+"সুবিধাজনক",
+"удобный",
+"prático, conveniente",
+"maginhawa",
+"tiện, tiện lợi",
+"práctico, conveniente"
+],
+"instant noodles": [
+"चाउचाउ",
+"အသင့်စားခေါက်ဆွဲ",
+"ইনস্ট্যান্ট নুডলস",
+"лапша быстрого приготовления",
+"macarrão instantâneo",
+"instant noodles",
+"mì ăn liền",
+"fideos instantáneos"
+],
+"very": [
+"धेरै, एकदम",
+"အလွန်၊ အရမ်း",
+"খুব",
+"очень",
+"muito",
+"napaka",
+"rất",
+"muy"
+],
+"hard to say": [
+"भन्न गाह्रो",
+"ပြောရခက်",
+"বলা কঠিন",
+"трудно сказать",
+"difícil dizer",
+"mahirap sabihin",
+"khó nói",
+"difícil de decir"
+],
+"to be easily moved to tears": [
+"सजिलै आँसु आउने",
+"မျက်ရည်လွယ်သော",
+"সহজেই চোখে জল আসে এমন",
+"легко растрогаться до слёз",
+"chorar facilmente",
+"madaling maantig sa luha",
+"dễ xúc động đến rơi nước mắt",
+"conmoverse fácilmente hasta las lágrimas"
+],
+"dumpling (jiaozi)": [
+"च्याओजी (चिनियाँ मम)",
+"ဖက်ထုပ် (ကျောင်ဇ)",
+"জিয়াওজি (চীনা মোমো)",
+"цзяоцзы (китайские пельмени)",
+"jiaozi (pastelzinho chinês)",
+"jiaozi (dumpling)",
+"sủi cảo",
+"jiaozi (empanadilla china)"
+],
+"beautiful, pretty": [
+"राम्रो, सुन्दर",
+"လှပသော",
+"সুন্দর",
+"красивый",
+"bonito, lindo",
+"maganda",
+"đẹp",
+"hermoso, bonito"
+],
+"in front of (someone)": [
+"सामुन्ने, अगाडि",
+"မျက်စိရှေ့၊ ရှေ့မှောက်",
+"সামনে",
+"перед кем-либо",
+"na frente de, diante de",
+"sa harap ng isang tao",
+"trước mặt ai đó",
+"delante de alguien"
+],
+"to think, feel": [
+"लाग्नु, महसुस गर्नु",
+"ထင်သည်၊ ခံစားရသည်",
+"মনে হওয়া, অনুভব করা",
+"думать, чувствовать",
+"achar, sentir",
+"isipin, maramdaman",
+"cảm thấy, thấy rằng",
+"creer, sentir"
+],
+"to sleep, go to bed": [
+"सुत्नु",
+"အိပ်သည်",
+"ঘুমানো",
+"спать, ложиться спать",
+"dormir, ir para a cama",
+"matulog",
+"ngủ, đi ngủ",
+"dormir, acostarse"
+],
+"to wear, put on (clothes, shoes)": [
+"लगाउनु (लुगा, जुत्ता)",
+"ဝတ်သည်၊ စီးသည် (ဖိနပ်)",
+"পরা (জামা, জুতা)",
+"надевать, носить",
+"vestir, calçar",
+"magsuot",
+"mặc, đi (giày)",
+"ponerse, llevar puesto"
+],
+"to pass through": [
+"भित्रबाट पार हुनु",
+"ဖြတ်ကျော်သည်",
+"ভেতর দিয়ে পার হওয়া",
+"проходить",
+"atravessar",
+"dumaan",
+"xuyên qua",
+"atravesar"
+],
+"to shuttle back and forth": [
+"ओहोरदोहोर गर्नु",
+"ကူးချည်သန်းချည် သွားလာသည်",
+"আসা-যাওয়া করা",
+"сновать туда-сюда",
+"ir e voltar",
+"pabalik-balik",
+"qua lại như thoi đưa",
+"ir y venir"
+],
+"guest, visitor": [
+"पाहुना",
+"ဧည့်သည်",
+"অতিথি",
+"гость, посетитель",
+"visita, convidado",
+"bisita, panauhin",
+"khách",
+"invitado, visitante"
+],
+"to treat (someone to a meal)": [
+"खुवाउनु, पाहुना बोलाउनु",
+"ကျွေးမွေးဧည့်ခံသည်",
+"খাওয়ানো, আপ্যায়ন করা",
+"угощать, приглашать (в гости, в ресторан)",
+"convidar, pagar para alguém (refeição)",
+"manlibre, mag-imbita",
+"mời khách, đãi",
+"invitar (pagar la comida)"
+],
+"foreign language": [
+"विदेशी भाषा",
+"နိုင်ငံခြားဘာသာစကား",
+"বিদেশি ভাষা",
+"иностранный язык",
+"língua estrangeira",
+"dayuhang wika",
+"tiếng nước ngoài",
+"idioma extranjero"
+],
+"to speak, say": [
+"भन्नु, बोल्नु",
+"ပြောသည်",
+"বলা",
+"говорить, сказать",
+"falar, dizer",
+"magsalita, sabihin",
+"nói",
+"hablar, decir"
+],
+"to hear (that), be told": [
+"सुनेको, भन्छन् कि",
+"ကြားဖူးသည်၊ … တဲ့",
+"শুনেছি যে",
+"слышать, говорят, что…",
+"ouvir dizer que",
+"marinig na, balita ko",
+"nghe nói",
+"oír decir que"
+],
+"cinema, movie theater": [
+"सिनेमा हल",
+"ရုပ်ရှင်ရုံ",
+"সিনেমা হল",
+"кинотеатр",
+"cinema, sala de cinema",
+"sinehan, sine",
+"rạp chiếu phim",
+"cine, sala de cine"
+],
+"to leave the hospital": [
+"अस्पतालबाट छुट्नु",
+"ဆေးရုံဆင်းသည်",
+"হাসপাতাল থেকে ছাড়া পাওয়া",
+"выписаться из больницы",
+"receber alta do hospital",
+"lumabas sa ospital",
+"ra viện",
+"salir del hospital"
+],
+"to give": [
+"दिनु",
+"ပေးသည်",
+"দেওয়া",
+"давать",
+"dar",
+"magbigay",
+"cho",
+"dar"
+],
+"to supply": [
+"उपलब्ध गराउनु",
+"ထောက်ပံ့သည်",
+"সরবরাহ করা",
+"снабжать, поставлять",
+"fornecer",
+"magtustos",
+"cung cấp",
+"suministrar"
+],
+"class": [
+"कक्षा (समूह)",
+"အတန်း၊ အဖွဲ့",
+"ক্লাস (দল)",
+"класс, группа",
+"turma, classe",
+"klase, seksiyon",
+"lớp",
+"clase, grupo"
+],
+"to get up, stand up": [
+"उठ्नु",
+"ထသည်",
+"ওঠা, উঠে দাঁড়ানো",
+"вставать",
+"levantar-se",
+"bumangon, tumayo",
+"dậy, đứng lên",
+"levantarse"
+],
+"all, both": [
+"सबै",
+"အားလုံး",
+"সব, সবাই",
+"все, всё",
+"todos, tudo",
+"lahat",
+"đều, tất cả",
+"todos, todo"
+],
+"all, entirely": [
+"सबै, पूरै",
+"အားလုံး၊ အကုန်",
+"সব, পুরোপুরি",
+"все, полностью",
+"todos, inteiramente",
+"lahat, buo",
+"toàn bộ, đều",
+"todos, por completo"
+],
+"capital (city)": [
+"राजधानी",
+"မြို့တော်",
+"রাজধানী",
+"столица",
+"capital",
+"kabisera",
+"thủ đô",
+"capital"
+],
+"hot": [
+"गर्मी, तातो",
+"ပူသော",
+"গরম",
+"жаркий, горячий",
+"quente",
+"mainit",
+"nóng",
+"caliente, caluroso"
+],
+"warm, enthusiastic": [
+"हार्दिक, उत्साही",
+"နွေးထွေးဖော်ရွေသော",
+"আন্তরিক, উৎসাহী",
+"радушный, полный энтузиазма",
+"caloroso, entusiasmado",
+"magiliw, masigasig",
+"tận tâm, nhiệt tình",
+"cálido, entusiasta"
+],
+"lively, bustling": [
+"चहलपहल भएको",
+"စည်ကားသော",
+"জমজমাট",
+"оживлённый, шумный",
+"animado, agitado",
+"masigla, maingay",
+"sôi động, nhộn nhịp",
+"animado, bullicioso"
+],
+"really, truly": [
+"साँच्चै",
+"တကယ်၊ အမှန်တကယ်",
+"সত্যিই",
+"действительно, поистине",
+"realmente, de verdade",
+"talaga, tunay",
+"thật sự, thực sự",
+"de verdad, realmente"
+],
+"serious, conscientious": [
+"लगनशील, गम्भीर",
+"လေးနက်သော၊ ဂရုစိုက်သော",
+"মনোযোগী, গুরুত্ব দিয়ে করা",
+"серьёзный, добросовестный",
+"sério, aplicado",
+"seryoso, masipag",
+"nghiêm túc, chăm chỉ",
+"serio, aplicado"
+],
+"real, true": [
+"साँचो, वास्तविक",
+"စစ်မှန်သော",
+"আসল, সত্যিকারের",
+"настоящий, подлинный",
+"real, verdadeiro",
+"totoo, tunay",
+"thật sự, chân chính",
+"real, verdadero"
+],
+"campus": [
+"विद्यालय परिसर",
+"ကျောင်းဝင်း",
+"ক্যাম্পাস, স্কুল প্রাঙ্গণ",
+"кампус, территория школы",
+"campus, área da escola",
+"kampus ng paaralan",
+"khuôn viên trường",
+"campus, recinto escolar"
+],
+"principal, president (of a school)": [
+"प्रधानाध्यापक",
+"ကျောင်းအုပ်ကြီး",
+"প্রধান শিক্ষক, অধ্যক্ষ",
+"директор школы, ректор",
+"diretor (de escola), reitor",
+"punong-guro, rektor",
+"hiệu trưởng",
+"director (de escuela), rector"
+],
+"like that, such": [
+"त्यस्तो",
+"အဲဒီလို",
+"ওরকম",
+"такой (как тот)",
+"assim (como aquilo)",
+"ganyan",
+"như thế kia",
+"así (como eso)"
+],
+"like this, such": [
+"यस्तो",
+"ဒီလို",
+"এরকম",
+"такой (как этот)",
+"assim (como isto)",
+"ganito",
+"như thế này",
+"así (como esto)"
+],
+"elder brother": [
+"दाजु",
+"အစ်ကို",
+"বড় ভাই",
+"старший брат",
+"irmão mais velho",
+"kuya",
+"anh trai",
+"hermano mayor"
+],
+"eldest brother": [
+"जेठो दाजु",
+"အကြီးဆုံးအစ်ကို",
+"জ্যেষ্ঠ ভাই",
+"самый старший брат",
+"irmão mais velho de todos",
+"panganay na kuya",
+"anh cả",
+"el hermano mayor de todos"
+],
+"table, desk": [
+"टेबल",
+"စားပွဲ",
+"টেবিল",
+"стол",
+"mesa",
+"mesa",
+"bàn",
+"mesa"
+],
+"dining table": [
+"भोजन कक्षको टेबल",
+"ထမင်းစားပွဲ",
+"খাবার টেবিল",
+"обеденный стол",
+"mesa de jantar",
+"mesa sa kainan",
+"bàn ăn",
+"mesa de comedor"
+],
+"desk": [
+"पढ्ने टेबल",
+"စာရေးစားပွဲ",
+"পড়ার টেবিল",
+"письменный стол",
+"escrivaninha",
+"mesang sulatan",
+"bàn học, bàn viết",
+"escritorio"
+],
+"price": [
+"मूल्य",
+"ဈေးနှုန်း",
+"দাম",
+"цена",
+"preço",
+"presyo",
+"giá",
+"precio"
+],
+"small change": [
+"खुद्रा पैसा",
+"အကြွေ",
+"খুচরা টাকা",
+"мелочь (деньги)",
+"troco, trocado",
+"barya",
+"tiền lẻ",
+"cambio, monedas"
+],
+"to rent out": [
+"भाडामा दिनु",
+"ငှားသည် (အခပေး)",
+"ভাড়া দেওয়া",
+"сдавать в аренду",
+"alugar (para alguém)",
+"magpaupa",
+"cho thuê",
+"alquilar (a otro)"
+],
+"rent": [
+"घरभाडा",
+"အိမ်လခ",
+"বাড়িভাড়া",
+"плата за жильё",
+"aluguel",
+"upa sa bahay",
+"tiền thuê nhà",
+"alquiler"
+],
+"childhood": [
+"बाल्यकाल",
+"ကလေးဘဝ",
+"শৈশব",
+"детство",
+"infância",
+"kabataan",
+"thời thơ ấu",
+"infancia"
+],
+"climate": [
+"जलवायु",
+"ရာသီဥတု",
+"জলবায়ু",
+"климат",
+"clima",
+"klima",
+"khí hậu",
+"clima"
+],
+"news, information": [
+"समाचार, खबर",
+"သတင်း",
+"খবর",
+"новость, известие",
+"notícia, informação",
+"balita",
+"tin tức, tin",
+"noticia, información"
+],
+"information": [
+"जानकारी",
+"သတင်းအချက်အလက်",
+"তথ্য",
+"информация",
+"informações",
+"impormasyon",
+"thông tin",
+"información"
+],
+"to love": [
+"माया गर्नु",
+"ချစ်သည်",
+"ভালবাসা",
+"любить",
+"amar",
+"mahalin",
+"yêu",
+"amar"
+],
+"to be fond of": [
+"मन पराउनु",
+"နှစ်သက်သည်၊ ဝါသနာပါသည်",
+"শখ থাকা, পছন্দ করা",
+"любить, увлекаться",
+"gostar muito de",
+"mahilig sa",
+"yêu thích",
+"ser aficionado a"
+],
+"brain": [
+"मस्तिष्क",
+"ဦးနှောက်",
+"মস্তিষ্ক",
+"мозг",
+"cérebro",
+"utak",
+"não",
+"cerebro"
+],
+"senior high school": [
+"उच्च माध्यमिक विद्यालय",
+"အထက်တန်းကျောင်း",
+"উচ্চ মাধ্যমিক বিদ্যালয়",
+"старшая школа",
+"ensino médio",
+"senior high school",
+"trường trung học phổ thông",
+"preparatoria"
+],
+"tall, high": [
+"अग्लो",
+"မြင့်သော",
+"লম্বা, উঁচু",
+"высокий",
+"alto",
+"matangkad, mataas",
+"cao",
+"alto"
+],
+"home, family": [
+"घर, परिवार",
+"အိမ်၊ မိသားစု",
+"বাড়ি, পরিবার",
+"дом, семья",
+"casa, família",
+"bahay, pamilya",
+"nhà, gia đình",
+"casa, familia"
+],
+"please (do)": [
+"कृपया",
+"ကျေးဇူးပြု၍",
+"অনুগ্রহ করে",
+"пожалуйста (сделайте)",
+"por favor",
+"pakiusap, paki-",
+"mời, xin",
+"por favor"
+],
+"to ask for leave": [
+"बिदा माग्नु",
+"ခွင့်တိုင်သည်",
+"ছুটি চাওয়া",
+"отпрашиваться, брать отгул",
+"pedir folga, pedir licença",
+"magpaalam na lumiban",
+"xin nghỉ",
+"pedir un día libre"
+],
+"to read (aloud)": [
+"ठूलो स्वरले पढ्नु",
+"ဖတ်သည် (အသံထွက်)",
+"উচ্চস্বরে পড়া",
+"читать вслух",
+"ler em voz alta",
+"basahin nang malakas",
+"đọc to",
+"leer en voz alta"
+],
+"reader": [
+"पाठक",
+"စာဖတ်သူ",
+"পাঠক",
+"читатель",
+"leitor",
+"mambabasa",
+"độc giả",
+"lector"
+],
+"class, lesson": [
+"कक्षा, पाठ",
+"အတန်း၊ သင်ခန်းစာ",
+"ক্লাস, পাঠ",
+"урок",
+"aula",
+"klase, aralin",
+"tiết học, bài học",
+"clase"
+],
+"who": [
+"को",
+"ဘယ်သူ",
+"কে",
+"кто",
+"quem",
+"sino",
+"ai",
+"quién"
+],
+"who knows": [
+"कसलाई थाहा",
+"ဘယ်သူသိလဲ",
+"কে জানে",
+"кто знает",
+"quem sabe",
+"sino ang nakakaalam",
+"ai mà biết",
+"quién sabe"
+],
+"can, be able to": [
+"सक्नु",
+"နိုင်သည်",
+"পারা, সক্ষম হওয়া",
+"мочь, уметь",
+"poder, ser capaz de",
+"kaya, makakaya",
+"có thể, được",
+"poder, ser capaz de"
+],
+"dish, food": [
+"परिकार, तरकारी",
+"ဟင်း၊ ဟင်းလျာ",
+"তরকারি, খাবার",
+"блюдо, еда",
+"prato, comida",
+"putahe, ulam",
+"món ăn, rau",
+"plato, comida"
+],
+"menu": [
+"मेनु",
+"မီနူး",
+"মেনু",
+"меню",
+"cardápio",
+"menu",
+"thực đơn",
+"menú"
+],
+"vegetables": [
+"तरकारीहरू",
+"ဟင်းသီးဟင်းရွက်",
+"শাকসবজি",
+"овощи",
+"verduras, legumes",
+"gulay",
+"rau củ",
+"verduras"
+],
+"snow": [
+"हिउँ",
+"နှင်း",
+"তুষার, বরফ",
+"снег",
+"neve",
+"niyebe",
+"tuyết",
+"nieve"
+],
+"ice cream bar": [
+"आइसक्रिम बार",
+"ရေခဲချောင်း",
+"আইসক্রিম বার",
+"эскимо",
+"picolé",
+"ice drop, ice cream bar",
+"kem que",
+"paleta de helado"
+],
+"to ski": [
+"स्की गर्नु",
+"နှင်းလျှောစီးသည်",
+"স্কি করা",
+"кататься на лыжах",
+"esquiar",
+"mag-ski",
+"trượt tuyết",
+"esquiar"
+],
+"often, frequently": [
+"प्रायः",
+"မကြာခဏ",
+"প্রায়ই",
+"часто",
+"muitas vezes, sempre",
+"madalas",
+"thường, thường xuyên",
+"a menudo, con frecuencia"
+],
+"common, often seen": [
+"सामान्य, प्रायः देखिने",
+"တွေ့ရများသော",
+"সাধারণ, প্রায়ই দেখা যায় এমন",
+"распространённый, обычный",
+"comum",
+"karaniwan, madalas makita",
+"thường gặp, phổ biến",
+"común, frecuente"
+],
+"evening, night": [
+"बेलुका, राति",
+"ည၊ ညနေ",
+"সন্ধ্যা, রাত",
+"вечер, ночь",
+"noite",
+"gabi",
+"buổi tối",
+"noche"
+],
+"late": [
+"ढिलो",
+"နောက်ကျသော",
+"দেরি",
+"поздний",
+"tarde",
+"huli, gabi na",
+"muộn",
+"tarde (hora)"
+],
+"to sing": [
+"गाउनु",
+"သီချင်းဆိုသည်",
+"গান গাওয়া",
+"петь",
+"cantar",
+"kumanta",
+"hát",
+"cantar"
+],
+"to sing (in a performance)": [
+"मञ्चमा गाउनु",
+"စင်ပေါ်တွင် သီဆိုသည်",
+"মঞ্চে গান গাওয়া",
+"петь (на сцене)",
+"cantar em uma apresentação",
+"kumanta sa isang pagtatanghal",
+"biểu diễn (ca hát)",
+"cantar en una presentación"
+],
+"(prefix for ordinals) No. …, the …th": [
+"(क्रमसङ्ख्याको उपसर्ग) …औँ",
+"(အစဉ်ပြ ရှေ့ဆက်) … မြောက်",
+"(ক্রমবাচক সংখ্যার উপসর্গ)",
+"(приставка порядковых числительных)",
+"(prefixo de números ordinais)",
+"(panlapi ng bilang na panunuran) ika-",
+"thứ (tiền tố số thứ tự)",
+"(prefijo de números ordinales)"
+],
+"firsthand": [
+"प्रत्यक्ष, पहिलो हातको",
+"ကိုယ်တိုင်ရ၊ တိုက်ရိုက်",
+"সরাসরি, প্রথম হাতের",
+"из первых рук",
+"em primeira mão",
+"direkta",
+"trực tiếp",
+"de primera mano"
+],
+"first": [
+"पहिलो",
+"ပထမ",
+"প্রথম",
+"первый",
+"primeiro",
+"una",
+"thứ nhất",
+"primero"
+],
+"to cook (a meal)": [
+"खाना पकाउनु",
+"ထမင်းဟင်းချက်သည်",
+"রান্না করা",
+"готовить еду",
+"cozinhar, fazer comida",
+"magluto",
+"nấu cơm, nấu ăn",
+"cocinar, preparar la comida"
+],
+"to do": [
+"गर्नु",
+"လုပ်သည်",
+"করা",
+"делать",
+"fazer",
+"gawin",
+"làm",
+"hacer"
+],
+"to be a guest, visit": [
+"पाहुना लाग्नु",
+"ဧည့်သည်အဖြစ် သွားလည်သည်",
+"অতিথি হয়ে যাওয়া",
+"быть в гостях",
+"ser visita, visitar",
+"bumisita bilang bisita",
+"làm khách",
+"ir de visita"
+],
+"you (polite)": [
+"तपाईं, हजुर",
+"ခင်ဗျား၊ ရှင် (ယဉ်ကျေး)",
+"আপনি (সম্মানসূচক)",
+"вы (вежливо)",
+"o senhor, a senhora (formal)",
+"kayo, po (magalang)",
+"ông, bà, ngài (lịch sự)",
+"usted"
+],
+"to remember": [
+"सम्झनु",
+"မှတ်မိသည်",
+"মনে রাখা",
+"помнить",
+"lembrar-se",
+"maalala",
+"nhớ",
+"recordar"
+],
+"(structural particle linking a verb or adjective to a complement: runs fast)": [
+"(निपात) क्रियालाई पूरकसँग जोड्छ",
+"(ဝိဘတ်) ကြိယာကို ဖြည့်စွက်ပုဒ်နှင့် ဆက်သည်",
+"(অব্যয়) ক্রিয়াকে পরিপূরকের সঙ্গে জোড়ে",
+"(частица) связывает глагол с дополнением степени",
+"(partícula) liga o verbo ao complemento de grau",
+"(partikulo) nag-uugnay ng pandiwa sa kaganapan",
+"(trợ từ) nối động từ với bổ ngữ",
+"(partícula) une el verbo con el complemento de grado"
+],
+"cat": [
+"बिरालो",
+"ကြောင်",
+"বিড়াল",
+"кошка",
+"gato",
+"pusa",
+"mèo",
+"gato"
+],
+"giant panda": [
+"ठूलो पाण्डा",
+"ပန်ဒါကြီး",
+"জায়ান্ট পান্ডা",
+"гигантская панда",
+"panda gigante",
+"giant panda",
+"gấu trúc khổng lồ",
+"panda gigante"
+],
+"panda": [
+"पाण्डा",
+"ပန်ဒါ",
+"পান্ডা",
+"панда",
+"panda",
+"panda",
+"gấu trúc",
+"panda"
+],
+"shopping mall, department store": [
+"सपिङ मल",
+"ဈေးဝယ်စင်တာ",
+"শপিং মল",
+"торговый центр",
+"shopping, loja de departamentos",
+"mall",
+"trung tâm thương mại",
+"centro comercial, tienda departamental"
+],
+"to discuss, consult": [
+"सल्लाह गर्नु",
+"တိုင်ပင်သည်",
+"আলোচনা করা, পরামর্শ করা",
+"обсуждать, советоваться",
+"conversar, consultar (alguém)",
+"pag-usapan, kumonsulta",
+"bàn bạc, thương lượng",
+"hablar, consultar (con alguien)"
+],
+"cake": [
+"केक",
+"ကိတ်မုန့်",
+"কেক",
+"торт, пирожное",
+"bolo",
+"cake, keyk",
+"bánh ngọt, bánh kem",
+"pastel"
+],
+"protein": [
+"प्रोटीन",
+"ပရိုတင်း",
+"প্রোটিন",
+"белок",
+"proteína",
+"protina",
+"chất đạm (protein)",
+"proteína"
+],
+"to exceed, overtake": [
+"उछिन्नु, नाघ्नु",
+"ကျော်လွန်သည်၊ ကျော်တက်သည်",
+"ছাড়িয়ে যাওয়া",
+"превышать, обгонять",
+"ultrapassar, exceder",
+"lampasan, higitan",
+"vượt, vượt quá",
+"superar, rebasar"
+],
+"to exceed, go beyond": [
+"बढी हुनु, नाघ्नु",
+"ကျော်လွန်သည်",
+"সীমা ছাড়িয়ে যাওয়া",
+"превышать, выходить за пределы",
+"exceder, ir além de",
+"lumagpas",
+"vượt ra ngoài",
+"exceder, ir más allá"
+],
+"to like, love": [
+"मन पराउनु",
+"ကြိုက်သည်၊ ချစ်သည်",
+"পছন্দ করা, ভালোবাসা",
+"нравиться, любить",
+"gostar, adorar",
+"gustuhin, mahalin",
+"yêu thích",
+"gustar, amar"
+],
+"to congratulate": [
+"बधाई दिनु",
+"ဂုဏ်ပြုသည်",
+"অভিনন্দন জানানো",
+"поздравлять",
+"parabenizar",
+"bumati",
+"chúc mừng",
+"felicitar"
+],
+"chair": [
+"कुर्सी",
+"ကုလားထိုင်",
+"চেয়ার",
+"стул",
+"cadeira",
+"upuan",
+"ghế",
+"silla"
+],
+"wheelchair": [
+"व्हीलचेयर",
+"ဘီးတပ်ကုလားထိုင်",
+"হুইলচেয়ার",
+"инвалидная коляска",
+"cadeira de rodas",
+"wheelchair",
+"xe lăn",
+"silla de ruedas"
+],
+"rattan chair": [
+"बेतको कुर्सी",
+"ကြိမ်ကုလားထိုင်",
+"বেতের চেয়ার",
+"кресло из ротанга",
+"cadeira de ratã",
+"upuang rattan",
+"ghế mây",
+"silla de ratán"
+],
+"to cheer": [
+"वाहवाह गर्नु",
+"ချီးကျူးအော်ဟစ်သည်",
+"বাহবা দেওয়া",
+"аплодировать, кричать «браво»",
+"aclamar, aplaudir",
+"humiyaw sa tuwa, pumalakpak",
+"reo hò, khen ngợi",
+"aclamar, vitorear"
+],
+"to eat, drink and be merry": [
+"मोजमस्ती गर्नु",
+"ပျော်ပျော်ပါးပါး နေသည်",
+"আমোদপ্রমোদে দিন কাটানো",
+"предаваться развлечениям",
+"viver em festas",
+"magpakasaya",
+"ăn chơi",
+"vivir de fiesta"
+],
+"hello (on the phone)": [
+"हेलो (फोनमा)",
+"ဟယ်လို (ဖုန်း)",
+"হ্যালো (ফোনে)",
+"алло (по телефону)",
+"alô (telefone)",
+"hello (sa telepono)",
+"a lô",
+"hola, bueno (teléfono)"
+],
+"to raise": [
+"पाल्नु",
+"မွေးမြူသည်",
+"পালন করা (পশু)",
+"кормить, выращивать (животных)",
+"criar, alimentar (animais)",
+"mag-alaga (ng hayop)",
+"nuôi",
+"criar, alimentar (animales)"
+],
+"to apologize": [
+"माफी माग्नु",
+"တောင်းပန်သည်",
+"ক্ষমা চাওয়া",
+"извиняться",
+"pedir desculpas",
+"humingi ng tawad",
+"xin lỗi, tạ lỗi",
+"pedir perdón"
+],
+"thank you": [
+"धन्यवाद",
+"ကျေးဇူးတင်ပါတယ်",
+"ধন্যবাদ",
+"спасибо",
+"obrigado",
+"salamat",
+"cảm ơn",
+"gracias"
+],
+"to thank": [
+"धन्यवाद दिनु",
+"ကျေးဇူးတင်သည်",
+"ধন্যবাদ জানানো",
+"благодарить",
+"agradecer",
+"pasalamatan",
+"cảm tạ, cảm ơn",
+"agradecer"
+],
+"to wither": [
+"ओइलाउनु",
+"ညှိုးနွမ်းသည်",
+"শুকিয়ে ঝরে পড়া",
+"увядать",
+"murchar",
+"malanta",
+"tàn, héo rụng",
+"marchitarse"
+],
+"to want to": [
+"(गर्न) चाहनु",
+"… ချင်သည်",
+"(করতে) চাওয়া",
+"хотеть (что-то делать)",
+"querer (fazer)",
+"gustong (gawin)",
+"muốn",
+"querer (hacer)"
+],
+"ideal": [
+"आदर्श",
+"စံပြ၊ အိပ်မက်ဆန်သော",
+"আদর্শ",
+"идеал",
+"ideal",
+"ideyal",
+"lý tưởng",
+"ideal"
+],
+"to dream of, long for": [
+"सपना देख्नु, चाहना गर्नु",
+"အိပ်မက်မက်သည်၊ တောင့်တသည်",
+"স্বপ্ন দেখা",
+"мечтать о",
+"sonhar com",
+"mangarap",
+"mơ ước, ước mơ",
+"soñar con"
+],
+"zero": [
+"शून्य",
+"သုည",
+"শূন্য",
+"ноль",
+"zero",
+"zero",
+"số không",
+"cero"
+],
+"below zero": [
+"शून्यभन्दा तल",
+"သုညဒီဂရီအောက်",
+"শূন্যের নিচে",
+"ниже нуля",
+"abaixo de zero",
+"sa ilalim ng zero",
+"dưới 0 độ",
+"por debajo de cero"
+],
+"to sleep": [
+"सुत्नु",
+"အိပ်သည်",
+"ঘুমানো",
+"спать",
+"dormir",
+"matulog",
+"ngủ",
+"dormir"
+],
+"sleep": [
+"निद्रा",
+"အိပ်စက်ခြင်း",
+"ঘুম",
+"сон",
+"sono",
+"tulog",
+"giấc ngủ",
+"sueño"
+],
+"news": [
+"समाचार",
+"သတင်း",
+"খবর",
+"новости",
+"notícias",
+"balita",
+"tin tức, thời sự",
+"noticias"
+],
+"singing voice": [
+"गाउने स्वर",
+"သီချင်းဆိုသံ",
+"গানের গলা",
+"голос (поющего), пение",
+"voz (de quem canta)",
+"tinig sa pag-awit",
+"giọng hát",
+"voz (al cantar)"
+],
+"to float": [
+"तैरिनु",
+"မျောသည်၊ ပေါလောပေါ်သည်",
+"ভাসা",
+"плавать",
+"flutuar",
+"lumutang",
+"nổi, trôi",
+"flotar"
+],
+"to drift": [
+"भौतारिनु",
+"လှည့်လည်နေထိုင်သည်",
+"ঘুরে বেড়ানো, ভবঘুরে হওয়া",
+"скитаться",
+"vagar, viver errante",
+"magpalaboy-laboy",
+"phiêu bạt",
+"vagar, andar errante"
+],
+"question, problem (in a test)": [
+"प्रश्न (परीक्षाको)",
+"မေးခွန်း (စာမေးပွဲ)",
+"প্রশ্ন (পরীক্ষার)",
+"вопрос, задача (на экзамене)",
+"questão (de prova)",
+"tanong (sa pagsusulit)",
+"câu hỏi, đề bài",
+"pregunta (de examen)"
+],
+"difficult problem": [
+"कठिन समस्या",
+"ခက်သောပုစ္ဆာ",
+"কঠিন প্রশ্ন",
+"трудная задача",
+"questão difícil",
+"mahirap na problema",
+"câu khó, vấn đề khó",
+"problema difícil"
+],
+"movie, film": [
+"चलचित्र",
+"ရုပ်ရှင်",
+"সিনেমা",
+"фильм",
+"filme",
+"pelikula",
+"phim",
+"película"
+],
+"to influence": [
+"प्रभाव पार्नु",
+"သက်ရောက်သည်",
+"প্রভাব ফেলা",
+"оказывать влияние",
+"influenciar",
+"makaimpluwensiya",
+"ảnh hưởng",
+"influir"
+]
+}
+}
