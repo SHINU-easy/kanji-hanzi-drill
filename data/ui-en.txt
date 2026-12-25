@@ -171,3 +171,36 @@ A{n}たてで印刷します|Prints on A{n} paper, portrait
 ~^（漢検(.+)）$|(Kanken {a})
 ~^字を入れる（例：(.+)）$|Type characters (e.g. {a})
 ~^中学の字（(\d+)画・漢検(.+)）$|Junior high kanji ({a} strokes, Kanken {b})
+# 3つの書き方（日本・大陸・台湾の見比べ）
+{n}つの書き方|Three ways to write
+{n}つの書き方：日本・大陸・台湾|Three ways to write: Japan, Mainland China, Taiwan
+日本|Japan
+大陸|Mainland China
+台湾|Taiwan
+字を入れる（例：必、学、发、灣）|Type a character (e.g. 必, 学, 发, 灣)
+練習する|Practice
+◀ もどる|◀ Back
+❚❚ とめる|❚❚ Pause
+うすい赤の枠は、日本と順がちがう画です。枠を押すと、その画まで書いた形になります。|Light red boxes show strokes written in a different order from Japan. Tap a box to see the character up to that stroke.
+ちがいで字をえらぶ（常用漢字{n}字）|Choose a kanji by its differences ({n} Joyo kanji)
+日本だけ順がちがう|Only Japan has a different order
+大陸だけ順がちがう|Only Mainland China has a different order
+台湾だけ順がちがう|Only Taiwan has a different order
+{n}つとも順がちがう|All three have different orders
+文字は同じで画数がちがう|Same character, different number of strokes
+文字がちがう|Different characters
+大陸か台湾の表にない字|Not in the Mainland China or Taiwan table
+{n}つとも同じ|All three are the same
+見比べプリントを作る|Make a comparison worksheet
+書き順は{n}つだけが正しいわけではありません。学校で教える順は、日本・大陸・台湾でちがうことがあります。|There is not only one correct stroke order. The order taught at school can be different in Japan, Mainland China and Taiwan.
+日本と大陸|Japan and Mainland China
+日本と台湾|Japan and Taiwan
+字がないので、比べられません|There is no character to compare.
+文字がちがいます|The characters are different.
+画数がちがいます|The number of strokes is different.
+書く順は同じです|The stroke order is the same.
+日本の常用漢字にない字です。大陸と台湾だけを並べます。|This is not a Joyo kanji in Japan. Only Mainland China and Taiwan are shown.
+見比べる|Compare
+日本・大陸・台湾の書き順|Stroke order in Japan, Mainland China and Taiwan
+日本・大陸・台湾の書き順を見比べましょう。赤い枠は、日本と順がちがう画です。|Compare the stroke order in Japan, Mainland China and Taiwan. Red boxes show strokes written in a different order from Japan.
+~^“(.+)”は、どの表にもない字です$|{a} is not in any of the tables.
