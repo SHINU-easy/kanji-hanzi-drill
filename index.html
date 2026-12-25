@@ -114,12 +114,25 @@ footer{font-size:12px;color:var(--muted);text-align:right}
 /* 漢字ゼロから（2026-12-25 上野先生指示） */
 .zhome .main{grid-template-columns:minmax(0,1fr)}.zhome .player{display:none}
 .zero-on .opts[aria-label="はやさ"] span{white-space:nowrap}
-#zero h2{font-size:20px}#zero h3{font-size:15px;margin:14px 0 6px}
-#zero [lang="en"]{font-weight:400;color:var(--muted)}
-#zero h2 [lang="en"],#zero h3 [lang="en"]{font-size:.8em;margin-left:.5em}
-#zero button [lang="en"]{display:block;font-size:11px;line-height:1.3}
-#zero button.primary [lang="en"]{color:inherit;opacity:.9}
-.zero-on .player [data-en]::after{content:attr(data-en);display:block;font-size:10.5px;line-height:1.2;font-weight:400;opacity:.85}
+.zc h2{font-size:20px}.zc h3{font-size:15px;margin:14px 0 6px}
+.zc :is([lang="en"],[data-tl]){font-weight:400;color:var(--muted)}
+.zc :is(h2,h3) :is([lang="en"],[data-tl]){font-size:.8em;margin-left:.5em}
+.zc button :is([lang="en"],[data-tl]){display:block;font-size:11px;line-height:1.35}
+.zc button.primary :is([lang="en"],[data-tl]),.zc button.ok :is([lang="en"],[data-tl]){color:inherit;opacity:.9}
+.zc .dchoices button>:is([lang="en"],[data-tl]):only-child{font-size:18px;color:inherit}
+html[data-ui]:not([data-ui=ja]) :is(.courses small,#drill small[lang=zh-CN],#hans button small,.pr summary small,.dask .sub,.jo){display:none}html[data-ui]:not([data-ui=ja]) .player [data-en]::after{display:none!important}
+html[data-ui]:not([data-ui=ja]) h1{font-family:var(--f-ui)}
+.langb{display:flex;justify-content:flex-end;align-items:center;gap:6px;font-size:13px}.langb select{font:inherit;font-size:16px;min-height:44px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
+/* 部首（2026-12-25 上野先生指示） */
+.bpos{width:34px;height:34px;vertical-align:middle}.bpos rect{fill:#fff;stroke:#8a948e;stroke-width:4}.bpos rect.on{fill:#1f8a55;stroke:none}
+.bposs{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}.bposs div{border:1px solid var(--line);border-radius:10px;padding:8px;display:grid;justify-items:center;text-align:center;font-size:13px}.bposs .bpos{width:44px;height:44px}
+.bf{font-family:var(--f-kanji);font-weight:400;font-size:52px;line-height:1.15}.bf.s{font-size:28px}.bglyph{width:1em;height:1em;vertical-align:-.12em;fill:currentColor}#bFind{width:22em;max-width:100%;min-width:0;box-sizing:border-box;font-size:16px}#bushu,.zc .find{min-width:0;max-width:100%}
+.brad{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 12px;border-top:1px solid var(--line);padding:10px 0;align-items:center}.brad .bex{grid-column:1/-1}
+.bex{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.bex button[data-bk]{padding:2px;width:56px;height:56px;border-radius:8px;background:#fff}.bex button[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.bex svg,.bk svg{width:100%;height:100%;display:block}.bex .r,.bk .r{fill:#1f8a55}.bex .o,.bk .o{fill:#2b312e}
+.bhit{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:center;padding:8px 0}.bk{width:84px;height:84px;background:#fff;border-radius:8px;border:1px solid var(--line)}
+.bidx{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px}.bidx button{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:6px;align-items:center;text-align:left;border-radius:8px;padding:6px 8px;font-size:13px}
+:is(.zero-on,.bushu-on) .player [data-en]::after{content:attr(data-tr);display:block;font-size:10.5px;line-height:1.2;font-weight:400;opacity:.85}
 .zles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
 .zles button{border-radius:10px;text-align:left;padding:10px 12px;display:grid;gap:2px;align-content:start}
 .zles .ks{font-family:var(--f-kanji);font-size:20px;line-height:1.3;letter-spacing:.06em}
@@ -127,14 +140,14 @@ footer{font-size:12px;color:var(--muted);text-align:right}
 .zbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .zchips{display:flex;flex-wrap:wrap;gap:6px}
 .zchips button{font-family:var(--f-kanji);font-size:24px;min-width:48px;padding:2px 8px;border-radius:8px}
-.zmean{font-size:26px;font-weight:700;margin:0}
+.zmean{font-size:26px;font-weight:700;margin:0}.zc .zmean>:is([lang="en"],[data-tl]){color:inherit;font-weight:700}
 .zmean .ja{font-size:13px;font-weight:400;color:var(--muted);display:block}
 .zparts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .zparts span.p{border:1px solid var(--line);border-radius:8px;padding:4px 10px;background:var(--paper);display:grid;justify-items:center;font-size:12px}
 .zparts span.p b{font-family:var(--f-kanji);font-size:26px;font-weight:400;line-height:1.2}
-.zword{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}.zword [lang="en"]:last-child{flex-basis:100%}
+.zword{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;border-top:1px solid var(--line);padding:10px 0}.zword :is([lang="en"],[data-tl]):last-child{flex-basis:100%}
 .zword .w{font-family:var(--f-kanji);font-size:28px;line-height:1.3}.zword .w b{color:var(--accent);font-weight:600}
-.zword .r{font-size:17px}.zword .r i{font-style:normal;color:var(--muted);font-size:14px;margin-left:.5em}
+.zword .r{font-size:17px}.ro{font-style:normal;color:var(--muted);font-size:14px}.zword .r i{font-style:normal;color:var(--muted);font-size:14px;margin-left:.5em}
 .zsay{padding:4px 10px;min-height:44px;min-width:44px}
 .zq{font-size:17px;margin:0}.zq .q{display:block;font-family:var(--f-kanji);font-size:64px;line-height:1.25}
 .zq .q.w{font-size:44px}.zq .q.en{font-family:var(--f-ui);font-size:32px;font-weight:700}
@@ -152,12 +165,14 @@ footer{font-size:12px;color:var(--muted);text-align:right}
 </style>
 <div class="wrap">
   <header>
+    <div class="langb" data-nt><label for="langSel">🌐 Language</label><select id="langSel"><option value="ja">日本語</option><option value="en">English</option><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="ne">नेपाली</option><option value="my">မြန်မာဘာသာ</option><option value="bn">বাংলা</option><option value="ru">Русский</option></select></div>
     <h1>漢字 筆順れんしゅう</h1>
     <p>字をえらんで、書きじゅんを見る・1画ずつたしかめる・なぞって書く。</p>
     <nav class="courses" id="courses" role="tablist" aria-label="コース">
       <button role="tab" data-c="hitsujun" aria-selected="true">筆順れんしゅう</button>
       <button role="tab" data-c="hans" aria-selected="false">簡体字の筆順<small lang="zh-CN">简体字笔顺</small></button>
       <button role="tab" data-c="hant" aria-selected="false">繁体字の筆順<small lang="zh-TW">繁體字筆順（台灣）</small></button>
+      <button role="tab" data-c="bushu" aria-selected="false">部首<small lang="en">Radicals</small></button>
       <button role="tab" data-c="kanken" aria-selected="false">漢検ドリル</button>
       <button role="tab" data-c="chinese" aria-selected="false">中国語から<small lang="zh-CN">从中文学日本汉字</small></button>
       <button role="tab" data-c="zero" aria-selected="false">漢字ゼロから<small lang="en">Kanji from zero</small></button>
@@ -244,9 +259,10 @@ footer{font-size:12px;color:var(--muted);text-align:right}
       <div id="dEnd" hidden></div>
     </section>
     <section class="drill" id="hans" aria-label="簡体字の筆順" hidden></section>
-    <section class="drill" id="zero" aria-label="漢字ゼロから" hidden></section>
+    <section class="drill zc" id="bushu" aria-label="部首" hidden></section>
+    <section class="drill zc" id="zero" aria-label="漢字ゼロから" hidden></section>
   </div>
-  <footer>© 上野振宇<br><small>「簡体字の筆順」「繁体字の筆順」の字形は、Arphic PL KaitiM GB / Big5（Copyright © 1999 Arphic Technology Co., Ltd.）をもとにした AnimCJK（FM&amp;SH）と Make Me a Hanzi／hanzi-writer-data のデータを変更したものです（画の順を《通用规范汉字笔顺规范》GF 0023-2020 に合わせ、足りない948字は部品から組み立てました。繁体字は画の順と向きを台湾の教育部の標準に合わせ、845字を部品から組み立てました）。この部分（data/zh・data/tw）は Arphic Public License にしたがいます（<a href="ARPHICPL.TXT">ARPHICPL.TXT</a>）。<br>「漢字ゼロから」の語・英語の意味・部品の説明は、上野振宇がClaudeと作りました。書き順のきまりは『筆順指導の手びき』（文部省、1958年）の原則をやさしく言いかえたものです。<br>漢検ドリルの例の語は「常用漢字表」（平成22年11月30日内閣告示第2号）の本表の「例」から取りました。<br>「中国語から」の簡体字・繁體字の対応は「漢字の日中ちがい図鑑」のデータ（《通用规范汉字表》附件1、Unicode Unihan Database〔Unicode License v3〕、OpenCC〔Apache License 2.0〕など。ライセンス文はリポジトリの LICENSE-Unicode.txt・LICENSE-OpenCC-Apache-2.0.txt・NOTICE-OpenCC.txt）から。JLPTの級は非公式の目安で、Jonathan Waller「JLPT Resources」（tanos.co.uk）の漢字リスト（CC BY）にもとづきます。日本語能力試験の公式の漢字リストではありません。<br>小学4年の都道府県名の20字（茨・媛・岡・潟・岐・熊・香・佐・埼・崎・滋・鹿・縄・井・沖・栃・奈・梨・阪・阜）と中学校の漢字の字形は、フォント Klee One（Copyright 2020 The Klee Project Authors）の字形を画ごとに分けたもので、この部分は SIL Open Font License 1.1 にしたがいます。<details><summary>ライセンス全文（SIL OFL 1.1）</summary><pre style="white-space:pre-wrap;font-size:11px">Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee) KleeOne-SemiBold.ttf: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
+  <footer>© 上野振宇<br><small>「簡体字の筆順」「繁体字の筆順」の字形は、Arphic PL KaitiM GB / Big5（Copyright © 1999 Arphic Technology Co., Ltd.）をもとにした AnimCJK（FM&amp;SH）と Make Me a Hanzi／hanzi-writer-data のデータを変更したものです（画の順を《通用规范汉字笔顺规范》GF 0023-2020 に合わせ、足りない948字は部品から組み立てました。繁体字は画の順と向きを台湾の教育部の標準に合わせ、845字を部品から組み立てました）。この部分（data/zh・data/tw）は Arphic Public License にしたがいます（<a href="ARPHICPL.TXT">ARPHICPL.TXT</a>）。<br>「部首」の部品と画の記録は AnimCJK（FM&amp;SH、LGPL v3 以降、<a href="licenses/LGPL.txt">LGPL.txt</a>）の dictionaryJa をもとにし、部首は KANJIDIC2（EDRDG、CC BY-SA 4.0）と照合しました。各言語の表示は DeepL で訳し、Claudeが直したものです（母語話者の確認はまだです）。<br>「漢字ゼロから」の語・英語の意味・部品の説明は、上野振宇がClaudeと作りました。書き順のきまりは『筆順指導の手びき』（文部省、1958年）の原則をやさしく言いかえたものです。<br>漢検ドリルの例の語は「常用漢字表」（平成22年11月30日内閣告示第2号）の本表の「例」から取りました。<br>「中国語から」の簡体字・繁體字の対応は「漢字の日中ちがい図鑑」のデータ（《通用规范汉字表》附件1、Unicode Unihan Database〔Unicode License v3〕、OpenCC〔Apache License 2.0〕など。ライセンス文はリポジトリの LICENSE-Unicode.txt・LICENSE-OpenCC-Apache-2.0.txt・NOTICE-OpenCC.txt）から。JLPTの級は非公式の目安で、Jonathan Waller「JLPT Resources」（tanos.co.uk）の漢字リスト（CC BY）にもとづきます。日本語能力試験の公式の漢字リストではありません。<br>小学4年の都道府県名の20字（茨・媛・岡・潟・岐・熊・香・佐・埼・崎・滋・鹿・縄・井・沖・栃・奈・梨・阪・阜）と中学校の漢字の字形は、フォント Klee One（Copyright 2020 The Klee Project Authors）の字形を画ごとに分けたもので、この部分は SIL Open Font License 1.1 にしたがいます。<details><summary>ライセンス全文（SIL OFL 1.1）</summary><pre style="white-space:pre-wrap;font-size:11px">Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee) KleeOne-SemiBold.ttf: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
@@ -404,7 +420,7 @@ function draw(){
   if(mode==='watch'){
     const cs=opt.red?curStep(T):-1;
     tl.forEach((st,i)=>st.parts.forEach(({p,t0,t1,m,len})=>{
-      if(T<=t0)return;const col=i===cs?RED:INK;ctx.fillStyle=col;
+      if(T<=t0)return;const col=i===cs?RED:radHi&&radHi.has(i)?'#1f8a55':INK;ctx.fillStyle=col;
       if(T>=t1){ctx.fill(p.path);return}
       if(m){strokeAlong(ctx,p,m,len*(T-t0)/(t1-t0),col);return}
       const k=(T-t0)/(t1-t0),L=k*(p.b[2]+p.b[3]);ctx.save();ctx.clip(p.path);ctx.beginPath();
@@ -549,9 +565,9 @@ if(Q.k){if(byK[Q.k]){$('find').value=Q.k;findChar();if(Q.m==='trace')setMode('tr
 let course='hitsujun',zq=null,hArg={};
 function setCourse(c){course=c;document.querySelectorAll('#courses button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c===c));
   const dr=c==='kanken'||c==='chinese';
-  $('idx').hidden=c!=='hitsujun';$('drill').hidden=!dr;$('zero').hidden=c!=='zero';$('hans').hidden=!isH(c);hTest=false;$('modeTabs').hidden=c==='kanken'||c==='chinese';
+  $('idx').hidden=c!=='hitsujun';$('drill').hidden=!dr;$('zero').hidden=c!=='zero';$('hans').hidden=!isH(c);$('bushu').hidden=c!=='bushu';radHi=null;bq=null;document.body.classList.toggle('bushu-on',c==='bushu');hTest=false;$('modeTabs').hidden=c==='kanken'||c==='chinese';
   document.body.classList.toggle('zero-on',c==='zero');document.body.classList.remove('zhome','zwrite');zq=null;
-  endDrill();if(dr){buildSetup();drillHome()}else if(c==='zero')zHome();else if(isH(c))hHome(c,hArg.k,hArg.m);else if(cur&&cur.zh)load(byK[hK]?hK:'一');hArg={};
+  endDrill();if(dr){buildSetup();drillHome()}else if(c==='zero')zHome();else if(isH(c))hHome(c,hArg.k,hArg.m);else if(c==='bushu'){if(cur&&cur.zh)load('一');bHome()}else if(cur&&cur.zh)load(byK[hK]?hK:'一');hArg={};
   if(c==='kanken'||c==='chinese')if(cur&&cur.zh)load('一');
   try{localStorage.setItem('hj-course',c)}catch(e){}}
 document.querySelectorAll('#courses button').forEach(b=>b.onclick=()=>setCourse(b.dataset.c));
@@ -613,7 +629,7 @@ function askQ(){const k=drill.items[drill.i];$('dProg').textContent=dLv+'・'+(K
   document.body.classList.remove('qonly');$('dFb').innerHTML='';$('dNext').hidden=true;$('yomi').hidden=true;load(k);$('dChoices').classList.toggle('k',dKind==='cshape');
   if(dKind==='cshape'||dKind==='cwrite')return askCn(k);
   if(dKind==='read'){hide=false;setMode('watch');T=totalT()+0.001;draw();$('dWriteCtl').hidden=true;
-    const q=readChoices(k);drill.cur={k,ans:q.ans,it:q.it};$('dAsk').innerHTML=!q.it?'この字の読みは？':isKata(q.it.r)?'「'+esc2(q.it.head)+'<span class="yv">'+k+'</span>'+esc2(q.it.tail)+'」の <span class="yv">'+k+'</span> の読みは？':'「<span class="yv">'+esc2(q.it.word)+'</span>」の読みは？';
+    const q=readChoices(k);drill.cur={k,ans:q.ans,it:q.it};$('dAsk').innerHTML=!q.it?'この字の読みは？':isKata(q.it.r)?'<span class="keepja">「'+esc2(q.it.head)+'<span class="yv">'+k+'</span>'+esc2(q.it.tail)+'」<span class="jo">の</span> <span class="yv">'+k+'</span></span> の読みは？':'<span class="keepja">「<span class="yv">'+esc2(q.it.word)+'</span>」</span>の読みは？';
     $('dChoices').hidden=false;$('dChoices').innerHTML=q.choices.map(c=>'<button data-ch="'+c+'">'+c+'</button>').join('');
     document.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>answerRead(b))}
   else{$('dChoices').hidden=true;$('dWriteCtl').hidden=false;hide=true;setMode('trace');drill.cur={k};$('cur').textContent='？';   // 答えの字を見せない
@@ -700,7 +716,7 @@ const PRCSS='@page{size:A4 portrait;margin:12mm}body{font-family:"Hiragino Kaku 
 $('prMake').onclick=()=>{const chs=prChars();if(!chs.length){$('dNote').textContent='プリントにする字がありません。';return}
   const body=prKind==='order'?prOrder(chs):prTest(chs);
   openPrint(body,course==='chinese'?'　JLPTの級は非公式の目安。':'',()=>{$('dNote').textContent='新しいページを開けませんでした（ポップアップを許可してください）。'})};
-function openPrint(body,foot,fail,win){const html='<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><title>漢字プリント</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+PRCSS+'</style><body><div class="bar"><button onclick="print()">印刷する</button><span>A4たてで印刷します</span></div>'+body+'<footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/'+foot+'</footer></body></html>';
+function openPrint(body,foot,fail,win){const html='<!DOCTYPE html><html lang="ja"><meta charset="utf-8"><title>漢字プリント</title><meta name="viewport" content="width=device-width,initial-scale=1"><style>'+PRCSS+'</style><body><div class="bar"><button onclick="print()">'+trJ('印刷する')+'</button><span>'+trJ('A4たてで印刷します')+'</span></div>'+(LANG==='ja'?body:trHtml(course==='zero'||course==='bushu'?'<div class="keepja">'+body+'</div>':body))+'<footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/'+foot+'</footer></body></html>';
   const w=win||window.open('','_blank');if(!w){fail();return}
   w.document.open();w.document.write(html);w.document.close()}
 // ===== 簡体字の筆順（《通用规范汉字表》8105字、大陸の標準）と、繁体字の筆順（4809字、台湾の標準）（2026-12-25 上野先生指示） =====
@@ -802,6 +818,115 @@ async function hPrint(g){const md=hM,S=hs(),t=md==='hant',v=[...$('hPr').value].
     for(let j=0;j<3;j++)c+='<div class="cell"><div class="lab">&nbsp;</div>'+boxSvg(k,0,{src})+'</div>';
     return '<section class="item"><div class="mdl"><div class="lab2">'+maru(i)+' '+(x.zy?x.zy+'<br>':'')+x.py+'</div>'+boxSvg(k,n,{src,num:true,thick:true})+'</div><div><div class="zw">'+(x.jp?'日本の字：'+[...x.jp].join('・')+'　':'')+x.w.slice(0,2).map(q=>'<span lang="'+S.lang+'">'+esc2(q[0])+'</span> '+q[1]+'（'+esc2(q[2])+'）').join('　')+'</div><div class="cells">'+c+'</div></div></section>'}).join('');
   openPrint('<style>.zw{font-size:11px;margin-bottom:2mm}.lab2{white-space:normal;line-height:1.25}</style>'+h,'　字形：Arphic PL KaitiM をもとにした AnimCJK などのデータを変更（Arphic Public License）。順番：'+(t?'台湾の教育部の標準。':'GF 0023-2020。'),()=>{},w)}
+// ===== 部首（2026-12-25 上野先生指示）。データは data/bushu.js（data/bushu.txt から tools/build_bushu.py で作る） =====
+// 分類は、へん・つくり・かんむり・あし・たれ・にょう・かまえ の7つ
+let bs={st:{},miss:[]},bLoaded=false,bq=null,radHi=null;try{const o=JSON.parse(localStorage.getItem('hj-bushu')||'null');if(o&&o.st)bs={st:o.st,miss:o.miss||[]}}catch(e){}
+const bSave=()=>{try{localStorage.setItem('hj-bushu',JSON.stringify(bs))}catch(e){}};
+const BPOS={'へん':['left side',[[5,5,38,90]]],'つくり':['right side',[[57,5,38,90]]],'かんむり':['top',[[5,5,90,36]]],'あし':['bottom',[[5,59,90,36]]],'たれ':['top and left',[[5,5,90,28],[5,5,28,90]]],'にょう':['left and bottom',[[5,5,28,90],[5,67,90,28]]],'かまえ':['frame around',[[5,5,90,24],[5,5,24,90],[71,5,24,90]]],'そのもの':['the kanji itself is the radical',[[5,5,90,90]]],'ほか':['other place',[]]};
+const bPos=p=>'<svg class="bpos" viewBox="0 0 100 100" aria-hidden="true"><rect x="5" y="5" width="90" height="90"/>'+BPOS[p][1].map(r=>'<rect class="on" x="'+r[0]+'" y="'+r[1]+'" width="'+r[2]+'" height="'+r[3]+'"/>').join('')+'</svg>';
+const BCN={言:'讠',食:'饣',金:'钅',糸:'纟',門:'门',車:'车',馬:'马',魚:'鱼',貝:'贝',頁:'页',見:'见',風:'风',鳥:'鸟',龍:'龙',麥:'麦',齒:'齿',龜:'龟',長:'长',韋:'韦',飛:'飞'};
+const bB=i=>BU.B[i],bForm=(b,f)=>bB(b)[3][f][0],bName=(b,f)=>bB(b)[3][f][1].split('・')[0];
+const bStk=k=>{const s=new Set();BU.C[k][3].split(',').filter(Boolean).forEach(r=>{const[a,b]=r.split('-').map(Number);for(let i=a;i<=(b||a);i++)s.add(i-1)});return s};
+// 部首の画を色で示した字
+const bSvg=k=>{const h=bStk(k);return '<svg viewBox="0 0 1000 1000" aria-hidden="true">'+byK[k].s.map((st,i)=>st.p.map(p=>'<path d="'+p.d+'" class="'+(h.has(i)?'r':'o')+'"/>').join('')).join('')+'</svg>'};
+// 端末の文字にないことがある形は、画で描く
+const bF=f=>{const q=BU.F[f];if(!q)return esc2(f);const h=bStk(q[0]);return '<svg class="bglyph" role="img" aria-label="'+f+'" viewBox="'+q[1]+' '+q[2]+' '+q[3]+' '+q[3]+'">'+byK[q[0]].s.map((st,i)=>h.has(i)?st.p.map(p=>'<path d="'+p.d+'"/>').join(''):'').join('')+'</svg>'};
+// 部首の形ごとの字（学年順）。pos を指定するとその位置の字だけ
+let bBy=null;function bChars(b,f,p){if(!bBy){bBy={};DATA.forEach(c=>{const v=BU.C[c.k];(bBy[v[0]+'-'+v[1]]=bBy[v[0]+'-'+v[1]]||[]).push(c.k)})}
+  const a=bBy[b+'-'+f]||[];return p?a.filter(k=>BU.C[k][2]===p):a}
+const bIt=(i,j)=>{const l=BU.L[i],c=l.c[j];const f=bB(c[1])[3].findIndex(x=>x[0]===c[0]);return{f:c[0],b:c[1],fi:f,nm:c[2],p:l.p,ks:bChars(c[1],f,c[4]?'':l.p).filter(k=>!BU.C[k][4]&&BU.C[k][3]),i,j}};
+const bAll=()=>BU.L.flatMap((l,i)=>l.c.map((_,j)=>bIt(i,j)));
+const bFind=id=>{const[i,j]=id.split('-').map(Number);return bIt(i,j)};
+function bShow(h,home){document.body.classList.toggle('zhome',!!home);document.body.classList.remove('zwrite');$('bushu').innerHTML=h;document.querySelectorAll('#bushu [data-say]').forEach(b=>{b.hidden=!zVoice();b.onclick=()=>zSpeak(b.dataset.say)});
+  document.querySelectorAll('#bushu [data-bk]').forEach(b=>b.onclick=()=>bPlay(b.dataset.bk));size()}
+function bPlay(k){load(k);$('yomi').hidden=false;radHi=bStk(k);setMode('watch');T=0;playing=true;document.querySelectorAll('#bushu [data-bk]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.bk===k));if(matchMedia('(max-width:760px)').matches)$('stage').scrollIntoView({block:'center'})}
+const en=t=>'<span lang="en">'+esc2(t)+'</span>';
+const bStars=i=>{const t=bs.st[i]||{};return ['n','m','f'].map((x,j)=>(t[x]?'<b>★</b>':'☆')+['なまえ','いみ','さがす'][j]).join('　')};
+const bHead=(t,e,back)=>'<div class="zbar">'+zBtn('bBack',back||'← 部首のコース',back?'Back to the lesson':'All lessons')+'</div><h2>'+bi(t,e)+'</h2>';
+async function bHome(){bq=null;radHi=null;if(!bLoaded){$('bushu').innerHTML='<p>読みこんでいます…</p>';try{await addJs('data/bushu.js')}catch(e){$('bushu').innerHTML='<p>データを読めませんでした。</p>';return}bLoaded=true;if(course!=='bushu')return}
+  $('modeTabs').hidden=false;
+  bShow('<h2>'+bi('部首','Radicals')+'</h2><p class="note">部首は、漢字の なかまを 分ける 部分です。部首を 知ると、はじめて 見る 漢字の 意味を 考える ヒントに なります。<br>'+en('A radical is the part that sorts kanji into groups. Knowing radicals gives you a hint about the meaning of a new kanji.')+'</p>'+
+    '<h3>'+bi('部首の 7つの 場所','The seven places of radicals')+'</h3><div class="bposs">'+Object.keys(BPOS).slice(0,7).map(p=>'<div>'+bPos(p)+'<b>'+p+'</b>'+en(BPOS[p][0])+'</div>').join('')+'</div>'+
+    '<div class="zbar">'+(bs.miss.length?zBtn('bRev','まちがえた 部首の ふくしゅう（'+bs.miss.length+'）','Review your mistakes','primary'):'')+zBtn('bAllB','部首の 一覧（201）','All radicals (201)')+'</div>'+
+    '<div class="find"><input id="bFind" type="text" autocomplete="off" placeholder="漢字を入れると、部首が わかります" aria-label="漢字から部首をさがす"></div><div id="bHit" aria-live="polite"></div>'+
+    '<h3>'+bi('べんきょうする 部首（81）','Radicals to learn (81)')+'</h3><div class="zles">'+BU.L.map((l,i)=>'<button data-bl="'+i+'"><span>'+(i+1)+'　'+bi(l.t,l.e)+'</span><span class="ks">'+l.c.map(c=>bF(c[0])).join('')+'</span><span class="st">'+bStars(i)+'</span></button>').join('')+'</div>'+
+    '<p class="note">字典によって、部首が ちがう 漢字が あります。 '+en('Some kanji have a different radical in different dictionaries.')+' 漢検の 答えと ちがう ことも あります。 '+en('Answers in the Kanken test may also be different.')+'</p>',true);
+  document.querySelectorAll('[data-bl]').forEach(b=>b.onclick=()=>{bLesson(+b.dataset.bl);zTop2()});$('bAllB').onclick=()=>{bIndex();zTop2()};if($('bRev'))$('bRev').onclick=()=>bStart('rev','x');
+  $('bFind').addEventListener('input',e=>{if(!e.isComposing)bLook()});$('bFind').addEventListener('compositionend',bLook)}
+const zTop2=()=>window.scrollTo({top:0});
+// 場所は、課で学ぶ部首の場所と同じときと、字そのものが部首のときだけ示す
+const bPosOk=v=>v[2]==='そのもの'||BU.L.some(l=>l.p===v[2]&&l.c.some(c=>c[0]===bForm(v[0],v[1])));
+function bInfo(k){const v=BU.C[k],b=bB(v[0]);return '<div class="bhit"><span class="bk">'+bSvg(k)+'</span><div><b class="bf">'+bF(bForm(v[0],v[1]))+'</b> '+bB(v[0])[3][v[1]][1]+'<br>'+b[2]+' '+en(b[1])+'<br>'+(bPosOk(v)?bPos(v[2])+' '+v[2]+' '+en(BPOS[v[2]][0]):'')+(v[4]?'<br><small>'+bi('字典によって 部首が ちがいます。','Dictionaries disagree about this radical.')+'</small>':!v[3]?'<br><small>'+bi('この 漢字は、部首の ところだけを 色で しめす ことが できません。 ','The radical cannot be shown in color for this kanji.')+'</small>':'')+'<br><button data-br="'+v[0]+'-'+v[1]+'">'+bi('おなじ 部首の 漢字','Kanji with the same radical')+'</button></div></div>'}
+function bLook(){const ks=[...$('bFind').value].map(c=>ALT[c]||c).filter(c=>BU.C[c]).slice(0,5);$('bHit').innerHTML=ks.map(bInfo).join('')||($('bFind').value.trim()?'<p class="note">'+bi('常用漢字を 入れてください。','Please type a Joyo kanji.')+'</p>':'');bRefs()}
+function bRefs(back){document.querySelectorAll('[data-br]').forEach(b=>b.onclick=()=>{const[x,f]=b.dataset.br.split('-').map(Number);bRad(x,f,back);zTop2()})}
+function bLesson(i){bq=null;const l=BU.L[i],its=l.c.map((_,j)=>bIt(i,j));
+  bShow(bHead((i+1)+'　'+l.t,l.e)+'<p class="bposl">'+bPos(l.p)+' <b>'+l.p+'</b> '+en(BPOS[l.p][0])+'</p><p class="note">漢字を おすと、部首が みどり色に なって 動きます。 '+en('Tap a kanji to see it move. The radical is green.')+'</p>'+
+    its.map(r=>{const b=bB(r.b);return '<div class="brad"><span class="bf">'+bF(r.f)+'</span><div><b>'+r.nm+'</b> '+zSayBtn(r.nm)+(zs.ro?' <i class="ro">'+romaji(r.nm)+'</i>':'')+'<br>'+b[2]+' '+en(b[1])+(b[0]!==r.f&&r.f!=='月'?'<br><small>'+bi('もとの 形：','Original form: ')+b[0]+'</small>':r.f==='月'?'<br><small>'+bi('「肉」の 形が かわりました。','From 肉 (flesh).')+'</small>':'')+'</div><div class="bex">'+r.ks.slice(0,6).map(k=>'<button data-bk="'+k+'" aria-label="'+k+'">'+bSvg(k)+'</button>').join('')+(r.ks.length>6?'<button data-br="'+r.b+'-'+r.fi+'">'+bi('もっと','More')+'</button>':'')+'</div></div>'}).join('')+
+    '<h3>'+bi('この課の もんだい','Quiz for this lesson')+'</h3><div class="zbar">'+zBtn('bQn','なまえ','Name')+zBtn('bQm','いみ','Meaning')+zBtn('bQf','さがす','Find the radical')+'</div><p class="note st">'+bStars(i)+'</p>'+
+    '<h3>'+bi('プリント','Worksheets (print)')+'</h3><div class="zbar">'+zBtn('bPa','部首の まとめ','Summary sheet')+zBtn('bPt','部首の テスト','Test with answers')+'</div><p class="note" id="bNote" role="status"></p>'+(i+1<BU.L.length?zBtn('bNx','つぎの課 →','Next lesson'):''));
+  $('bBack').onclick=()=>{bHome();zTop2()};bRefs(i);for(const t of ['n','m','f'])$('bQ'+t).onclick=()=>bStart(i,t);$('bPa').onclick=()=>bPrint(i,'sum');$('bPt').onclick=()=>bPrint(i,'test');if($('bNx'))$('bNx').onclick=()=>{bLesson(i+1);zTop2()};
+  bPlay0(its[0].ks[0])}
+function bPlay0(k){load(k);radHi=bStk(k);setMode('watch');T=0;playing=true}
+// 部首1つのページ：常用漢字のうち、その部首の字すべて
+function bRad(x,f,back){bq=null;const b=bB(x),ks=bChars(x,f),oth=b[3].map((q,i)=>[q,i]).filter(q=>q[1]!==f);
+  bShow(bHead(bF(bForm(x,f))+'　'+b[3][f][1],b[1],back!==undefined?'← 課に もどる':'')+'<p>'+b[2]+' '+en(b[1])+'　'+bi('（常用漢字 '+ks.length+'字）',ks.length+' Joyo kanji')+'</p>'+
+    (oth.length?'<p>'+bi('おなじ 部首の ほかの 形：','Other forms of this radical: ')+oth.map(q=>'<button data-br="'+x+'-'+q[1]+'"><span class="bf s">'+bF(q[0][0])+'</span> '+q[0][1]+'</button>').join(' ')+'</p>':'')+
+    (BCN[b[0]]?'<p class="note">'+bi('中国の 簡体字の 形：','Form in simplified Chinese: ')+'<b class="bf s" lang="zh-CN">'+BCN[b[0]]+'</b></p>':'')+
+    '<div class="bex all">'+ks.map(k=>'<button data-bk="'+k+'" aria-label="'+k+'">'+bSvg(k)+'</button>').join('')+'</div>');
+  $('bBack').onclick=()=>{back!==undefined?bLesson(back):bIndex();zTop2()};bRefs(back);bPlay0(ks[0])}
+function bIndex(){bq=null;bShow(bHead('部首の 一覧','All radicals')+'<p class="note">常用漢字 2136字の 部首です。画数の じゅんばんに ならんでいます。 '+en('Radicals of the 2136 Joyo kanji, in order of stroke count.')+'</p><div class="bidx">'+BU.B.map((b,i)=>b[3].map((f,j)=>'<button data-br="'+i+'-'+j+'"><span class="bf s">'+bF(f[0])+'</span><span>'+f[1].split('・')[0]+'<br>'+en(b[1])+'</span><small>'+bChars(i,j).length+'</small></button>').join('')).join('')+'</div>',true);
+  $('bBack').onclick=()=>{bHome();zTop2()};bRefs()}
+// 問題：n＝形→名前、m＝形→意味、f＝漢字→部首・部首→漢字を半分ずつ、x＝復習（混ぜる）
+function bStart(i,t){const ids=i==='rev'?shuffle([...bs.miss]).slice(0,10):shuffle(BU.L[i].c.map((_,j)=>i+'-'+j));if(!ids.length){bHome();return}
+  bq={i,t,items:ids.map((id,n)=>({id,t:t==='x'?'nmf'[n%3]:t,rev:n%2===1})),n:0,res:[]};bAsk();zTop2()}
+function bAsk(){const q=bq.items[bq.n],r=bFind(q.id),b=bB(r.b);bq.done=false;radHi=null;const oth=shuffle(BU.L[r.i].c.map((_,j)=>bIt(r.i,j)).concat(shuffle(bAll()))).filter(o=>o.b!==r.b&&o.f!==r.f);
+  const pick=(fn,ok)=>{const o=[fn(r)],u=[];for(const x of oth){const v=fn(x);if(o.length+u.length>=4)break;if(!o.includes(v)&&!u.some(y=>y===v||trE(y)===trE(v))&&(!ok||ok(x)))u.push(v)}return shuffle(o.concat(u))};
+  let h,ch,cls='';bq.k=r.ks.length?r.ks[Math.floor(Math.random()*Math.min(r.ks.length,12))]:'';
+  if(q.t==='n'){h='<span class="q">'+bF(r.f)+'</span>'+bi('なまえは どれですか。 ','What is its name?');ch=pick(o=>o.nm).map(v=>[v,esc2(v)+(zs.ro?' <i class="ro">'+romaji(v)+'</i>':'')]);bq.ans=r.nm}
+  else if(q.t==='m'){h='<span class="q">'+bF(r.f)+'</span>'+bi('いみは どれですか。 ','What does it mean?');ch=pick(o=>bB(o.b)[1],o=>!zToks(bB(o.b)[1]).some(w=>zToks(b[1]).includes(w))).map(v=>[v,en(v)]);bq.ans=b[1]}
+  else if(!q.rev){const cp=BU.C[bq.k][5];h='<span class="q">'+bq.k+'</span>'+bi('この 漢字の 部首は どれですか。 ','Which is the radical of this kanji?');ch=pick(o=>o.f,o=>!cp.includes(o.f)&&!cp.includes(bB(o.b)[0])).map(v=>[v,bF(v)]);bq.ans=r.f;cls=' k'}
+  else{h='<span class="q">'+bF(r.f)+'</span>'+r.nm+'　'+bi('この 部首の 漢字は どれですか。 ','Which kanji has this radical?');ch=pick(o=>o===r?bq.k:(o.ks[Math.floor(Math.random()*o.ks.length)]||'?'),o=>0) ;const bad=[];for(const o of oth){const c=o.ks[Math.floor(Math.random()*Math.min(o.ks.length,20))];if(c&&!BU.C[c][5].includes(r.f)&&!BU.C[c][5].includes(b[0])&&!bad.includes(c))bad.push(c);if(bad.length===3)break}ch=shuffle([bq.k,...bad]).map(v=>[v,v]);bq.ans=bq.k;cls=' k'}
+  bShow('<p class="dprog">'+(bq.n+1)+' / '+bq.items.length+'</p><p class="zq">'+h+'</p><div class="dchoices'+cls+'">'+ch.map(c=>'<button data-ba="'+esc2(c[0])+'">'+c[1]+'</button>').join('')+'</div><div id="bFb" aria-live="polite"></div><div class="zbar"><button class="primary" id="bGo" hidden></button>'+zBtn('bQuit','やめる','Quit')+'</div>',true);
+  document.querySelectorAll('[data-ba]').forEach(x=>x.onclick=()=>{if(bq.done)return;bq.done=true;const ok=x.dataset.ba===bq.ans;document.querySelectorAll('[data-ba]').forEach(y=>{if(y.dataset.ba===bq.ans)y.classList.add('ok');else if(y===x)y.classList.add('ng')});
+    bq.res.push({id:q.id,ok});if(!ok&&!bs.miss.includes(q.id))bs.miss.push(q.id);if(ok&&bq.i==='rev')bs.miss=bs.miss.filter(z=>z!==q.id);bSave();
+    $('bFb').innerHTML='<div class="zfb'+(ok?'':' ng')+'">'+(ok?'<span class="o">○ せいかい <span lang="en">Correct</span></span>':'<span class="x">× ざんねん <span lang="en">Not quite</span></span>')+'<div class="bhit"><span class="bk">'+(bq.k?bSvg(bq.k):'')+'</span><div><b class="bf">'+bF(r.f)+'</b> '+r.nm+'<br>'+b[2]+' '+en(b[1])+'</div></div></div>';
+    const g=$('bGo');g.hidden=false;g.innerHTML=bq.n+1<bq.items.length?bi('つぎへ','Next'):bi('けっかを 見る','See result');g.onclick=()=>{if(++bq.n<bq.items.length)bAsk();else bEnd()};g.focus()});
+  $('bQuit').onclick=()=>{bq.i==='rev'?bHome():bLesson(bq.i)}}
+function bEnd(){const r=bq,ok=r.res.filter(x=>x.ok).length,ng=r.res.filter(x=>!x.ok).map(x=>bFind(x.id)),pass=ok/r.res.length>=.8,i=r.i;if(i!=='rev'&&pass){(bs.st[i]=bs.st[i]||{})[r.t]=1;bSave()}bq=null;
+  bShow('<div class="dend"><div class="score">'+ok+' / '+r.res.length+(i!=='rev'&&pass?'　★':'')+'</div>'+(i!=='rev'&&!pass?'<p>'+bi('80%で ★が つきます。もう一度 やってみましょう。 ','You need 80% for a star. Try again!')+'</p>':'')+
+    (ng.length?'<p class="note">'+bi('まちがえた 部首','Mistakes')+'</p><p>'+ng.map(x=>'<b class="bf s">'+bF(x.f)+'</b> '+x.nm).join('　')+'</p>':'')+'<div class="zbar">'+(i==='rev'&&!bs.miss.length?'':zBtn('bAgain','もう一度','Again','primary'))+(i!=='rev'?zBtn('bThis','この課に もどる','Back to the lesson'):'')+zBtn('bHomeB','部首のコース','All lessons')+'</div></div>',true);
+  if($('bAgain'))$('bAgain').onclick=()=>bStart(i,r.t);if($('bThis'))$('bThis').onclick=()=>bLesson(i);$('bHomeB').onclick=bHome}
+function bPrint(i,kind){const l=BU.L[i],its=l.c.map((_,j)=>bIt(i,j));let h;const css='<style>.bt{width:100%;border-collapse:collapse;font-size:12px}.bt td,.bt th{border:1px solid #555;padding:1.5mm 2mm;text-align:left}.bt .f{font-size:26px;text-align:center;width:14mm}.bt svg{width:13mm;height:13mm}.bt svg.bglyph{width:9mm;height:9mm;fill:currentColor}.bt svg .r{fill:#000}.bt svg .o{fill:#b5b5b5}[lang]:not([lang=ja]){color:#333}.bx{width:16mm;height:13mm}.bt.te td:first-child{width:7mm;text-align:center}.nm2{width:60%}.ans2{color:#c22;font-weight:700}</style>';
+  if(kind==='sum')h=prHead('部首の まとめ　'+l.t,'黒い ところが 部首です。　'+en('The black part is the radical.'))+'<table class="bt"><tr><th>'+bi('部首 ','Radical')+'</th><th>'+bi('なまえ・いみ ','Name and meaning')+'</th><th>'+bi('漢字 ','Kanji')+'</th></tr>'+its.map(r=>'<tr><td class="f">'+bF(r.f)+'</td><td><b>'+r.nm+'</b><br>'+bB(r.b)[2]+'<br>'+en(bB(r.b)[1])+'</td><td>'+r.ks.slice(0,8).map(bSvg).join(' ')+'</td></tr>').join('')+'</table>';
+  else{const qs=shuffle(its.map(r=>({r,k:r.ks[Math.floor(Math.random()*Math.min(r.ks.length,10))]}))),tb=a=>'<table class="bt te"><tr><th></th><th>'+bi('漢字 ','Kanji')+'</th><th>'+bi('部首 ','Radical')+'</th><th>'+bi('部首の なまえ ','Name of the radical')+'</th></tr>'+qs.map((q,n)=>'<tr><td>'+(n+1)+'</td><td class="f">'+q.k+'</td><td class="bx f">'+(a?'<span class="ans2">'+bF(q.r.f)+'</span>':'')+'</td><td class="nm2">'+(a?'<span class="ans2">'+q.r.nm+'</span>':'')+'</td></tr>').join('')+'</table>';
+    h=prHead('部首の テスト　'+l.t,'漢字の 部首と、その なまえを 書きましょう。　'+en('Write the radical of each kanji and its name.'))+tb(false)+'<div class="pb"></div><h2 class="ans">答え '+en('Answers')+'</h2>'+tb(true)}
+  openPrint(css+h,'　部首：AnimCJK・KANJIDIC2 をもとに作成。',()=>{$('bNote').textContent='新しいページを開けませんでした（ポップアップを許可してください）。'})}
+// ===== 表示する言語（2026-12-25 上野先生指示）。英語の文をかぎにして data/i18n/<言語>.js から引く。画面の日本語は UIJ（日本語→英語）を通して引く =====
+const UIJ={"漢字 筆順れんしゅう":"Kanji Stroke Order Practice","字をえらんで、書きじゅんを見る・{n}画ずつたしかめる・なぞって書く。":"Choose a kanji, watch its stroke order, check it one stroke at a time, and trace it.","筆順れんしゅう":"Stroke order practice","簡体字の筆順":"Simplified Chinese stroke order","繁体字の筆順":"Traditional Chinese stroke order","部首":"Radicals","漢検ドリル":"Kanken drills","中国語から":"From Chinese to Japanese kanji","漢字ゼロから":"Kanji from zero","みる":"Watch","なぞる":"Trace","画":"strokes","▶ さいせい":"▶ Play","{n}画ずつ ▶":"One stroke ▶","はじめから":"Restart","{n}画もどす":"Undo","ぜんぶけす":"Clear","お手本":"Show model","表示":"Display","いまの画を赤":"Current stroke in red","番号":"Numbers","十字線":"Guide lines","はやさ":"Speed","ゆっくり":"Slow","ふつう":"Normal","はやい":"Fast","漢字をえらぶ（小学校は学年別漢字配当表、中学は「音訓の段階別割り振り表」の順）":"Choose a kanji (in the order Japanese schools teach them)","字をさがす（例：鬱）":"Search for a kanji (e.g. 鬱)","漢字を入れると、部首が わかります":"Type a kanji to find its radical","{n}年":"Grade {n}","{n}年生 {n} / {n}字":"Grade {n}: {n} / {n} kanji","中学":"Junior high","中学校 {n} / {n}字":"Junior high school: {n} / {n} kanji","{n}字":"{n} characters","{n}画":"{n} strokes","{n}–{n}画":"{n}–{n} strokes","{n}画〜":"{n} strokes or more","（{n}画）":"({n} strokes)","音読み":"On reading","訓読み":"Kun reading","中学校以降":"Learned in junior high or later","高等学校":"High school","漢検":"Kanken test","日中":"Japan and China","中国の字とのちがいを見る（漢字の日中ちがい図鑑）":"See how it differs from the Chinese character (site in Japanese)","点線の読みは特別な読み。出典：文部科学省「音訓の小・中・高等学校段階別割り振り表」（平成{n}年{n}月）。漢検の級：日本漢字能力検定協会「級別漢字表（{n}年度からの新配当対応版）」":"Readings with a dotted line are special readings. Sources: Japanese Ministry of Education (readings by school level) and the Japan Kanji Aptitude Testing Foundation (Kanken levels).","できた！":"You did it!","できた！（まちがい{n}回）":"You did it! (Mistakes: {n})","パーフェクト！（まちがい{n}回）":"Perfect! (Mistakes: {n})","もう一度：{n}画目（線が字からはずれています）":"Try stroke {n} again: the line is off the character.","もう一度：{n}画目（もう少し長く書きましょう）":"Try stroke {n} again: make the line a little longer.","もう一度：{n}画目（書きはじめの場所がちがいます）":"Try stroke {n} again: start from a different place.","もう一度：{n}画目（書く向きが反対です）":"Try stroke {n} again: write it in the opposite direction.","漢検ドリル（日本漢字能力検定の級別漢字表の字）":"Kanken drills (kanji for each level of the Japan Kanji Aptitude Test)","中国語から：簡体字・繁體字から日本の字へ":"From Chinese: from simplified or traditional characters to Japanese kanji","級":"Level","{n}級":"Level {n}","準{n}級":"Pre-Level {n}","目安":"Rough level","もとの字":"Characters you know","日本の字と形がちがう字だけ":"Only characters that differ from Japanese kanji","問題":"Quiz type","読み（{n}つから選ぶ）":"Reading (choose from {n})","書き取り（見ないで書く）":"Writing (from memory)","日本の字を選ぶ":"Choose the Japanese kanji","日本の字を書く":"Write the Japanese kanji","読みを選ぶ":"Choose the reading","数":"Number","{n}問":"{n} questions","はじめる":"Start","{n} / {n}問":"{n} / {n}","語の読みを{n}つの中から選びます（音読みはカタカナ、訓読みはひらがな）。":"Choose the reading of the word from {n} answers. On readings are in katakana and kun readings are in hiragana.","語の中の枠の読みの字を、字の形を見ないで書きます。{n}画ずつ判定します。":"Write the kanji for the reading in the box from memory. Each stroke is checked.","中国の字を見て、日本の字を{n}つの中から選びます。":"Look at the Chinese character and choose the Japanese kanji from {n} answers.","中国の字を見て、日本の字を見ないで書きます。{n}画ずつ判定します。":"Look at the Chinese character and write the Japanese kanji from memory. Each stroke is checked.","JLPTの級は非公式の目安です（Jonathan Waller「JLPT Resources」の漢字リスト、CC BY）。":"JLPT levels are unofficial guides (kanji lists by Jonathan Waller, JLPT Resources, CC BY).","この条件の字：{n}字":"Characters that match: {n}","この条件の字はありません。":"No characters match.","印刷用プリントを作る":"Make a worksheet to print","種類":"Type","書き順練習（{n}画ずつ増やす）":"Stroke order practice (add one stroke at a time)","書き取りテスト（答えつき）":"Writing test (with answers)","枠":"Boxes","空の枠":"Empty boxes","うすい字をなぞる":"Trace light gray characters","字を入れて選ぶ（空なら上の級・数から）例：東発楽":"Type the kanji you want (or leave empty), e.g. 東発楽","プリントを開く":"Open the worksheet","開いたページで印刷します（A{n}たて）。字は上の級・数（{n}・{n}・{n}問）の条件で、表の順に選びます。字を入れたときは、その字だけにします（常用漢字のみ）。":"Print from the page that opens (A{n} portrait). Characters are chosen by the level and number above. If you type kanji, only those are used (Joyo kanji only).","プリントにする字がありません。":"There are no characters for the worksheet.","新しいページを開けませんでした（ポップアップを許可してください）。":"The new page could not open. Please allow pop-ups.","答えを見る":"Show the answer","つぎへ":"Next","やめる":"Quit","もう一度":"Again","けっかを見る":"See the result","の読みは？":": How do you read it?","この字の読みは？":"How do you read this kanji?","枠の読みの字を書きましょう（{n}画）":"Write the kanji for the reading in the box ({n} strokes).","読みが":"Reading:","の字を書きましょう（{n}画）":"Write this kanji ({n} strokes).","は、日本の字では？":"How is this character written in Japan?","を、日本の字で書きましょう（{n}画）":"Write this character the Japanese way ({n} strokes).","○ 正解":"○ Correct","× ざんねん":"× Not quite","日本の字：":"Japanese kanji:","{n}問中 {n}問 正解":"Out of {n} questions, {n} correct","全問正解です！":"All correct!","まちがえた字（押すと筆順れんしゅうで見られます）":"Characters you missed (tap one to see its stroke order)","級・問題をえらびなおす":"Choose another level or quiz","読みこんでいます…":"Loading…","データを読めませんでした。インターネットの接続を確かめるか、data フォルダーを index.html といっしょに置いてください。":"The data could not be loaded. Please check your internet connection.","字・拼音でさがす（例：书、書、shu）":"Search by character or pinyin (e.g. 书, 書, shu)","字・拼音・注音でさがす（例：學、学、xue、ㄒㄩㄝ）":"Search by character, pinyin or zhuyin (e.g. 學, 学, xue, ㄒㄩㄝ)","字と級：《通用规范汉字表》（{n}年）の{n}字。HSKの級は、{n}年版の語にその字が初めて出る級です。順番：《通用规范汉字笔顺规范》（GF {n}-{n}）。":"Characters: the {n} edition of the Chinese national character table 《通用规范汉字表》 ({n} characters). The HSK level is the first level where the character appears in the {n} word list. Stroke order follows the Chinese national standard GF {n}-{n}.","字：台湾の教育部《常用國字標準字體表》の字を中心に{n}字。順番と画数：教育部《國字標準字體筆順學習網》の筆順と{n}画ずつ照合しました（動画・字形そのものは使っていません）。読み：教育部《重編國語辭典修訂本》とUnihan。語は、大陸の語を繁体字に直し、大陸の読みの拼音を付けたものです。台湾では、言い方や声調がちがうことがあります。":"{n} characters, mainly from the standard character table of Taiwan's Ministry of Education. Every stroke was checked against the Ministry's stroke order site. Words are mainland Chinese words in traditional characters with mainland pinyin. Words and tones can be different in Taiwan.","見ないで書く":"Write from memory","笔顺":"Stroke order","画数":"Stroke count","全{n}画":"All {n} strokes","～{n}画":"Up to stroke {n}","簡体字":"Simplified","繁体字":"Traditional","大陸と台湾":"Mainland and Taiwan","書く順がちがいます":"The stroke order is different.","画数か字形がちがいます":"The number or shape of the strokes is different.","大陸の順を見る":"See the mainland order","台湾の順を見る":"See the Taiwan order","おなじ":"Same","おなじ、または簡体字の表にない字":"Same, or not in the simplified character table","日本の字":"Japanese kanji","調べる":"Look up","日本の字とのちがい（漢字の日中ちがい図鑑）":"Differences from the Japanese kanji (site in Japanese)","（この字が出るいちばん下の級の語）":"(words from the lowest level where it appears)","この字の形は、ほかの字の部品を組み合わせて作りました。":"This character was made by combining parts of other characters.","大陸と台湾で書き方がちがう字だけ":"Only characters written differently in the mainland and Taiwan","← まえ":"← Previous","つぎ →":"Next →","{n}字（{n} / {n}ページ）":"{n} characters (page {n} of {n})","書き順練習プリントを作る":"Make a stroke order worksheet","{n}字まで。空のときは、いま見ている字だけを作ります。":"Up to {n} characters. If empty, only the current character is used.","一级字（HSKにない字）":"Level 1 table (not in HSK)","二级字":"Level 2 table","三级字":"Level 3 table","字か拼音（声調なし）を入れてください。":"Please type a character or pinyin without tones.","字か拼音（声調なし）・注音を入れてください。":"Please type a character, pinyin without tones, or zhuyin.","注音は「繁体字の筆順」で使えます。":"Zhuyin works in the traditional Chinese section.","日本の漢字　書き順練習":"Japanese kanji: stroke order practice","漢字　書き順練習":"Kanji: stroke order practice","漢字　書き取りテスト":"Kanji: writing test","日本の漢字　書き取りテスト":"Japanese kanji: writing test","見本（番号つき）を見て、右の枠に{n}画ずつ増やしながら書きましょう。":"Look at the numbered model and write in the boxes on the right, adding one stroke each time.","枠の中の読みの漢字を、右の枠に書きましょう。":"Write the kanji for each reading in the box on the right.","中国の字を、日本の字で書きましょう。":"Write the Chinese characters the Japanese way.","答え":"Answers","印刷する":"Print","A{n}たてで印刷します":"Prints on A{n} paper, portrait","提出日：　　月　　日（　　）　　　組　　　番　氏名":"Date:　　　　　　Class:　　　　No.:　　　　Name:"},UIR=[[/^(.+)：(\d+)字$/,"{a}: {b} characters"],[/^答え：(.+)$/,"Answer: {a}"],[/^読み：(.+)$/,"Readings: {a}"],[/^「(.+)」の読み：(.+)$/,"Readings of {a}: {b}"],[/^“(.+)”は《通用规范汉字表》にない字です$/,"{a} is not in the Chinese national character table."],[/^“(.+)”は、このコース（台湾の常用字）にない字です$/,"{a} is not in this course (common characters in Taiwan)."],[/^“(.+)”と読む字は見つかりません$/,"No characters found with the reading {a}"],[/^「(.+)」は常用漢字にない字です$/,"{a} is not a Joyo kanji."],[/^(.+) → 繁体字は“(.+)”$/,"{a} → traditional: {b}"],[/^(.+) → 簡体字は“(.+)”$/,"{a} → simplified: {b}"],[/^“(.+)”のほかに“(.+)”もあります$/,"There is also {b} besides {a}."],[/^（「(.+)」も使う）$/,"({a} is also used)"],[/^（漢検(.+)）$/,"(Kanken {a})"],[/^字を入れる（例：(.+)）$/,"Type characters (e.g. {a})"],[/^中学の字（(\d+)画・漢検(.+)）$/,"Junior high kanji ({a} strokes, Kanken {b})"]];
+const LANGS=[['ja','日本語'],['en','English'],['zh-Hans','简体中文'],['zh-Hant','繁體中文'],['ne','नेपाली'],['my','မြန်မာဘာသာ'],['bn','বাংলা'],['ru','Русский']];
+const I18N={};let LANG='ja';const slotL=()=>LANG==='ja'?'en':LANG,HL_={'zh-Hans':'zh-CN','zh-Hant':'zh-TW'};
+const trKey=(d,t)=>{if(d[t]!==undefined)return d[t];const n=[],k=t.replace(/\d[\d,]*/g,m=>{n.push(m);return'{n}'});if(!n.length||d[k]===undefined)return null;let i=0;return d[k].replace(/\{n\}/g,()=>n[i++]??'')};
+// 英語の文→選んだ言語
+const trE=e=>{if(LANG==='ja'||LANG==='en')return e;const r=trKey(I18N[LANG]||{},e);return r===null?e:r};
+// 画面の日本語→選んだ言語（ない文は日本語のまま）。「　」で区切った所ごとに引き、「｜」のあとの中国語の補足は、日本語のときだけ出す
+const trS=(j,top)=>{const e=trKey(UIJ,j);if(e!==null)return trE(e);
+  for(const[re,t] of UIR){const m=j.match(re);if(m){const v=m.slice(1).map((x,i)=>x.includes('級')?trS(x):x);return trE(t).replace(/\{([ab])\}/g,(_,c)=>v[c==='a'?0:1])}}
+  if(top&&j.includes('・')&&/[級N]/.test(j)){const a=j.split('・').map(x=>trS(x));return a.join(' · ')}
+  return j};
+const trJ=j=>{if(LANG==='ja')return j;if(trKey(UIJ,j)!==null)return trS(j);return j.split('　').map(x=>trS(x.split('｜')[0].trim(),true)).filter(Boolean).join('　')};
+const trO=new WeakMap();
+function trNode(n){const cur=n.nodeValue,o=trO.get(n),src=o&&o.out===cur?o.src:cur,t=src.trim();if(!t)return;const p=n.parentElement;if(!p||p.closest('script,style,textarea,.ro,[data-nt]'))return;
+  const L=p.closest('[lang]'),l=L?(L.dataset.tl?'en':L.getAttribute('lang')):'ja';let out;
+  if(l==='en'){out=trE(t);const el=L;if(el!==document.documentElement){el.dataset.tl='1';el.setAttribute('lang',out===t?'en':(HL_[LANG]||LANG))}}
+  else if(l==='ja'&&!p.closest('#zero,#bushu,.keepja,footer,#yomi .on,#yomi .kun'))out=trJ(t);else return;
+  const full=src.startsWith('　')&&!out.startsWith('　')?'　'+out:src.replace(t,()=>out);if(full!==cur)n.nodeValue=full;trO.set(n,{src,out:full})}
+function trTree(r){if(r.nodeType===3){trNode(r);return}if(r.nodeType!==1)return;const w=document.createTreeWalker(r,4),a=[];while(w.nextNode())a.push(w.currentNode);a.forEach(trNode);
+  [r,...r.querySelectorAll('input[placeholder]')].forEach(x=>{if(x.placeholder!==undefined&&x.matches('input')){const j=x.dataset.pj||(x.dataset.pj=x.placeholder);x.placeholder=trJ(j)}})}
+let trOb=null;function trWatch(){if(trOb)return;trOb=new MutationObserver(ms=>{trOb.disconnect();ms.forEach(m=>{if(m.type==='characterData')m.target.isConnected&&trNode(m.target);else m.addedNodes.forEach(n=>n.isConnected&&trTree(n))});trOn()});trOn()}
+const trOn=()=>trOb.observe(document.body,{childList:true,subtree:true,characterData:true});
+const trHtml=h=>{const d=document.createElement('div');d.innerHTML=h;trTree(d);return d.innerHTML};
+async function setLang(l){if(!LANGS.some(x=>x[0]===l))l='ja';if(l!=='ja'&&l!=='en'&&!I18N[l])try{await addJs('data/i18n/'+l+'.js')}catch(e){l='en'}
+  LANG=l;document.documentElement.dataset.ui=l;document.querySelectorAll('[data-en]').forEach(b=>b.dataset.tr=trE(b.dataset.en));trWatch();trOb.disconnect();trTree(document.body);trOn();$('langSel').value=l;try{localStorage.setItem('hj-lang',l)}catch(e){}size()}
 // ===== 漢字ゼロから（漢字をはじめて学ぶ人のコース。N5・N4の245字、35課）（2026-12-25 上野先生指示） =====
 // 教材データ ZERO は data/zero-lessons.txt から tools/build_zero.py で作る（ここを手で直さない）
 const ZL=ZERO.L,ZK={};ZL.forEach((l,i)=>l.c.forEach(c=>ZK[c[0]]={k:c[0],m:c[1],p:c[2],w:c[3],l:i}));
@@ -817,7 +942,7 @@ function romaji(r){let o='',dbl=false;for(let i=0;i<r.length;i++){if(r[i]==='っ
     let x=RO[r.slice(i,i+2)];if(x)i++;else x=RO[r[i]]||r[i];
     if(dbl){x=(x.startsWith('ch')?'t':x[0])+x;dbl=false}
     if(r[i]==='ん'&&/[あいうえおやゆよ]/.test(r[i+1]||''))x="n'";o+=x}return o}
-const zRead=r=>esc2(r)+(zs.ro?'<i lang="en">'+romaji(r)+'</i>':'');
+const zRead=r=>esc2(r)+(zs.ro?'<i class="ro">'+romaji(r)+'</i>':'');
 // 音声：端末の日本語の声で読む（声がない端末ではボタンを出さない）
 const zVoice=()=>{try{const v=speechSynthesis.getVoices().filter(x=>/^ja/i.test(x.lang));return v.find(x=>x.localService)||v[0]||null}catch(e){return null}};
 function zSpeak(r){const v=zVoice();if(!v)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(r);u.lang='ja-JP';u.voice=v;u.rate=.85;speechSynthesis.speak(u)}
@@ -846,7 +971,7 @@ function zPlay(k){load(k);$('yomi').hidden=true;setMode('watch');T=0;playing=tru
 function zLesson(i,j){zReset();const l=ZL[i],k=l.c[j][0],z=ZK[k];zPlay(k);
   const y=(YOMI[k]||[]).filter(r=>r[1]==='小'&&!r[2]).map(r=>r[0]);
   zShow('<div class="zbar">'+zBtn('zBack','← コース','All lessons')+'</div><h2>'+(i+1)+'　'+bi(l.t,l.e)+'</h2><div class="zchips">'+l.c.map((c,n)=>'<button data-zc="'+n+'" aria-pressed="'+(n===j)+'">'+c[0]+'</button>').join('')+'</div>'+
-    '<p class="zmean"><span class="ja">いみ <span lang="en">Meaning</span></span>'+esc2(z.m)+'</p>'+
+    '<p class="zmean"><span class="ja">いみ <span lang="en">Meaning</span></span><span lang="en">'+esc2(z.m)+'</span></p>'+
     (z.p.length?'<div class="zparts"><span>'+bi('ぶひん ','Parts')+'</span>'+z.p.map(zPart).join('＋')+'</div>':'')+
     '<div>'+z.w.map(w=>'<div class="zword"><span class="w">'+zMark(w[0],k)+'</span>'+zSayBtn(w[1])+'<span class="r">'+zRead(w[1])+'</span><span lang="en">'+esc2(w[2])+'</span></div>').join('')+'</div>'+
     '<p class="note">この字の よみ：'+y.join('・')+'<span lang="en"> All basic readings. You do not have to learn them all now; learn the words first.</span></p>'+
@@ -860,7 +985,8 @@ function zLesson(i,j){zReset();const l=ZL[i],k=l.c[j][0],z=ZK[k];zPlay(k);
 // 問題：m＝意味（字→意味、意味→字を半分ずつ）、r＝語の読み、w＝語の□の字を見ないで書く、mix＝3つを混ぜる（復習）
 function zStart(i,t){const ks=i==='rev'?shuffle([...zs.miss]).slice(0,10):shuffle(ZL[i].c.map(c=>c[0]));if(!ks.length){zHome();return}
   zq={i,t,items:ks.map((k,n)=>({k,t:t==='mix'?'mrw'[n%3]:t,rev:n%2===1})),n:0,res:[]};zAsk();zTop()}
-const zToks=m=>m.toLowerCase().replace(/\(.*?\)/g,'').split(/[;,]\s*|\s+/).filter(x=>x.length>2);
+// 意味が重なるかを見る語の組。表示の言語の訳も見る（英語では別でも、訳すと同じ語になることがある）
+const zToks=m=>m.toLowerCase().replace(/\(.*?\)/g,'').split(/[;,]\s*|\s+/).filter(x=>x.length>2).concat(LANG==='ja'||LANG==='en'?[]:trE(m).toLowerCase().replace(/[(（].*?[)）]/g,'').split(/[;,；，、]/).map(x=>x.trim()).filter(Boolean));
 function zNear(k){const a=zToks(ZK[k].m);const l=Math.max(ZK[k].l,2);   // 同じ課→それまでの課の順。意味が重なる字（思・考など）は選択肢にしない
   const ok=c=>c!==k&&!zToks(ZK[c].m).some(x=>a.includes(x));
   return shuffle(ZL[ZK[k].l].c.map(c=>c[0]).filter(ok)).concat(shuffle(ZL.slice(0,l+1).flatMap(x=>x.c.map(c=>c[0])).filter(c=>ok(c)&&ZK[c].l!==ZK[k].l)))}
@@ -869,13 +995,13 @@ function zWrongR(w){const last=w[1].slice(-1),sc=r=>Math.abs(r.length-w[1].lengt
   return [...new Set(pool.map(x=>x[1]))].map(r=>[sc(r),r]).sort((a,b)=>a[0]-b[0]).slice(0,3).map(x=>x[1])}
 function zAsk(){const q=zq.items[zq.n],z=ZK[q.k],w=z.w[Math.floor(Math.random()*2)];zq.done=false;zq.w=w;hide=false;onDone=null;
   let h,ch=null;
-  if(q.t==='m'){const o=shuffle([q.k,...zNear(q.k).slice(0,3)]);
+  if(q.t==='m'){const sn=new Set([trE(z.m)]),o=shuffle([q.k,...zNear(q.k).filter(c=>{const v=trE(ZK[c].m);return !sn.has(v)&&sn.add(v)}).slice(0,3)]);
     if(q.rev){h='<span class="q en" lang="en">'+esc2(z.m)+'</span>'+bi('どの 漢字ですか。 ','Which kanji is it?');ch=o.map(c=>[c,c]);zq.ans=q.k}
-    else{h='<span class="q">'+q.k+'</span>'+bi('いみは どれですか。 ','What does it mean?');ch=o.map(c=>[c,ZK[c].m]);zq.ans=q.k}}
+    else{h='<span class="q">'+q.k+'</span>'+bi('いみは どれですか。 ','What does it mean?');ch=o.map(c=>[c,ZK[c].m]);zq.ans=q.k;q.en=1}}
   else if(q.t==='r'){h='<span class="q w">'+zMark(w[0],q.k)+'</span>'+bi('よみは どれですか。 ','How do you read this word?');ch=shuffle([w[1],...zWrongR(w)]).map(r=>[r,r]);zq.ans=w[1]}
   else h='<span class="q w">'+[...w[0]].map(c=>c===q.k?'<span class="bx" role="img" aria-label="書く字"></span>':esc2(c)).join('')+'</span>'+zRead(w[1])+'　<span lang="en">'+esc2(w[2])+'</span><br>'+bi('□の 漢字を 書きましょう（'+byK[q.k].s.length+'画）。 ','Write the kanji for the box ('+byK[q.k].s.length+' strokes).');
   zShow('<p class="dprog">'+(zq.n+1)+' / '+zq.items.length+'</p><p class="zq">'+h+'</p>'+
-    (ch?'<div class="dchoices'+(q.t==='m'&&q.rev?' k':'')+'">'+ch.map(c=>'<button data-za="'+c[0]+'">'+(q.t==='r'?zRead(c[1]):esc2(c[1]))+'</button>').join('')+'</div>':'<div class="zbar">'+zBtn('zGiveB','こたえを 見る','Show answer')+'</div>')+
+    (ch?'<div class="dchoices'+(q.t==='m'&&q.rev?' k':'')+'">'+ch.map(c=>'<button data-za="'+c[0]+'">'+(q.t==='r'?zRead(c[1]):q.en?en(c[1]):esc2(c[1]))+'</button>').join('')+'</div>':'<div class="zbar">'+zBtn('zGiveB','こたえを 見る','Show answer')+'</div>')+
     '<div id="zFb" aria-live="polite"></div><div class="zbar"><button class="primary" id="zGo" hidden></button>'+zBtn('zQuit','やめる','Quit')+'</div>',!!ch);
   if(ch)document.querySelectorAll('[data-za]').forEach(b=>b.onclick=()=>{if(zq.done)return;const ok=b.dataset.za===zq.ans;
       document.querySelectorAll('[data-za]').forEach(x=>{if(x.dataset.za===zq.ans)x.classList.add('ok');else if(x===b)x.classList.add('ng')});zFinish(ok,'')});
@@ -922,8 +1048,9 @@ function zPrint(i,kind){const l=ZL[i],ks=l.c.map(c=>c[0]),en=t=>'<span lang="en"
     h=head('漢字　書き取りテスト','□に入る漢字を、右の枠に書きましょう。','Write the kanji for each □ in the box on the right.')+'<div class="tg">'+sheet(false)+'</div><div class="pb"></div><h2 class="ans">答え '+en('Answers')+'</h2><div class="tg">'+sheet(true)+'</div>'}
   openPrint('<style>.zw{font-size:11px;margin-bottom:2mm}[lang=en]{font-size:.9em;color:#444}.lab2{white-space:normal;line-height:1.2}.sq{display:inline-block;width:.9em;height:.9em;border:1.5px solid #222;vertical-align:-.1em}.tw small{display:block;font-size:11px}</style>'+h,'　'+(i+1)+'課 '+l.t+'　JLPTの級は非公式の目安（JLPT Resources、CC BY）。',()=>{$('zNote').textContent='新しいページを開けませんでした（ポップアップを許可してください）。Please allow pop-ups.'})}
 // アドレスでコース・課を指定して開く（例：?c=zero、?c=zero&l=5）。先生がQRコードで配るときに使う
-const QC=(()=>{try{const u=new URLSearchParams(location.search),c=u.get('c');return ['kanken','chinese','zero','hans','hant'].includes(c)?{c,l:parseInt(u.get('l'),10)}:null}catch(e){return null}})();
-function openByAddress(){if(isH(QC.c))hArg={k:Q.k0,m:Q.m};setCourse(QC.c);if(QC.c==='zero'&&QC.l>=1&&QC.l<=ZL.length)zLesson(QC.l-1,0)}
+const QC=(()=>{try{const u=new URLSearchParams(location.search),c=u.get('c');return ['kanken','chinese','zero','hans','hant','bushu'].includes(c)?{c,l:parseInt(u.get('l'),10)}:null}catch(e){return null}})();
+function openByAddress(){if(QC.c==='bushu'){setCourse('bushu');if(QC.l>=1&&QC.l<=10)addJs('data/bushu.js').then(()=>{bLoaded=true;bLesson(QC.l-1)}).catch(()=>{});return}if(isH(QC.c))hArg={k:Q.k0,m:Q.m};setCourse(QC.c);if(QC.c==='zero'&&QC.l>=1&&QC.l<=ZL.length)zLesson(QC.l-1,0)}
+document.querySelectorAll('[data-en]').forEach(b=>b.dataset.tr=b.dataset.en);$('langSel').onchange=e=>setLang(e.target.value);{let l=null;try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('hj-lang')}catch(e){}if(l&&l!=='ja')setLang(l)}
 buildSetup();try{const c=localStorage.getItem('hj-course');if(QC)openByAddress();else if(c&&c!=='hitsujun'&&!Q.k)setCourse(c)}catch(e){if(QC)openByAddress()}
 new ResizeObserver(size).observe($('stage'));requestAnimationFrame(t=>{last=t;loop(t)});
 </script>

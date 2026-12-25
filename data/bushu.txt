@@ -1,0 +1,223 @@
+# 部首の教材データ（直接の編集対象。直したら python3 tools/build_bushu.py で data/bushu.js を作り直す）
+# 部首：もとの形|意味（英語）|意味（日本語）|形:名前;形:名前…（この本の字で使う形）
+一|one|一つ|一:いち
+丨|vertical line|たての線|丨:たてぼう
+丶|dot|点|丶:てん
+丿|slash|ななめの線|丿:の
+乙|second; bent line|曲がった線|乙:おつ;乚:おつにょう
+亅|hook|かぎの形|亅:はねぼう
+二|two|二つ|二:に
+亠|lid|ふた|亠:なべぶた
+人|person|人|亻:にんべん;人:ひと;𠆢:ひとやね
+儿|legs; person|人の足|儿:ひとあし
+入|enter|入る|入:いる
+八|eight; divide|分ける|八:はち;丷:はち
+冂|border|わく・さかい|冂:どうがまえ
+冖|cover|おおい|冖:わかんむり
+冫|ice; cold|こおり・つめたい|冫:にすい;⺀:にすい
+几|small table|つくえ|几:つくえ;𠘨:つくえ
+凵|open box; pit|あな・上があいた箱|凵:うけばこ
+刀|sword; knife|刀・切る|刀:かたな;刂:りっとう
+力|power|力|力:ちから
+勹|to wrap|つつむ|勹:つつみがまえ
+匕|spoon|さじ|匕:ひ
+匚|box|箱|匚:はこがまえ
+匸|to hide|かくす|匸:かくしがまえ
+十|ten|十|十:じゅう
+卜|fortune-telling|うらない|⺊:ぼく
+卩|kneeling person|ひざまずく人|卩:ふしづくり;㔾:ふしづくり
+厂|cliff|がけ|厂:がんだれ
+厶|private; self|自分だけ|厶:む
+又|hand; again|手|又:また
+口|mouth|口|口:くち・くちへん
+囗|enclosure|かこむ|囗:くにがまえ
+土|earth; soil|土|土:つち・つちへん
+士|gentleman; samurai|さむらい・りっぱな人|士:さむらい
+夂|foot; to follow|足|夂:ふゆがしら
+夊|slow steps|ゆっくり歩く|夊:すいにょう
+夕|evening|夕方・夜|夕:ゆうべ
+大|big|大きい|大:だい
+女|woman|女の人|女:おんな・おんなへん
+子|child|子ども|子:こ・こへん
+宀|roof; house|やね・家|宀:うかんむり
+寸|hand; small measure|手・長さ|寸:すん
+小|small|小さい|小:しょう;⺌:しょう
+尢|bent leg|曲がった足|尢:だいのまげあし
+尸|body; house|体・家|尸:しかばね
+屮|sprout|めばえ|𡳾:てつ
+山|mountain|山|山:やま・やまへん
+巛|river|川|川:かわ;巛:まがりがわ
+工|craft; tool|工具・仕事|工:たくみ・たくみへん
+己|oneself|自分|己:おのれ
+巾|cloth|ぬの|巾:はば・はばへん
+干|shield; dry|たて・かわく|干:かん
+幺|short thread; tiny|細い糸・小さい|幺:いとがしら
+广|building; roof|建物・やね|广:まだれ
+廴|to stretch; to go|のびる・行く|廴:えんにょう
+廾|two hands|両手|廾:にじゅうあし
+弋|stake|くい|弋:しきがまえ
+弓|bow (weapon)|弓|弓:ゆみ・ゆみへん
+彐|pig's head; hand|ぶたの頭・手|彐:けいがしら;彑:けいがしら
+彡|decoration; hair|かざり・毛|彡:さんづくり
+彳|road; to go|道・行く|彳:ぎょうにんべん
+心|heart; feeling|心・気持ち|心:こころ;忄:りっしんべん;⺗:したごころ
+戈|spear; weapon|武器|戈:ほこづくり
+戶|door|と|戸:と・とだれ
+手|hand|手・手でする動き|手:て;扌:てへん
+支|branch; support|えだ・ささえる|支:しにょう
+攴|to hit; to act|打つ・させる|攵:ぼくづくり・のぶん
+文|writing; pattern|文字・もよう|文:ぶん
+斗|ladle; to measure|ひしゃく・はかる|斗:とます
+斤|axe|おの・切る|斤:おのづくり
+方|direction; flag|向き・はた|方:ほう・かたへん
+无|nothing|ない|无:むにょう
+日|sun; day; time|太陽・時間|日:ひ・ひへん
+曰|to say|言う|曰:ひらび
+月|moon; month|月・時間|月:つき・つきへん
+木|tree; wood|木|木:き・きへん
+欠|open mouth|口をあける|欠:あくび
+止|to stop; foot|止まる・足|止:とめる
+歹|death; bone|死・ほね|歹:がつへん
+殳|to hit; weapon|打つ・武器|殳:るまた
+毋|mother; do not|母・するな|母:はは;毋:なかれ
+比|to compare|くらべる|比:くらべる
+毛|hair|毛|毛:け
+氏|family name|名字|氏:うじ
+气|air; vapor|空気・ゆげ|气:きがまえ
+水|water|水|水:みず;氵:さんずい;氺:したみず
+火|fire|火・熱い|火:ひ・ひへん;灬:れんが・れっか
+爪|claw; hand|つめ・手|爪:つめ;⺤:つめかんむり
+父|father|父|父:ちち
+爻|crossing|まじわる|爻:こう
+片|slice of wood|木のきれ|片:かた・かたへん
+牙|fang|きば|牙:きば
+牛|cow; cattle|牛|牛:うし;牜:うしへん
+犬|dog; animal|犬・けもの|犬:いぬ;犭:けものへん
+玄|dark; deep|くらい・おく深い|玄:げん
+玉|jewel|玉・ほうせき|玉:たま;王:おう・おうへん
+瓦|roof tile|かわら・やきもの|瓦:かわら
+甘|sweet|あまい|甘:あまい
+生|to be born; life|生まれる|生:うまれる
+用|to use|使う|用:もちいる
+田|rice field|田んぼ|田:た・たへん
+疋|foot|足|疋:ひき;𤴔:ひきへん
+疒|sickness|病気|疒:やまいだれ
+癶|two feet; to set out|両足・出発|癶:はつがしら
+白|white|白い|白:しろ
+皮|skin|かわ|皮:けがわ
+皿|dish; plate|さら|皿:さら
+目|eye|目・見る|目:め・めへん
+矛|spear|ほこ|矛:ほこ
+矢|arrow|矢|矢:や・やへん
+石|stone|石|石:いし・いしへん
+示|altar; god|神・まつり|礻:しめすへん;示:しめす
+禾|grain; rice plant|いね・こくもつ|禾:のぎへん
+穴|hole|あな|穴:あな・あなかんむり
+立|to stand|立つ|立:たつ・たつへん
+竹|bamboo|竹|竹:たけ;𥫗:たけかんむり
+米|rice|米|米:こめ・こめへん
+糸|thread|糸・ぬの|糸:いと;糹:いとへん
+缶|jar; can|かん・入れ物|缶:ほとぎ
+网|net|あみ|罒:あみがしら
+羊|sheep|羊|羊:ひつじ;𦍌:ひつじ
+羽|feather; wing|はね|羽:はね
+老|old age|年をとる|老:おい;耂:おいかんむり
+而|beard|ひげ|而:しかして
+耒|plow|田をたがやす道具|耒:すきへん
+耳|ear|耳・聞く|耳:みみ・みみへん
+聿|writing brush|ふで|聿:ふでづくり
+肉|flesh; body|肉・体|月:にくづき;肉:にく
+臣|servant|家来|臣:しん
+自|oneself; nose|自分・鼻|自:みずから
+至|to arrive|着く|至:いたる
+臼|mortar|うす|臼:うす;𦥑:うす
+舌|tongue|した|舌:した
+舛|two feet apart|両足|舛:まいあし
+舟|boat|ふね|舟:ふね・ふねへん
+艮|to stop; limit|とまる|艮:こんづくり
+色|color|色|色:いろ
+艸|grass; plant|草・植物|艹:くさかんむり
+虍|tiger|とら|虍:とらがしら
+虫|insect; small animal|虫・小さい生き物|虫:むし・むしへん
+血|blood|血|血:ち
+行|to go; road|行く・道|行:ぎょうがまえ
+衣|clothes|服|衣:ころも;衤:ころもへん;𧘇:ころも
+襾|cover|おおう|西:にし;覀:にし
+見|to see|見る|見:みる
+角|horn; corner|つの|角:つの・つのへん
+言|word; to say|言葉・話す|言:ことば・ごんべん
+谷|valley|谷|谷:たに
+豆|bean|豆|豆:まめ
+豕|pig|ぶた|豕:いのこ
+豸|badger; animal|けもの|豸:むじなへん
+貝|shell; money|貝・お金|貝:かい・かいへん
+赤|red|赤い|赤:あか
+走|to run|走る|走:はしる・そうにょう
+足|foot; leg|足|足:あし;𧾷:あしへん
+身|body|体|身:み
+車|vehicle; wheel|車|車:くるま・くるまへん
+辛|bitter; spicy|からい・つらい|辛:からい
+辰|shell animal; dragon|たつ|辰:しんのたつ
+辵|road; to move|道・進む|⻌:しんにょう;辶:しんにょう
+邑|village; town|村・町|⻏:おおざと
+酉|wine jar; alcohol|酒|酉:とりへん・さけのとり
+釆|to separate|分ける|釆:のごめへん
+里|village|村・さと|里:さと
+金|gold; metal|金属|金:かね・かねへん
+長|long|長い|長:ながい
+門|gate|門|門:もんがまえ
+阜|hill|おか・土のもり上がり|阝:こざとへん;阜:おか
+隶|to reach|とどく|隶:れいづくり
+隹|small bird|小さい鳥|隹:ふるとり
+雨|rain; weather|雨・天気|雨:あめ・あめかんむり
+靑|blue|青い|青:あお
+非|not; wrong|〜ではない|非:あらず
+面|face|顔|面:めん
+革|leather|なめした皮|革:かわへん
+韋|tanned leather|なめしがわ|韋:なめしがわ
+音|sound|音|音:おと
+頁|head; face|頭・顔|頁:おおがい
+風|wind|風|風:かぜ
+飛|to fly|飛ぶ|飛:とぶ
+食|food; to eat|食べる|食:しょく;飠:しょくへん;𩙿:しょくへん
+首|neck; head|首・頭|首:くび
+香|fragrance|かおり|香:かおり
+馬|horse|馬|馬:うま・うまへん
+骨|bone|ほね|骨:ほね・ほねへん
+高|high; tall|高い|高:たかい
+髟|long hair|長いかみ|髟:かみがしら
+鬯|fragrant wine|かおりのよい酒|鬯:ちょう
+鬼|ghost; demon|おに|鬼:おに・きにょう
+魚|fish|魚|魚:うお・うおへん
+鳥|bird|鳥|鳥:とり
+鹿|deer|しか|鹿:しか
+麥|wheat|むぎ|麦:むぎ・ばくにょう
+麻|hemp|あさ|麻:あさ
+黃|yellow|黄色|黄:きいろ
+黑|black|黒い|黒:くろ
+鼓|drum|つづみ|鼓:つづみ
+鼻|nose|鼻|鼻:はな
+齊|even; together|そろう|斉:せい
+齒|tooth|歯|歯:は・はへん
+龍|dragon|りゅう|竜:りゅう
+龜|turtle|かめ|亀:かめ
+== へん①　しぜん|Left side 1: nature|へん
+木きへん 氵さんずい 火ひへん 土つちへん 日ひへん 石いしへん 山やまへん 田たへん
+== へん②　人と体|Left side 2: people and body|へん
+亻にんべん 女おんなへん 子こへん 口くちへん 目めへん 耳みみへん 扌てへん 𧾷あしへん 月にくづき 忄りっしんべん
+== へん③　ことばと道具|Left side 3: words and things|へん
+言ごんべん 糹いとへん 金かねへん 車くるまへん 舟ふねへん 弓ゆみへん 貝かいへん 巾はばへん 衤ころもへん
+== へん④　食べ物・生き物・道|Left side 4: food, animals and roads|へん
+飠しょくへん 米こめへん 禾のぎへん 酉とりへん 牜うしへん 犭けものへん 馬うまへん 虫むしへん 礻しめすへん 彳ぎょうにんべん 阝こざとへん 冫にすい
+== つくり|Right side|つくり
+刂りっとう 力ちから ⻏おおざと 頁おおがい 攵ぼくづくり 斤おのづくり 欠あくび 隹ふるとり 彡さんづくり 殳るまた 見みる
+== かんむり|Top|かんむり
+宀うかんむり 艹くさかんむり 𥫗たけかんむり 雨あめかんむり 穴あなかんむり 亠なべぶた 𠆢ひとやね 罒あみがしら 耂おいかんむり 癶はつがしら
+== あし|Bottom|あし
+心こころ 灬れんが 儿ひとあし 貝かい 皿さら 衣ころも 女おんな 土つち
+== たれ|Top and left|たれ
+广まだれ 疒やまいだれ 尸しかばね 厂がんだれ
+== にょう|Left and bottom|にょう
+⻌しんにょう 廴えんにょう 走そうにょう
+== かまえ|Frame|かまえ
+囗くにがまえ 門もんがまえ 行ぎょうがまえ 匸かくしがまえ 勹つつみがまえ 冂どうがまえ

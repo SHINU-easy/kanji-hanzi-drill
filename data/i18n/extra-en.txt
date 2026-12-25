@@ -1,0 +1,33 @@
+# index.html の表の中にある英語の文（tools/build_i18n.py が自動で見つけられないもの）
+A horizontal that cuts through comes last
+A vertical that cuts through comes last
+All radicals
+Center first, then both sides
+Close the box last
+Corner: turn, do not lift
+Curve and hook
+Dots
+Flick upward
+Hook: flick at the end
+Horizontal before vertical
+Horizontal: left to right
+Left sweep before right sweep
+Left to right
+Look at the numbered model, then trace the gray strokes, adding one stroke at a time.
+Outside before inside
+Review your mistakes
+Sweep to the left
+Sweep to the right
+Top to bottom
+Vertical: top to bottom
+Write the kanji for each □ in the box on the right.
+Write the kanji for the box ({n} strokes).
+bottom
+frame around
+left and bottom
+left side
+right side
+the kanji itself is the radical
+top
+top and left
+{n} Joyo kanji
