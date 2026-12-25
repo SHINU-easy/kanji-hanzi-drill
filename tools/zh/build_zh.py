@@ -45,5 +45,12 @@ for k in ks:
     for j in Z[k]['jp']:
         if j['c'] not in Z:fr.setdefault(j['c'],k)
 t+='const ZHF='+json.dumps(fr,ensure_ascii=False,separators=(',',':'))+';\n'
+import glob
+tw=json.load(open('tw_final.json'));tw.pop('\U000ff307',None)
+dif={}
+for l in open(OUT.rstrip('/')+'/../tw/index.js',encoding='utf-8'):
+    if l.startswith('const TWI='):dif={x[0]:x[6] for x in json.loads(l[10:].rstrip().rstrip(';')) if x[6]}
+# 繁体字（台湾）のコースにある字と、台湾と順（1）・画数や字形（2）がちがう字
+t+='const ZHT='+json.dumps(''.join(tw),ensure_ascii=False)+';\nconst ZHX='+json.dumps(dif,ensure_ascii=False,separators=(',',':'))+';\n'
 open(f'{OUT}/index.js','w',encoding='utf-8').write(t)
 print(tot/1e6,'MB',len(t)/1e6,collections.Counter(x[5] for x in I),collections.Counter((min(i//3500,1) if i<6500 else 2) for i,x in enumerate(I) if not x[5]))
