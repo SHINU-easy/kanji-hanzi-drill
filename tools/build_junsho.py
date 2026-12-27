@@ -10,7 +10,7 @@ from opencc import OpenCC
 from build_cmp import *
 C=const('data/cmp.js','CMP');YO=html('YOMI');S2T=OpenCC('s2twp').convert
 PY={x[0]:x[1].split('・')[0] for x in ZI};TP={x[0]:(x[1].split('・')[0],x[2].split('・')[0]) for x in TI}
-SKIP={'嗣':'「冊」の部分の順が資料によってちがうため、確かめるまで入れない'}
+SKIP={}   # プリントに入れない字：理由
 TA=[['「王」の形','いちばん上の横のすぐあとに、縦を書きます。','写完最上面的横，马上写竖。','王','王玉主住注柱往全球望皇班珠珍玩狂旺琴呈程栓斑璧弄'],
 ['「生」「青」の形','横が3本あるとき、1本目の横のすぐあとに、縦を書きます。','有三横的时候，写完第一横，马上写竖。','生','生青星晴清精素表美姓牲醒契'],
 ['「田」の形','中は、縦を先に、横をあとに書きます。','里面先写竖，后写横。','田','田男思番界留略胃鼻福富副畏畜畔幅翻翼雷累衡'],
@@ -117,7 +117,7 @@ def build3(name='mittsu-jun',pdf='3つの書き順プリント_日本と大陸�
 def build(name,v):
     N=0;DS=v['ds'];A=[k for k in J if C[k][4]==v['g']];got=''.join(t[4] for t in v['T']);sk=set(SKIP)&set(A)
     assert len(got)==len(set(got)),'重なり';assert set(got)|sk==set(A),(set(A)-set(got)-sk,set(got)-set(A))
-    OTH='' if v['own']=='日本' else 'このほかに、大陸だけ順がちがう字（皮・出など23字）、台湾だけ順がちがう字（里・我など36字）、3つともちがう字（必・成・感など23字）があります。' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など108字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
+    OTH='' if v['own']=='日本' else 'このほかに、大陸だけ順がちがう字（皮・出など23字）、台湾だけ順がちがう字（里・我など36字）、3つともちがう字（必・成・感など23字）があります。' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など107字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
     ZH=lambda t:f'<br><span lang="{v["lg"]}">{v["cc"](t)}</span>' if v['cc'] else ''
     def cmp2(k):
         r=lambda l,ds:f'<div class="cr"><b>{l}</b>'+''.join(f'<div class="q{" df" if n in C[k][v['ix']] else ""}"><span>{n}</span>{svg(ds,n)}</div>' for n in range(1,len(ds)+1))+'</div>'

@@ -22,11 +22,11 @@
     - `?c=hant&k=學` で字を直接開けます。データは `data/tw/`、動作確認は `python3 tests/test_hant.py`。
   - **3つの書き方（日本・大陸・台湾）**（2026-12-25〜）：1つの漢字を日本・大陸・台湾の3つの枠に並べ、画の番号をそろえて同時に動かし、書き順のちがいを見比べます。
     - 下の表に1画ずつの形を並べ、日本と順がちがう画をうすい赤で示します。枠を押すと、その画まで書いた形になります。
-    - 常用漢字2136字を、ちがい方で分けています：日本だけ順がちがう108字（田・王・右など）、大陸だけ23字（母など）、台湾だけ36字（里など）、3つともちがう23字（必・成など）、文字は同じで画数がちがう184字、文字がちがう837字（学／學など）、3つとも同じ889字、大陸か台湾の表にない36字。
+    - 常用漢字2136字を、ちがい方で分けています：日本だけ順がちがう107字（田・王・右など）、大陸だけ23字（母など）、台湾だけ36字（里など）、3つともちがう23字（必・成など）、文字は同じで画数がちがう184字、文字がちがう837字（学／學など）、3つとも同じ890字、大陸か台湾の表にない36字。
     - 簡体字・繁体字を入れてもさがせます。常用漢字にない字（你など）は、大陸と台湾だけを並べます。見比べのプリント（10字まで）も作れます。
     - 順のちがいは、同じ文字・同じ画数の字の画を、書き始め・位置・大きさで1画ずつ対応づけて調べました（`tools/cmp/match.py`）。大陸と台湾のちがいは、前に別の方法で調べた結果（`data/tw/`）とすべて合いました。日本の順は、このアプリの「筆順れんしゅう」のものです。
     - **書き順のちがいのプリント**（A4、開いて印刷）。ちがい方の型に分け、順の見本、なぞり、練習の枠、確かめテスト（答えつき）を付けました。作り直すときは `python3 tools/build_junsho.py`。
-      - 中国語を使う生徒向け：[日本だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun.html)（107字、説明は日本語と簡体字）、[繁体字版](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun-hant.html)。「嗣」は、「冊」の部分の順を確かめるまで入れていません。
+      - 中国語を使う生徒向け：[日本だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun.html)（107字、説明は日本語と簡体字）、[繁体字版](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun-hant.html)。
       - 中国語を学ぶ日本の生徒向け：[大陸だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/tairiku-jun.html)（23字、拼音つき）、[台湾だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/taiwan-jun.html)（36字、拼音と注音つき）、日本だけ順がちがう107字を大陸・台湾の順で練習する版（[大陸の字形・拼音](https://shinu-easy.github.io/kanji-hanzi-drill/chugoku-jun.html)、[台湾の字形・拼音と注音](https://shinu-easy.github.io/kanji-hanzi-drill/chugoku-jun-hant.html)）。
       - どちらの生徒にも：[3つとも順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/mittsu-jun.html)（23字）。日本・大陸・台湾の順を3段に並べ、それぞれの順で書きます。説明は日本語・簡体字・繁体字。
     - `?c=cmp&k=必` で字を直接開けます。データは `python3 tools/build_cmp.py` で `data/cmp.js` に作ります。動作確認は `python3 tests/test_cmp.py`。
