@@ -7,11 +7,14 @@ nihon-jun-tairiku.html・nihon-jun-taiwan.html：大陸だけ・台湾だけ順�
 purinto.html：9種類のプリントを「だれに・どの字で」から選ぶ案内ページ
 mittsu-jun.html：3つともちがう字（日本・大陸・台湾の順を並べて練習する。説明は日本語・簡体字・繁体字）
 字は data/cmp.js の組 a・b・c・d。ちがい方の型と説明は下の TA・TA2・TB・TB2・TC・TC2・TD（[題, 日本語, 中国語, 見本の字, 字]）"""
-import re,sys
+import json,re,sys
 from pathlib import Path
 from opencc import OpenCC
 from build_cmp import *
 C=const('data/cmp.js','CMP');YO=html('YOMI');S2T=OpenCC('s2twp').convert
+# 母語話者の直し：data/i18n/junsho-fix.json の {"zh-CN"・"zh-TW":{このファイルの簡体字の文:直した文}}（tools/apply_review.py が書く）。繁体字は、直しがなければ簡体字から変換する
+FIXP=R/'data/i18n/junsho-fix.json';FIX=json.loads(FIXP.read_text(encoding='utf-8')) if FIXP.exists() else {'zh-CN':{},'zh-TW':{}}
+HT0=lambda t:S2T(t).replace('臺灣','台灣');HS=lambda t:FIX['zh-CN'].get(t,t);HT=lambda t:FIX['zh-TW'].get(t,HT0(t))
 PY={x[0]:x[1].split('・')[0] for x in ZI};TP={x[0]:(x[1].split('・')[0],x[2].split('・')[0]) for x in TI}
 SKIP={}   # プリントに入れない字：理由
 TA=[['「王」の形','いちばん上の横のすぐあとに、縦を書きます。','写完最上面的横，马上写竖。','王','王玉主住注柱往全球望皇班珠珍玩狂旺琴呈程栓斑璧弄'],
@@ -59,10 +62,10 @@ QC=[('忙',3),('快',2),('悟',2),('我',6),('伐',6),('械',10),('里',5),('重
 js=lambda k:[[p['d'] for p in s['p']] for s in J[k]['s']];zs=lambda k:[[d] for d in ZZ[k][0]];ts=lambda k:[[d] for d in TZ[k][0]]
 yomi=lambda k:[y[0] for y in YO.get(k,[]) if not y[2]][:2]
 # 名前：組、順の列、書く国、もう一方、字形、もう一方の字形、読み、中国語の説明、改ページする型、テスト、題
-V={'nihon-jun':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=zs,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:t,lg='zh-CN',pdf='日本の書き順プリント_日本だけ順がちがう漢字'),
-'nihon-jun-hant':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=ts,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:S2T(t).replace('臺灣','台灣'),lg='zh-TW',pdf='日本の書き順プリント_日本だけ順がちがう漢字_繁体字版'),
-'nihon-jun-tairiku':dict(g='b',ix=2,own='日本',oth='大陸',ds=js,od=zs,rd=yomi,T=TB2,Q=QB,pg=(0,1,2),cc=lambda t:t,lg='zh-CN',pdf='日本の書き順プリント_大陸だけ順がちがう漢字'),
-'nihon-jun-taiwan':dict(g='c',ix=3,own='日本',oth='台湾',ds=js,od=ts,rd=yomi,T=TC2,Q=QC,pg=(0,1,2,3),cc=lambda t:S2T(t).replace('臺灣','台灣'),lg='zh-TW',pdf='日本の書き順プリント_台湾だけ順がちがう漢字'),
+V={'nihon-jun':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=zs,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=HS,lg='zh-CN',pdf='日本の書き順プリント_日本だけ順がちがう漢字'),
+'nihon-jun-hant':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=ts,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=HT,lg='zh-TW',pdf='日本の書き順プリント_日本だけ順がちがう漢字_繁体字版'),
+'nihon-jun-tairiku':dict(g='b',ix=2,own='日本',oth='大陸',ds=js,od=zs,rd=yomi,T=TB2,Q=QB,pg=(0,1,2),cc=HS,lg='zh-CN',pdf='日本の書き順プリント_大陸だけ順がちがう漢字'),
+'nihon-jun-taiwan':dict(g='c',ix=3,own='日本',oth='台湾',ds=js,od=ts,rd=yomi,T=TC2,Q=QC,pg=(0,1,2,3),cc=HT,lg='zh-TW',pdf='日本の書き順プリント_台湾だけ順がちがう漢字'),
 'chugoku-jun':dict(g='a',ix=2,own='大陸・台湾',oth='日本',ds=zs,od=js,rd=lambda k:[PY[k]],T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-CN',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_大陸の字形'),
 'chugoku-jun-hant':dict(g='a',ix=3,own='大陸・台湾',oth='日本',ds=ts,od=js,rd=lambda k:list(TP[k]),T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-TW',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_台湾の字形'),
 'tairiku-jun':dict(g='b',ix=2,own='大陸',oth='日本・台湾',ds=zs,od=js,rd=lambda k:[PY[k]],T=TB,Q=QB,pg=(0,1,2),cc=None,lg='zh-CN',pdf='大陸の書き順プリント_大陸だけ順がちがう漢字'),
@@ -98,7 +101,7 @@ HD='<header><h1>{}</h1><div class="nm">　　月　　日（　　）　　　�
 def build3(name='mittsu-jun',pdf='3つの書き順プリント_日本と大陸と台湾で3つともちがう漢字'):
     """3つともちがう字：1字ごとに、日本・大陸・台湾の順を3段に並べ、それぞれなぞって書く"""
     A=[k for k in J if C[k][4]=='d'];got=''.join(t[4] for t in TD);assert sorted(got)==sorted(A) and len(got)==len(set(got)),set(A)^set(got)
-    hant=lambda t:S2T(t).replace('臺灣','台灣');two=lambda t:f'<span lang="zh-CN">{t}</span>　<span lang="zh-TW">{hant(t)}</span>'
+    two=lambda t:f'<span lang="zh-CN">{HS(t)}</span>　<span lang="zh-TW">{HT(t)}</span>'
     MAP={}
     for k in got:
         q=[order(jp(J[k]),zh(Z[k]),'台'+k if Z is TZ else '大'+k)[0] for Z in(ZZ,TZ)];MAP[k]=[(i+1,q[0][i]+1,q[1][i]+1) for i in range(len(q[0]))]
