@@ -2,7 +2,9 @@
 """書き順のちがいのプリントを作る。python3 tools/build_junsho.py [PDFを置くフォルダー]（numpy・scipy・opencc、PDFは playwright も要る）
 nihon-jun.html：日本だけ順がちがう字（中国語を使う生徒向け、説明は日本語と簡体字）、nihon-jun-hant.html：同じものの繁体字版
 tairiku-jun.html：大陸だけ順がちがう字、taiwan-jun.html：台湾だけ順がちがう字（どちらも中国語を学ぶ日本の生徒向け）
-字は data/cmp.js の組 a・b・c。ちがい方の型と説明は下の TA・TB・TC（[題, 日本語, 中国語, 見本の字, 字]）"""
+chugoku-jun.html：日本だけ順がちがう字を、大陸・台湾の順で練習する（中国語を学ぶ日本の生徒向け、大陸の字形）、chugoku-jun-hant.html：同じものの台湾の字形版
+mittsu-jun.html：3つともちがう字（日本・大陸・台湾の順を並べて練習する。説明は日本語・簡体字・繁体字）
+字は data/cmp.js の組 a・b・c・d。ちがい方の型と説明は下の TA・TA2・TB・TC・TD（[題, 日本語, 中国語, 見本の字, 字]）"""
 import sys
 from opencc import OpenCC
 from build_cmp import *
@@ -28,6 +30,20 @@ TC=[['「快」「忙」の「忄」','左の点、長い縦、右の点の順�
 ['「里」の形','「日」の下の横を先に、長い縦をあとに書きます。','','里','里野埋重童量瞳'],
 ['「戸」の形','いちばん上の画のすぐあとに、左の長い「ノ」を書きます。','','房','房肩扇扉偏'],
 ['そのほかの字','赤い画の順を、1つずつ確かめましょう。','','','再善膳']]
+# TA と同じ字を、大陸・台湾の順で書くときの説明
+TA2=[[t[0],x,'',*t[3:]] for t,x in zip(TA,['2本目の横を先に、縦をあとに書きます。','横が3本あるとき、2本目の横のあとに、縦を書きます。','中は、横を先に、縦をあとに書きます。','中の横を先に書き、そのあとで縦を書きます。',
+'「隹」の右の縦は、3本目の横のあとに書きます。','左右の縦を先に書き、中の横と、下の画をあとに書きます。','横を先に、短い「ノ」をあとに書きます。（「左」「友」「在」「存」と同じ順です。）','左がわは、縦を先に、横をあとに書きます。','上の横（かぎ）を先に、左の長い「ノ」をあとに書きます。','赤い画の順を、1つずつ確かめましょう。'],strict=True)]
+# 「契」は、大陸・台湾では3本目の横のあとに縦を書くので、「生」「青」の型の説明と合わない
+TA2[1][4]=TA2[1][4].replace('契','');TA2[9][4]+='契'
+# 3つともちがう字：[題, 日本, 大陸, 台湾, 字]。順の説明は [日本語, 中国語]
+TD=[['「必」の形',['まん中の点 → 長い「ノ」 → 曲がる画 → 左の点 → 右の点','中点 → 长撇 → 卧钩 → 左点 → 右点'],['左の点 → 曲がる画 → まん中の点 → 長い「ノ」 → 右の点','左点 → 卧钩 → 中点 → 长撇 → 右点'],['「心」を書いてから、長い「ノ」を最後に','先写完“心”，最后写长撇'],'必泌密蜜'],
+['「成」「威」「越」の形',['左の画 → 上の横。終わりは「ノ」→ 右上の点','先左边一笔，后上横；最后先撇，后右上点'],['上の横 → 左の画。終わりは「ノ」→ 右上の点','先上横，后左边一笔；最后先撇，后右上点'],['上の横 → 左の画。終わりは右上の点 →「ノ」','先上横，后左边一笔；最后先右上点，后撇'],'成盛城威戚越'],
+['「感」の形',['左の「ノ」→ 上の横。「心」は最後','先左撇，后上横；“心”最后写'],['上の横 → 左の「ノ」。「心」は最後','先上横，后左撇；“心”最后写'],['上の横 → 左の「ノ」。「心」は、右の長い画（斜めのはね）より先','先上横，后左撇；“心”写在右边的斜钩之前'],'感憾'],
+['「角」の形',['中の縦 → 横 → 横','中竖 → 横 → 横'],['横 → 横 → 中の縦','横 → 横 → 中竖'],['横 → 中の縦 → 横','横 → 中竖 → 横'],'角解'],
+['「害」の形',['横 → 縦 → 横 → 横','横 → 竖 → 横 → 横'],['横 → 横 → 横 → 縦','横 → 横 → 横 → 竖'],['横 → 横 → 縦 → 横','横 → 横 → 竖 → 横'],'害割'],
+['「忄」のつく字',['「忄」は、左の点 → 右の点 → 縦','“忄”：左点 → 右点 → 竖'],['「忄」は日本と同じ。右がわの順がちがう','“忄”与日本相同，右边的顺序不同'],['「忄」は、左の点 → 縦 → 右の点。右がわは大陸と同じ','“忄”：左点 → 竖 → 右点；右边与大陆相同'],'情性怖'],
+['そのほかの字',['赤いわくの画を、3つで見比べましょう','请比较红框里的笔画'],None,None,'理卵雇戴']]
+QD=[('必',2),('成',5),('感',10),('角',5),('害',5),('性',3),('城',4),('理',2)]   # 日本の何画目か。大陸・台湾の番号は対応づけで出す
 # 注意書きの確かめ：左・友・在・存は、日本でも横（1画目）が「ノ」より先
 for k in '左友在存':
     b=jp(J[k]);assert b[0][4]-b[0][2]>b[0][5]-b[0][3] and C[k][2] in(0,1,2),k
@@ -39,6 +55,8 @@ yomi=lambda k:[y[0] for y in YO.get(k,[]) if not y[2]][:2]
 # 名前：組、順の列、書く国、もう一方、字形、もう一方の字形、読み、中国語の説明、改ページする型、テスト、題
 V={'nihon-jun':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=zs,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:t,lg='zh-CN',pdf='日本の書き順プリント_日本だけ順がちがう漢字'),
 'nihon-jun-hant':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=ts,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:S2T(t).replace('臺灣','台灣'),lg='zh-TW',pdf='日本の書き順プリント_日本だけ順がちがう漢字_繁体字版'),
+'chugoku-jun':dict(g='a',ix=2,own='大陸・台湾',oth='日本',ds=zs,od=js,rd=lambda k:[PY[k]],T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-CN',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_大陸の字形'),
+'chugoku-jun-hant':dict(g='a',ix=3,own='大陸・台湾',oth='日本',ds=ts,od=js,rd=lambda k:list(TP[k]),T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-TW',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_台湾の字形'),
 'tairiku-jun':dict(g='b',ix=2,own='大陸',oth='日本・台湾',ds=zs,od=js,rd=lambda k:[PY[k]],T=TB,Q=QB,pg=(0,1,2),cc=None,lg='zh-CN',pdf='大陸の書き順プリント_大陸だけ順がちがう漢字'),
 'taiwan-jun':dict(g='c',ix=3,own='台湾',oth='日本・大陸',ds=ts,od=js,rd=lambda k:list(TP[k]),T=TC,Q=QC,pg=(0,1,2,3),cc=None,lg='zh-TW',pdf='台湾の書き順プリント_台湾だけ順がちがう漢字')}
 GR='<path d="M500 0V1000M0 500H1000" stroke="#c9a" stroke-width="6" stroke-dasharray="22 18" fill="none"/>'
@@ -47,10 +65,59 @@ def svg(ds,n,red=True,light=False,grid=False):
     for i,x in enumerate(ds[:n]):
         f='#c8c8c8' if light else '#c0392b' if red and i==n-1 else '#222';h+=''.join(f'<path d="{d}" fill="{f}"/>' for d in x)
     return h+'</svg>'
+def page(pdf,top,body,OTH):
+    return f'''<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{pdf.replace("_","：")}</title>
+<style>
+@page{{size:A4 portrait;margin:9mm 12mm}}*{{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+body{{margin:0;color:#222;background:#fff;font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",sans-serif}}[lang=zh-CN]{{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}}[lang=zh-TW]{{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}}
+.top{{background:#eef5f0;padding:10px 16px;font-size:14px}}.top button{{font-size:16px;padding:8px 18px}}.pg{{break-after:page;max-width:186mm;margin:0 auto}}.pg:last-of-type{{break-after:auto}}
+header{{display:flex;align-items:flex-end;border-bottom:2px solid #222;padding-bottom:1mm}}h1{{font-size:18pt;margin:0;white-space:nowrap}}.nm{{margin-left:auto;font-size:11pt;white-space:nowrap}}.nm i{{display:inline-block;width:44mm;border-bottom:1px solid #222;margin-left:1mm}}
+.ld{{font-size:11pt;line-height:1.45;margin:1.5mm 0 2mm}}.ty{{break-inside:avoid;break-after:avoid;border:.4mm solid #2f6f4f;border-radius:2mm;padding:1.5mm 3mm;margin:2mm 0}}h2{{font-size:14pt;margin:0;color:#2f6f4f}}.ty p{{font-size:11.5pt;line-height:1.45;margin:.5mm 0 1mm}}
+.cmp .cr{{display:flex;align-items:center;gap:1mm;margin-top:.8mm}}.cr b{{width:23mm;font-size:11pt;white-space:nowrap}}svg{{display:block;width:100%;height:auto}}
+.q{{width:10.6mm;border:.25mm solid #999;position:relative;background:#fff}}.q span{{position:absolute;left:.6mm;top:0;font-size:7.5pt;line-height:1.2;color:#555}}.q.df{{background:#fbe3e0;border:.5mm solid #c0392b}}
+.row{{display:grid;grid-template-columns:16mm 14mm auto 1fr;gap:1.4mm;align-items:center;break-inside:avoid;padding:.6mm 0;border-bottom:.2mm dotted #999}}.lb{{font-size:11pt}}.lb b{{line-height:1.1;display:block}}.lb span{{display:block;font-size:8.5pt;line-height:1.2;white-space:nowrap}}.bs{{display:flex;gap:1.2mm;justify-content:flex-end}}.st .q{{width:14mm;height:14mm}}.st .q svg{{width:11.8mm;margin:1.8mm 0 0 1.8mm}}.st .q span{{font-size:10pt;font-weight:700;color:#c0392b}}.st{{display:flex;flex-wrap:wrap;gap:.7mm}}.bx{{border:.35mm solid #333;width:14mm;height:14mm}}.md{{border:.6mm solid #333;width:14mm}}
+.tg{{display:grid;grid-template-columns:repeat(2,1fr);gap:4mm 10mm;margin-top:3mm}}.tq{{display:flex;align-items:center;gap:3mm;font-size:13pt;break-inside:avoid}}.tq>b{{width:8mm;text-align:right}}.tq svg{{width:25mm;border:.3mm solid #666}}.an{{width:20mm;height:15mm;border:.5mm solid #222;display:flex;align-items:center;justify-content:center;font-size:22pt}}.an em{{font-style:normal;color:#c0392b}}
+/* 3つともちがう字 */
+.kd{{break-inside:avoid;border:.3mm solid #888;border-radius:1.5mm;padding:.8mm 1.5mm;margin:1.5mm 0}}.kr{{display:flex;align-items:center;gap:1.2mm;padding:.4mm 0}}.kr+.kr{{border-top:.2mm dotted #999}}.kl{{width:22mm;font-size:10.5pt;line-height:1.15;flex:none}}.kl b{{display:block}}.kl span{{font-size:8.5pt;white-space:nowrap;display:block}}.kr .q{{width:var(--w);flex:none}}.kr .bx{{width:13mm;height:13mm;flex:none}}.kr .bx:first-of-type{{margin-left:auto}}.ks{{display:flex}}
+.ty table{{border-collapse:collapse;width:100%;font-size:11pt;line-height:1.35}}.ty th{{width:14mm;text-align:left;vertical-align:top;font-weight:700}}.ty td{{padding:0 0 .8mm}}.ty td span{{font-size:9.5pt;color:#444}}.t3 .an{{width:16mm;height:13mm;font-size:19pt}}.t3 .tq svg{{width:22mm}}.t3 label{{font-size:10pt;text-align:center}}.t3{{grid-template-columns:1fr!important}}
+footer{{max-width:186mm;margin:3mm auto 0;font-size:8pt;color:#555;line-height:1.5}}@media print{{.top{{display:none}}}}@media screen{{.pg{{padding:16px 0}}body{{min-width:186mm;padding:0 12px}}}}
+</style></head><body><div class="top"><button onclick="print()">印刷する（A4たて）</button>　{top}</div>
+{body}
+<footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/　書き順は1つだけが正しいわけではなく、学校で教える順の例です。{OTH}大陸：GF 0023-2020。台湾：教育部の標準。大陸・台湾の字形は、Arphic PL KaitiM をもとにしたデータを変更したもの（Arphic Public License、ARPHICPL.TXT）。日本の字形の一部は Klee One（SIL OFL 1.1）をもとにしています。</footer></body></html>
+'''
+HD='<header><h1>{}</h1><div class="nm">　　月　　日（　　）　　　組　　　番　氏名<i></i></div></header>'
+def build3(name='mittsu-jun',pdf='3つの書き順プリント_日本と大陸と台湾で3つともちがう漢字'):
+    """3つともちがう字：1字ごとに、日本・大陸・台湾の順を3段に並べ、それぞれなぞって書く"""
+    A=[k for k in J if C[k][4]=='d'];got=''.join(t[4] for t in TD);assert sorted(got)==sorted(A) and len(got)==len(set(got)),set(A)^set(got)
+    hant=lambda t:S2T(t).replace('臺灣','台灣');two=lambda t:f'<span lang="zh-CN">{t}</span>　<span lang="zh-TW">{hant(t)}</span>'
+    MAP={}
+    for k in got:
+        q=[order(jp(J[k]),zh(Z[k]),'台'+k if Z is TZ else '大'+k)[0] for Z in(ZZ,TZ)];MAP[k]=[(i+1,q[0][i]+1,q[1][i]+1) for i in range(len(q[0]))]
+        assert sorted(q[0])==sorted(q[1])==list(range(len(q[0])));assert [sorted({t[j] for t in MAP[k] if t[0]!=t[j]}) for j in(1,2)]==[C[k][2],C[k][3]],k
+    N=0
+    def card(k):
+        nonlocal N;N+=1;n=len(js(k));w=min(10.6,127/n);m=min(6,int((157-n*w)/14.2));assert m>1,k;h=''
+        for l,ds,df,rd in(('日本',js(k),sorted({*C[k][2],*C[k][3]}),'・'.join(yomi(k))),('大陸',zs(k),C[k][2],PY[k]),('台湾',ts(k),C[k][3],TP[k][1])):
+            h+=f'<div class="kr"><div class="kl"><b>{l}</b><span>{rd}</span></div><div class="ks">'+''.join(f'<div class="q{" df" if i in df else ""}"><span>{i}</span>{svg(ds,i)}</div>' for i in range(1,n+1))+'</div>'+f'<div class="bx">{svg(ds,n,light=True,grid=True)}</div>'+f'<div class="bx">{svg([],0,grid=True)}</div>'*(m-1)+'</div>'
+        return f'<div class="kd" style="--w:{w:.2f}mm">{h}</div>'
+    new=(0,1,3,4,5,6);body=''
+    for i,t in enumerate(TD):
+        if i in new:body+=('</section>' if body else '')+'<section class="pg">'+HD.format('3つの書き順')+'<p class="ld">日本・大陸・台湾の順を見比べて、それぞれの順で書きましょう。赤いわくは、順がちがう画です。うすい字は、なぞります。<br>'+two('请比较日本、大陆、台湾的笔顺。红框表示顺序不同的笔画。浅色的字请描写。')+'</p>'
+        body+=f'<div class="ty"><h2>{i+1}　{t[0]}</h2><table>'+''.join(f'<tr><th>{l}</th><td>{x[0]}<br>{two(x[1])}</td></tr>' for l,x in zip(('日本','大陸','台湾') if t[2] else ('',),t[1:4]) if x)+'</table></div>'+''.join(card(k) for k in t[4])
+    body+='</section>'
+    for ans in(0,1):
+        body+='<section class="pg">'+HD.format('確かめテスト'+('（答え）' if ans else ''))+'<p class="ld">赤い画は、日本・大陸・台湾の書き順では、それぞれ何画目ですか。数字を書きましょう。<br>'+two('红色的笔画，按照日本、大陆、台湾的笔顺，分别是第几笔？请写数字。')+'</p><div class="tg t3">'
+        for i,(k,n) in enumerate(QD):
+            a=MAP[k][n-1];assert len(set(a))>1
+            body+=f'<div class="tq"><b>{i+1}</b><svg viewBox="0 0 1000 1000">'+''.join(''.join(f'<path d="{d}" fill="{"#c0392b" if j==n-1 else "#999"}"/>' for d in x) for j,x in enumerate(js(k)))+'</svg>'+''.join(f'<label>{l}<span class="an">{f"<em>{y}</em>" if ans else ""}</span></label>画目　' for l,y in zip(('日本','大陸','台湾'),a))+'</div>'
+        body+='</div></section>'
+    (R/f'{name}.html').write_text(page(pdf,f'日本・大陸・台湾で、書き順が3つともちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。',body,''),encoding='utf-8')
+    print(name,N,'字',[(k,MAP[k][n-1]) for k,n in QD]);return pdf
 def build(name,v):
     N=0;DS=v['ds'];A=[k for k in J if C[k][4]==v['g']];got=''.join(t[4] for t in v['T']);sk=set(SKIP)&set(A)
     assert len(got)==len(set(got)),'重なり';assert set(got)|sk==set(A),(set(A)-set(got)-sk,set(got)-set(A))
-    OTH='' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など108字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
+    OTH='' if v['own']=='日本' else 'このほかに、大陸だけ順がちがう字（皮・出など23字）、台湾だけ順がちがう字（里・我など36字）、3つともちがう字（必・成・感など23字）があります。' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など108字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
     ZH=lambda t:f'<br><span lang="{v["lg"]}">{v["cc"](t)}</span>' if v['cc'] else ''
     def cmp2(k):
         r=lambda l,ds:f'<div class="cr"><b>{l}</b>'+''.join(f'<div class="q{" df" if n in C[k][v['ix']] else ""}"><span>{n}</span>{svg(ds,n)}</div>' for n in range(1,len(ds)+1))+'</div>'
@@ -59,7 +126,6 @@ def build(name,v):
     def row(k):
         nonlocal N;N+=1;ds=DS(k);n=len(ds)
         return f'<div class="row"><div class="lb"><b>{N}</b><small>{''.join(f'<span>{x}</span>' for x in v['rd'](k))}</small></div><div class="md">{svg(ds,n,red=False)}</div><div class="st">'+''.join(f'<div class="q"><span>{i}</span>{svg(ds,i)}</div>' for i in C[k][v['ix']])+'</div><div class="bs">'+f'<div class="bx">{svg(ds,n,light=True,grid=True)}</div>'*(2 if len(C[k][v['ix']])<4 else 1)+f'<div class="bx">{svg([],0,grid=True)}</div>'*(9-len(C[k][v['ix']])-(2 if len(C[k][v['ix']])<4 else 1))+'</div></div>'
-    HD='<header><h1>{}</h1><div class="nm">　　月　　日（　　）　　　組　　　番　氏名<i></i></div></header>'
     P=[];body=''
     for i,t in enumerate(v['T']):
         new=i in v['pg']
@@ -76,28 +142,14 @@ def build(name,v):
             h+=f'<div class="tq"><b>{i+1}</b>{g}<span class="an">{f"<em>{n}</em>" if ans else ""}</span>画目</div>'
         return h+'</div></section>'
     body+=test(False)+test(True)
-    h=f'''<!DOCTYPE html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{v["pdf"].replace("_","：")}</title>
-<style>
-@page{{size:A4 portrait;margin:9mm 12mm}}*{{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
-body{{margin:0;color:#222;background:#fff;font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",sans-serif}}[lang=zh-CN]{{font-family:"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}}[lang=zh-TW]{{font-family:"PingFang TC","Microsoft JhengHei","Noto Sans CJK TC",sans-serif}}
-.top{{background:#eef5f0;padding:10px 16px;font-size:14px}}.top button{{font-size:16px;padding:8px 18px}}.pg{{break-after:page;max-width:186mm;margin:0 auto}}.pg:last-of-type{{break-after:auto}}
-header{{display:flex;align-items:flex-end;border-bottom:2px solid #222;padding-bottom:1mm}}h1{{font-size:18pt;margin:0;white-space:nowrap}}.nm{{margin-left:auto;font-size:11pt;white-space:nowrap}}.nm i{{display:inline-block;width:44mm;border-bottom:1px solid #222;margin-left:1mm}}
-.ld{{font-size:11pt;line-height:1.45;margin:1.5mm 0 2mm}}.ty{{break-inside:avoid;break-after:avoid;border:.4mm solid #2f6f4f;border-radius:2mm;padding:1.5mm 3mm;margin:2mm 0}}h2{{font-size:14pt;margin:0;color:#2f6f4f}}.ty p{{font-size:11.5pt;line-height:1.45;margin:.5mm 0 1mm}}
-.cmp .cr{{display:flex;align-items:center;gap:1mm;margin-top:.8mm}}.cr b{{width:23mm;font-size:11pt;white-space:nowrap}}svg{{display:block;width:100%;height:auto}}
-.q{{width:10.6mm;border:.25mm solid #999;position:relative;background:#fff}}.q span{{position:absolute;left:.6mm;top:0;font-size:7.5pt;line-height:1.2;color:#555}}.q.df{{background:#fbe3e0;border:.5mm solid #c0392b}}
-.row{{display:grid;grid-template-columns:16mm 14mm auto 1fr;gap:1.4mm;align-items:center;break-inside:avoid;padding:.6mm 0;border-bottom:.2mm dotted #999}}.lb{{font-size:11pt}}.lb b{{line-height:1.1;display:block}}.lb span{{display:block;font-size:8.5pt;line-height:1.2;white-space:nowrap}}.bs{{display:flex;gap:1.2mm;justify-content:flex-end}}.st .q{{width:14mm;height:14mm}}.st .q svg{{width:11.8mm;margin:1.8mm 0 0 1.8mm}}.st .q span{{font-size:10pt;font-weight:700;color:#c0392b}}.st{{display:flex;flex-wrap:wrap;gap:.7mm}}.bx{{border:.35mm solid #333;width:14mm;height:14mm}}.md{{border:.6mm solid #333;width:14mm}}
-.tg{{display:grid;grid-template-columns:repeat(2,1fr);gap:4mm 10mm;margin-top:3mm}}.tq{{display:flex;align-items:center;gap:3mm;font-size:13pt;break-inside:avoid}}.tq>b{{width:8mm;text-align:right}}.tq svg{{width:25mm;border:.3mm solid #666}}.an{{width:20mm;height:15mm;border:.5mm solid #222;display:flex;align-items:center;justify-content:center;font-size:22pt}}.an em{{font-style:normal;color:#c0392b}}
-footer{{max-width:186mm;margin:3mm auto 0;font-size:8pt;color:#555;line-height:1.5}}@media print{{.top{{display:none}}}}@media screen{{.pg{{padding:16px 0}}body{{min-width:186mm;padding:0 12px}}}}
-</style></head><body><div class="top"><button onclick="print()">印刷する（A4たて）</button>　{v["own"]}だけ書き順がちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。</div>
-{body}
-<footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/　書き順は1つだけが正しいわけではなく、学校で教える順の例です。{OTH}大陸：GF 0023-2020。台湾：教育部の標準。大陸・台湾の字形は、Arphic PL KaitiM をもとにしたデータを変更したもの（Arphic Public License、ARPHICPL.TXT）。日本の字形の一部は Klee One（SIL OFL 1.1）をもとにしています。</footer></body></html>
-'''
+    top=f'{"日本と、大陸・台湾で" if v["own"]=="大陸・台湾" else v["own"]+"だけ"}書き順がちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。'
+    h=page(v['pdf'],top,body,OTH)
     (R/f'{name}.html').write_text(h,encoding='utf-8');print(name,N,'字',[(t[0],len(t[4])) for t in v['T']],'除いた字',sk or 'なし')
 if __name__=='__main__':
     for n,v in V.items():build(n,v)
+    F={n:v['pdf'] for n,v in V.items()};F['mittsu-jun']=build3()
     if len(sys.argv)>1:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
             b=p.chromium.launch();g=b.new_page()
-            for n,v in V.items():g.goto((R/f'{n}.html').as_uri());g.pdf(path=f'{sys.argv[1]}/{v["pdf"]}.pdf',prefer_css_page_size=True,print_background=True)
+            for n,f in F.items():g.goto((R/f'{n}.html').as_uri());g.pdf(path=f'{sys.argv[1]}/{f}.pdf',prefer_css_page_size=True,print_background=True)
