@@ -157,7 +157,7 @@ button{font:inherit;padding:8px 16px;border:1px solid #7d8b84;border-radius:8px;
 <form id="f"><fieldset><legend>1. だれに配りますか</legend><div class="op"><label><input type="radio" name="w" value="ja"><span>中国語を使う生徒<small>日本の書き順を習う</small></span></label><label><input type="radio" name="w" value="zh"><span>日本の生徒<small>中国語の書き順を習う</small></span></label></div></fieldset>
 <fieldset><legend>2. 中国語の字は、どちらですか</legend><div class="op"><label><input type="radio" name="z" value="hans"><span>簡体字<small>中国大陸</small></span></label><label><input type="radio" name="z" value="hant"><span>繁体字<small>台湾</small></span></label></div></fieldset><button type="button" id="r">選びなおす</button></form>
 <h2 id="h" aria-live="polite"></h2><ul>'''+li+f'''</ul>
-<footer>プリントは、開いてから「印刷する」を押します。型ごとに分かれているので、必要なページだけ印刷できます。どのプリントにも、答えつきの確かめテストがあります。<br>書き順は1つだけが正しいわけではありません。ここでは、それぞれの学校でふつうに教える順を示しています。<br>© 上野振宇</footer></main>
+<p style="margin-top:18px"><a href="purinto-qr.html">このページのQRコード（A4・1枚）</a>：ほかの先生に紹介するときに使えます。</p><footer>プリントは、開いてから「印刷する」を押します。型ごとに分かれているので、必要なページだけ印刷できます。どのプリントにも、答えつきの確かめテストがあります。<br>書き順は1つだけが正しいわけではありません。ここでは、それぞれの学校でふつうに教える順を示しています。<br>© 上野振宇</footer></main>
 <script>
 const f=document.getElementById('f'),q=new URLSearchParams(location.search);for(const n of['w','z'])for(const i of f.elements[n])i.checked=i.value===q.get(n);
 function show(){{const w=f.elements.w.value,z=f.elements.z.value,ok=e=>(!w||e.dataset.w.split(' ').includes(w))&&(!z||e.dataset.z.split(' ').includes(z));let n=0;

@@ -26,7 +26,7 @@
     - 簡体字・繁体字を入れてもさがせます。常用漢字にない字（你など）は、大陸と台湾だけを並べます。見比べのプリント（10字まで）も作れます。
     - 順のちがいは、同じ文字・同じ画数の字の画を、書き始め・位置・大きさで1画ずつ対応づけて調べました（`tools/cmp/match.py`）。大陸と台湾のちがいは、前に別の方法で調べた結果（`data/tw/`）とすべて合いました。日本の順は、このアプリの「筆順れんしゅう」のものです。
     - **書き順のちがいのプリント**（A4、開いて印刷）。ちがい方の型に分け、順の見本、なぞり、練習の枠、確かめテスト（答えつき）を付けました。作り直すときは `python3 tools/build_junsho.py`。
-      - **[配るプリントを選ぶ案内ページ](https://shinu-easy.github.io/kanji-hanzi-drill/purinto.html)**：「だれに」「簡体字か繁体字か」の2つを選ぶと、9種類から配るプリントが決まります。
+      - **[配るプリントを選ぶ案内ページ](https://shinu-easy.github.io/kanji-hanzi-drill/purinto.html)**：「だれに」「簡体字か繁体字か」の2つを選ぶと、9種類から配るプリントが決まります。ほかの先生に紹介するための[QRコード（A4・1枚）](https://shinu-easy.github.io/kanji-hanzi-drill/purinto-qr.html)もあります（`python3 tools/build_qr_purinto.py`）。
       - 中国語を使う生徒向け：[日本だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun.html)（107字、説明は日本語と簡体字）、[繁体字版](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun-hant.html)、[大陸だけ順がちがう字を日本の順で](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun-tairiku.html)（23字、簡体字の説明）、[台湾だけ順がちがう字を日本の順で](https://shinu-easy.github.io/kanji-hanzi-drill/nihon-jun-taiwan.html)（36字、繁体字の説明）。
       - 中国語を学ぶ日本の生徒向け：[大陸だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/tairiku-jun.html)（23字、拼音つき）、[台湾だけ順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/taiwan-jun.html)（36字、拼音と注音つき）、日本だけ順がちがう107字を大陸・台湾の順で練習する版（[大陸の字形・拼音](https://shinu-easy.github.io/kanji-hanzi-drill/chugoku-jun.html)、[台湾の字形・拼音と注音](https://shinu-easy.github.io/kanji-hanzi-drill/chugoku-jun-hant.html)）。
       - どちらの生徒にも：[3つとも順がちがう字](https://shinu-easy.github.io/kanji-hanzi-drill/mittsu-jun.html)（23字）。日本・大陸・台湾の順を3段に並べ、それぞれの順で書きます。説明は日本語・簡体字・繁体字。
