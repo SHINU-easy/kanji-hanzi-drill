@@ -3,9 +3,11 @@
 nihon-jun.html：日本だけ順がちがう字（中国語を使う生徒向け、説明は日本語と簡体字）、nihon-jun-hant.html：同じものの繁体字版
 tairiku-jun.html：大陸だけ順がちがう字、taiwan-jun.html：台湾だけ順がちがう字（どちらも中国語を学ぶ日本の生徒向け）
 chugoku-jun.html：日本だけ順がちがう字を、大陸・台湾の順で練習する（中国語を学ぶ日本の生徒向け、大陸の字形）、chugoku-jun-hant.html：同じものの台湾の字形版
+purinto.html：7種類のプリントを「だれに・どの字で」から選ぶ案内ページ
 mittsu-jun.html：3つともちがう字（日本・大陸・台湾の順を並べて練習する。説明は日本語・簡体字・繁体字）
 字は data/cmp.js の組 a・b・c・d。ちがい方の型と説明は下の TA・TA2・TB・TC・TD（[題, 日本語, 中国語, 見本の字, 字]）"""
-import sys
+import re,sys
+from pathlib import Path
 from opencc import OpenCC
 from build_cmp import *
 C=const('data/cmp.js','CMP');YO=html('YOMI');S2T=OpenCC('s2twp').convert
@@ -82,7 +84,7 @@ header{{display:flex;align-items:flex-end;border-bottom:2px solid #222;padding-b
 .kd{{break-inside:avoid;border:.3mm solid #888;border-radius:1.5mm;padding:.8mm 1.5mm;margin:1.5mm 0}}.kr{{display:flex;align-items:center;gap:1.2mm;padding:.4mm 0}}.kr+.kr{{border-top:.2mm dotted #999}}.kl{{width:22mm;font-size:10.5pt;line-height:1.15;flex:none}}.kl b{{display:block}}.kl span{{font-size:8.5pt;white-space:nowrap;display:block}}.kr .q{{width:var(--w);flex:none}}.kr .bx{{width:13mm;height:13mm;flex:none}}.kr .bx:first-of-type{{margin-left:auto}}.ks{{display:flex}}
 .ty table{{border-collapse:collapse;width:100%;font-size:11pt;line-height:1.35}}.ty th{{width:14mm;text-align:left;vertical-align:top;font-weight:700}}.ty td{{padding:0 0 .8mm}}.ty td span{{font-size:9.5pt;color:#444}}.t3 .an{{width:16mm;height:13mm;font-size:19pt}}.t3 .tq svg{{width:22mm}}.t3 label{{font-size:10pt;text-align:center}}.t3{{grid-template-columns:1fr!important}}
 footer{{max-width:186mm;margin:3mm auto 0;font-size:8pt;color:#555;line-height:1.5}}@media print{{.top{{display:none}}}}@media screen{{.pg{{padding:16px 0}}body{{min-width:186mm;padding:0 12px}}}}
-</style></head><body><div class="top"><button onclick="print()">印刷する（A4たて）</button>　{top}</div>
+</style></head><body><div class="top"><button onclick="print()">印刷する（A4たて）</button>　<a href="purinto.html">ほかのプリントを選ぶ</a><br>　{top}</div>
 {body}
 <footer>漢字 筆順れんしゅう（© 上野振宇）https://shinu-easy.github.io/kanji-hanzi-drill/　書き順は1つだけが正しいわけではなく、学校で教える順の例です。{OTH}大陸：GF 0023-2020。台湾：教育部の標準。大陸・台湾の字形は、Arphic PL KaitiM をもとにしたデータを変更したもの（Arphic Public License、ARPHICPL.TXT）。日本の字形の一部は Klee One（SIL OFL 1.1）をもとにしています。</footer></body></html>
 '''
@@ -114,6 +116,48 @@ def build3(name='mittsu-jun',pdf='3つの書き順プリント_日本と大陸�
         body+='</div></section>'
     (R/f'{name}.html').write_text(page(pdf,f'日本・大陸・台湾で、書き順が3つともちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。',body,''),encoding='utf-8')
     print(name,N,'字',[(k,MAP[k][n-1]) for k,n in QD]);return pdf
+# 案内ページ。w：ja＝日本の書き順を習う生徒、zh＝中国語を習う生徒。z：hans＝簡体字（大陸）、hant＝繁体字（台湾）。ページ数はPDFを作るときに確かめる
+AN=[('nihon-jun',['ja'],['hans'],12,'日本の書き順','日本だけ順がちがう字','日本語・簡体字','田王右',''),
+('nihon-jun-hant',['ja'],['hant'],12,'日本の書き順（繁体字版）','日本だけ順がちがう字','日本語・繁体字','田王右',''),
+('chugoku-jun',['zh'],['hans'],12,'大陸・台湾の書き順（大陸の字形）','日本だけ順がちがう字','日本語','田王右','拼音つき'),
+('chugoku-jun-hant',['zh'],['hant'],12,'大陸・台湾の書き順（台湾の字形）','日本だけ順がちがう字','日本語','田王右','拼音・注音つき'),
+('tairiku-jun',['zh'],['hans'],5,'大陸の書き順','大陸だけ順がちがう字','日本語','出皮母','拼音つき'),
+('taiwan-jun',['zh'],['hant'],6,'台湾の書き順','台湾だけ順がちがう字','日本語','我里快','拼音・注音つき'),
+('mittsu-jun',['ja','zh'],['hans','hant'],9,'日本・大陸・台湾の3つの書き順','3つとも順がちがう字','日本語・簡体字・繁体字','必成角','拼音・注音つき')]
+def annai():
+    G={g:sum(1 for k in J if C[k][4]==g and k not in SKIP) for g in 'abcd'};li=''
+    for n,w,z,pg,own,what,lang,ex,rd in AN:
+        v=V.get(n);g=v['g'] if v else 'd';f=v['ds'] if v else js;assert all(C[k][4]==g for k in ex)
+        pic=''
+        for k in ex:
+            red=C[k][v['ix'] if v else 2];pic+='<svg viewBox="0 0 1000 1000" role="img" aria-label="'+k+'">'+''.join(f'<path d="{d}" fill="{"#c0392b" if i+1 in red else "#444"}"/>' for i,x in enumerate(f(k)) for d in x)+'</svg>'
+        li+=f'<li data-w="{" ".join(w)}" data-z="{" ".join(z)}"><a href="{n}.html"><span class="pic">{pic}</span><span class="tx"><b>{own}</b><span>{what}　{G[g]}字</span><small>A4・{pg}ページ{"・"+rd if rd else ""}<br>説明：{lang}</small></span></a></li>'
+    h='''<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>書き順のちがいのプリントを選ぶ</title><style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#1c2421;font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Noto Sans JP",sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:20px 16px 40px}h1{font-size:25px;margin:6px 0 4px;line-height:1.35}p{margin:0 0 14px}a{color:#0d6147}
+fieldset{border:0;margin:0 0 12px;padding:0}legend{font-weight:700;padding:0;margin-bottom:6px}.op{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+label{display:flex;gap:10px;align-items:center;background:#fff;border:2px solid #b9c5bf;border-radius:10px;padding:10px 12px;cursor:pointer;min-height:56px}label:has(:checked){border-color:#0d6147;background:#e5f3ec}label:has(:focus-visible){outline:3px solid #f0a500}input{width:20px;height:20px;accent-color:#0d6147;flex:none}label small{display:block;color:#53605a}
+h2{font-size:18px;margin:22px 0 8px}ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}li a{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #b9c5bf;border-radius:10px;padding:12px 14px;color:inherit;text-decoration:none}li a:hover,li a:focus-visible{border-color:#0d6147;box-shadow:0 0 0 2px #0d614733}
+.pic{display:flex;flex:none}.pic svg{width:58px;height:58px}.tx{display:grid}.tx b{font-size:17px;color:#0d6147;text-decoration:underline}.tx small{color:#53605a;font-size:14px}[hidden]{display:none!important}
+.nt{background:#fff7e0;border-radius:10px;padding:10px 14px;margin-top:12px}button{font:inherit;padding:8px 16px;border:1px solid #7d8b84;border-radius:8px;background:#fff;color:inherit;cursor:pointer}footer{margin-top:26px;font-size:13px;color:#53605a}
+@media(max-width:560px){.op{grid-template-columns:1fr}li a{flex-direction:column;align-items:flex-start;gap:6px}}
+</style></head><body><main><a href="./">漢字 筆順れんしゅう</a><h1>書き順のちがいのプリントを選ぶ</h1><p>2つ選ぶと、配るプリントだけが残ります。赤い画は、順がちがう画です。</p>
+<form id="f"><fieldset><legend>1. だれに配りますか</legend><div class="op"><label><input type="radio" name="w" value="ja"><span>中国語を使う生徒<small>日本の書き順を習う</small></span></label><label><input type="radio" name="w" value="zh"><span>日本の生徒<small>中国語の書き順を習う</small></span></label></div></fieldset>
+<fieldset><legend>2. 中国語の字は、どちらですか</legend><div class="op"><label><input type="radio" name="z" value="hans"><span>簡体字<small>中国大陸</small></span></label><label><input type="radio" name="z" value="hant"><span>繁体字<small>台湾</small></span></label></div></fieldset><button type="button" id="r">選びなおす</button></form>
+<h2 id="h" aria-live="polite"></h2><ul>'''+li+f'''</ul>
+<p class="nt" data-w="ja" data-z="hans">皮・出・母など{G["b"]}字も、大陸と日本で順がちがいます。この字を日本の順で練習するプリントは、まだありません。<a href="./?c=cmp&k=皮">3つの書き方の見比べ</a>で、日本の順を見られます。</p>
+<p class="nt" data-w="ja" data-z="hant">我・里・快など{G["c"]}字も、台湾と日本で順がちがいます。この字を日本の順で練習するプリントは、まだありません。<a href="./?c=cmp&k=里">3つの書き方の見比べ</a>で、日本の順を見られます。</p>
+<footer>プリントは、開いてから「印刷する」を押します。型ごとに分かれているので、必要なページだけ印刷できます。どのプリントにも、答えつきの確かめテストがあります。<br>書き順は1つだけが正しいわけではありません。ここでは、それぞれの学校でふつうに教える順を示しています。<br>© 上野振宇</footer></main>
+<script>
+const f=document.getElementById('f'),q=new URLSearchParams(location.search);for(const n of['w','z'])for(const i of f.elements[n])i.checked=i.value===q.get(n);
+function show(){{const w=f.elements.w.value,z=f.elements.z.value,ok=e=>(!w||e.dataset.w.split(' ').includes(w))&&(!z||e.dataset.z.split(' ').includes(z));let n=0;
+document.querySelectorAll('li[data-w]').forEach(e=>{{e.hidden=!ok(e);n+=!e.hidden}});document.querySelectorAll('.nt').forEach(e=>e.hidden=!(w&&z&&ok(e)));
+document.getElementById('h').textContent=(w&&z?'配るプリント：':w||z?'残っているプリント：':'ぜんぶのプリント：')+n+'種類';
+const p=new URLSearchParams();if(w)p.set('w',w);if(z)p.set('z',z);try{{history.replaceState(null,'',location.pathname+(p+''?'?'+p:''))}}catch(e){{}}}}
+f.addEventListener('change',show);document.getElementById('r').addEventListener('click',()=>{{f.reset();for(const i of f.querySelectorAll('input'))i.checked=false;show()}});show();
+</script></body></html>'''
+    (R/'purinto.html').write_text(h,encoding='utf-8');print('purinto',G)
 def build(name,v):
     N=0;DS=v['ds'];A=[k for k in J if C[k][4]==v['g']];got=''.join(t[4] for t in v['T']);sk=set(SKIP)&set(A)
     assert len(got)==len(set(got)),'重なり';assert set(got)|sk==set(A),(set(A)-set(got)-sk,set(got)-set(A))
@@ -147,9 +191,9 @@ def build(name,v):
     (R/f'{name}.html').write_text(h,encoding='utf-8');print(name,N,'字',[(t[0],len(t[4])) for t in v['T']],'除いた字',sk or 'なし')
 if __name__=='__main__':
     for n,v in V.items():build(n,v)
-    F={n:v['pdf'] for n,v in V.items()};F['mittsu-jun']=build3()
+    F={n:v['pdf'] for n,v in V.items()};F['mittsu-jun']=build3();annai()
     if len(sys.argv)>1:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
             b=p.chromium.launch();g=b.new_page()
-            for n,f in F.items():g.goto((R/f'{n}.html').as_uri());g.pdf(path=f'{sys.argv[1]}/{f}.pdf',prefer_css_page_size=True,print_background=True)
+            for n,f in F.items():g.goto((R/f'{n}.html').as_uri());g.pdf(path=f'{sys.argv[1]}/{f}.pdf',prefer_css_page_size=True,print_background=True);m=len(re.findall(rb'/Type\s*/Page\b',Path(f'{sys.argv[1]}/{f}.pdf').read_bytes()));assert m==next(a[3] for a in AN if a[0]==n),('案内ページのページ数を直す',n,m)
