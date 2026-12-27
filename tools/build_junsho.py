@@ -3,9 +3,10 @@
 nihon-jun.html：日本だけ順がちがう字（中国語を使う生徒向け、説明は日本語と簡体字）、nihon-jun-hant.html：同じものの繁体字版
 tairiku-jun.html：大陸だけ順がちがう字、taiwan-jun.html：台湾だけ順がちがう字（どちらも中国語を学ぶ日本の生徒向け）
 chugoku-jun.html：日本だけ順がちがう字を、大陸・台湾の順で練習する（中国語を学ぶ日本の生徒向け、大陸の字形）、chugoku-jun-hant.html：同じものの台湾の字形版
-purinto.html：7種類のプリントを「だれに・どの字で」から選ぶ案内ページ
+nihon-jun-tairiku.html・nihon-jun-taiwan.html：大陸だけ・台湾だけ順がちがう字を、日本の順で練習する（中国語を使う生徒向け。説明は簡体字・繁体字）
+purinto.html：9種類のプリントを「だれに・どの字で」から選ぶ案内ページ
 mittsu-jun.html：3つともちがう字（日本・大陸・台湾の順を並べて練習する。説明は日本語・簡体字・繁体字）
-字は data/cmp.js の組 a・b・c・d。ちがい方の型と説明は下の TA・TA2・TB・TC・TD（[題, 日本語, 中国語, 見本の字, 字]）"""
+字は data/cmp.js の組 a・b・c・d。ちがい方の型と説明は下の TA・TA2・TB・TB2・TC・TC2・TD（[題, 日本語, 中国語, 見本の字, 字]）"""
 import re,sys
 from pathlib import Path
 from opencc import OpenCC
@@ -37,6 +38,9 @@ TA2=[[t[0],x,'',*t[3:]] for t,x in zip(TA,['2本目の横を先に、縦をあ�
 '「隹」の右の縦は、3本目の横のあとに書きます。','左右の縦を先に書き、中の横と、下の画をあとに書きます。','横を先に、短い「ノ」をあとに書きます。（「左」「友」「在」「存」と同じ順です。）','左がわは、縦を先に、横をあとに書きます。','上の横（かぎ）を先に、左の長い「ノ」をあとに書きます。','赤い画の順を、1つずつ確かめましょう。'],strict=True)]
 # 「契」は、大陸・台湾では3本目の横のあとに縦を書くので、「生」「青」の型の説明と合わない
 TA2[1][4]=TA2[1][4].replace('契','');TA2[9][4]+='契'
+# TB・TC と同じ字を、日本の順で書くときの説明
+TB2=[[t[0],*x,*t[3:]] for t,x in zip(TB,[('上の点、下の点を先に書き、そのあとで横を書きます。','先写上面的点和下面的点，后写横。'),('左の「ノ」を先に、上の横（かぎ）をあとに書きます。','先写左撇，后写上面的横钩。'),('「出」は、まん中の長い縦から書きます。','“出”先写中间的长竖。'),('赤い画の順を、1つずつ確かめましょう。','请逐个确认红色笔画的顺序。')],strict=True)]
+TC2=[[t[0],*x,*t[3:]] for t,x in zip(TC,[('左の点、右の点、長い縦の順に書きます。','按照左点、右点、长竖的顺序写。'),('「ノ」を先に、右上の点をあとに書きます。','先写撇，后写右上角的点。'),('長い縦を先に、「日」の下の横をあとに書きます。','先写长竖，后写“日”下面的横。'),('左の長い「ノ」は、上の3つの画のあとに書きます。','左边的长撇，写在上面三笔之后。'),('赤い画の順を、1つずつ確かめましょう。','请逐个确认红色笔画的顺序。')],strict=True)]
 # 3つともちがう字：[題, 日本, 大陸, 台湾, 字]。順の説明は [日本語, 中国語]
 TD=[['「必」の形',['まん中の点 → 長い「ノ」 → 曲がる画 → 左の点 → 右の点','中点 → 长撇 → 卧钩 → 左点 → 右点'],['左の点 → 曲がる画 → まん中の点 → 長い「ノ」 → 右の点','左点 → 卧钩 → 中点 → 长撇 → 右点'],['「心」を書いてから、長い「ノ」を最後に','先写完“心”，最后写长撇'],'必泌密蜜'],
 ['「成」「威」「越」の形',['左の画 → 上の横。終わりは「ノ」→ 右上の点','先左边一笔，后上横；最后先撇，后右上点'],['上の横 → 左の画。終わりは「ノ」→ 右上の点','先上横，后左边一笔；最后先撇，后右上点'],['上の横 → 左の画。終わりは右上の点 →「ノ」','先上横，后左边一笔；最后先右上点，后撇'],'成盛城威戚越'],
@@ -57,6 +61,8 @@ yomi=lambda k:[y[0] for y in YO.get(k,[]) if not y[2]][:2]
 # 名前：組、順の列、書く国、もう一方、字形、もう一方の字形、読み、中国語の説明、改ページする型、テスト、題
 V={'nihon-jun':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=zs,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:t,lg='zh-CN',pdf='日本の書き順プリント_日本だけ順がちがう漢字'),
 'nihon-jun-hant':dict(g='a',ix=2,own='日本',oth='大陸・台湾',ds=js,od=ts,rd=yomi,T=TA,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=lambda t:S2T(t).replace('臺灣','台灣'),lg='zh-TW',pdf='日本の書き順プリント_日本だけ順がちがう漢字_繁体字版'),
+'nihon-jun-tairiku':dict(g='b',ix=2,own='日本',oth='大陸',ds=js,od=zs,rd=yomi,T=TB2,Q=QB,pg=(0,1,2),cc=lambda t:t,lg='zh-CN',pdf='日本の書き順プリント_大陸だけ順がちがう漢字'),
+'nihon-jun-taiwan':dict(g='c',ix=3,own='日本',oth='台湾',ds=js,od=ts,rd=yomi,T=TC2,Q=QC,pg=(0,1,2,3),cc=lambda t:S2T(t).replace('臺灣','台灣'),lg='zh-TW',pdf='日本の書き順プリント_台湾だけ順がちがう漢字'),
 'chugoku-jun':dict(g='a',ix=2,own='大陸・台湾',oth='日本',ds=zs,od=js,rd=lambda k:[PY[k]],T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-CN',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_大陸の字形'),
 'chugoku-jun-hant':dict(g='a',ix=3,own='大陸・台湾',oth='日本',ds=ts,od=js,rd=lambda k:list(TP[k]),T=TA2,Q=QA,pg=(0,1,2,3,4,5,7,9),cc=None,lg='zh-TW',pdf='大陸と台湾の書き順プリント_日本だけ順がちがう漢字_台湾の字形'),
 'tairiku-jun':dict(g='b',ix=2,own='大陸',oth='日本・台湾',ds=zs,od=js,rd=lambda k:[PY[k]],T=TB,Q=QB,pg=(0,1,2),cc=None,lg='zh-CN',pdf='大陸の書き順プリント_大陸だけ順がちがう漢字'),
@@ -119,6 +125,8 @@ def build3(name='mittsu-jun',pdf='3つの書き順プリント_日本と大陸�
 # 案内ページ。w：ja＝日本の書き順を習う生徒、zh＝中国語を習う生徒。z：hans＝簡体字（大陸）、hant＝繁体字（台湾）。ページ数はPDFを作るときに確かめる
 AN=[('nihon-jun',['ja'],['hans'],12,'日本の書き順','日本だけ順がちがう字','日本語・簡体字','田王右',''),
 ('nihon-jun-hant',['ja'],['hant'],12,'日本の書き順（繁体字版）','日本だけ順がちがう字','日本語・繁体字','田王右',''),
+('nihon-jun-tairiku',['ja'],['hans'],5,'日本の書き順','大陸だけ順がちがう字','日本語・簡体字','出皮母',''),
+('nihon-jun-taiwan',['ja'],['hant'],6,'日本の書き順','台湾だけ順がちがう字','日本語・繁体字','我里快',''),
 ('chugoku-jun',['zh'],['hans'],12,'大陸・台湾の書き順（大陸の字形）','日本だけ順がちがう字','日本語','田王右','拼音つき'),
 ('chugoku-jun-hant',['zh'],['hant'],12,'大陸・台湾の書き順（台湾の字形）','日本だけ順がちがう字','日本語','田王右','拼音・注音つき'),
 ('tairiku-jun',['zh'],['hans'],5,'大陸の書き順','大陸だけ順がちがう字','日本語','出皮母','拼音つき'),
@@ -140,19 +148,17 @@ fieldset{border:0;margin:0 0 12px;padding:0}legend{font-weight:700;padding:0;mar
 label{display:flex;gap:10px;align-items:center;background:#fff;border:2px solid #b9c5bf;border-radius:10px;padding:10px 12px;cursor:pointer;min-height:56px}label:has(:checked){border-color:#0d6147;background:#e5f3ec}label:has(:focus-visible){outline:3px solid #f0a500}input{width:20px;height:20px;accent-color:#0d6147;flex:none}label small{display:block;color:#53605a}
 h2{font-size:18px;margin:22px 0 8px}ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}li a{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #b9c5bf;border-radius:10px;padding:12px 14px;color:inherit;text-decoration:none}li a:hover,li a:focus-visible{border-color:#0d6147;box-shadow:0 0 0 2px #0d614733}
 .pic{display:flex;flex:none}.pic svg{width:58px;height:58px}.tx{display:grid}.tx b{font-size:17px;color:#0d6147;text-decoration:underline}.tx small{color:#53605a;font-size:14px}[hidden]{display:none!important}
-.nt{background:#fff7e0;border-radius:10px;padding:10px 14px;margin-top:12px}button{font:inherit;padding:8px 16px;border:1px solid #7d8b84;border-radius:8px;background:#fff;color:inherit;cursor:pointer}footer{margin-top:26px;font-size:13px;color:#53605a}
+button{font:inherit;padding:8px 16px;border:1px solid #7d8b84;border-radius:8px;background:#fff;color:inherit;cursor:pointer}footer{margin-top:26px;font-size:13px;color:#53605a}
 @media(max-width:560px){.op{grid-template-columns:1fr}li a{flex-direction:column;align-items:flex-start;gap:6px}}
 </style></head><body><main><a href="./">漢字 筆順れんしゅう</a><h1>書き順のちがいのプリントを選ぶ</h1><p>2つ選ぶと、配るプリントだけが残ります。赤い画は、順がちがう画です。</p>
 <form id="f"><fieldset><legend>1. だれに配りますか</legend><div class="op"><label><input type="radio" name="w" value="ja"><span>中国語を使う生徒<small>日本の書き順を習う</small></span></label><label><input type="radio" name="w" value="zh"><span>日本の生徒<small>中国語の書き順を習う</small></span></label></div></fieldset>
 <fieldset><legend>2. 中国語の字は、どちらですか</legend><div class="op"><label><input type="radio" name="z" value="hans"><span>簡体字<small>中国大陸</small></span></label><label><input type="radio" name="z" value="hant"><span>繁体字<small>台湾</small></span></label></div></fieldset><button type="button" id="r">選びなおす</button></form>
 <h2 id="h" aria-live="polite"></h2><ul>'''+li+f'''</ul>
-<p class="nt" data-w="ja" data-z="hans">皮・出・母など{G["b"]}字も、大陸と日本で順がちがいます。この字を日本の順で練習するプリントは、まだありません。<a href="./?c=cmp&k=皮">3つの書き方の見比べ</a>で、日本の順を見られます。</p>
-<p class="nt" data-w="ja" data-z="hant">我・里・快など{G["c"]}字も、台湾と日本で順がちがいます。この字を日本の順で練習するプリントは、まだありません。<a href="./?c=cmp&k=里">3つの書き方の見比べ</a>で、日本の順を見られます。</p>
 <footer>プリントは、開いてから「印刷する」を押します。型ごとに分かれているので、必要なページだけ印刷できます。どのプリントにも、答えつきの確かめテストがあります。<br>書き順は1つだけが正しいわけではありません。ここでは、それぞれの学校でふつうに教える順を示しています。<br>© 上野振宇</footer></main>
 <script>
 const f=document.getElementById('f'),q=new URLSearchParams(location.search);for(const n of['w','z'])for(const i of f.elements[n])i.checked=i.value===q.get(n);
 function show(){{const w=f.elements.w.value,z=f.elements.z.value,ok=e=>(!w||e.dataset.w.split(' ').includes(w))&&(!z||e.dataset.z.split(' ').includes(z));let n=0;
-document.querySelectorAll('li[data-w]').forEach(e=>{{e.hidden=!ok(e);n+=!e.hidden}});document.querySelectorAll('.nt').forEach(e=>e.hidden=!(w&&z&&ok(e)));
+document.querySelectorAll('li[data-w]').forEach(e=>{{e.hidden=!ok(e);n+=!e.hidden}});
 document.getElementById('h').textContent=(w&&z?'配るプリント：':w||z?'残っているプリント：':'ぜんぶのプリント：')+n+'種類';
 const p=new URLSearchParams();if(w)p.set('w',w);if(z)p.set('z',z);try{{history.replaceState(null,'',location.pathname+(p+''?'?'+p:''))}}catch(e){{}}}}
 f.addEventListener('change',show);document.getElementById('r').addEventListener('click',()=>{{f.reset();for(const i of f.querySelectorAll('input'))i.checked=false;show()}});show();
@@ -161,7 +167,7 @@ f.addEventListener('change',show);document.getElementById('r').addEventListener(
 def build(name,v):
     N=0;DS=v['ds'];A=[k for k in J if C[k][4]==v['g']];got=''.join(t[4] for t in v['T']);sk=set(SKIP)&set(A)
     assert len(got)==len(set(got)),'重なり';assert set(got)|sk==set(A),(set(A)-set(got)-sk,set(got)-set(A))
-    OTH='' if v['own']=='日本' else 'このほかに、大陸だけ順がちがう字（皮・出など23字）、台湾だけ順がちがう字（里・我など36字）、3つともちがう字（必・成・感など23字）があります。' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など107字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
+    OTH=('' if v['g']=='a' else f'このほかに、日本だけ順がちがう字（田・王・右など107字）と、3つともちがう字（必・成・感など23字）も、日本の順は{v["oth"]}とちがいます。') if v['own']=='日本' else 'このほかに、大陸だけ順がちがう字（皮・出など23字）、台湾だけ順がちがう字（里・我など36字）、3つともちがう字（必・成・感など23字）があります。' if v['g']=='a' else 'このほかに、日本だけ順がちがう字（田・王・右など107字）と、3つともちがう字（必・成・感など23字）も、'+v['own']+'の順は日本とちがいます。'
     ZH=lambda t:f'<br><span lang="{v["lg"]}">{v["cc"](t)}</span>' if v['cc'] else ''
     def cmp2(k):
         r=lambda l,ds:f'<div class="cr"><b>{l}</b>'+''.join(f'<div class="q{" df" if n in C[k][v['ix']] else ""}"><span>{n}</span>{svg(ds,n)}</div>' for n in range(1,len(ds)+1))+'</div>'
@@ -186,7 +192,7 @@ def build(name,v):
             h+=f'<div class="tq"><b>{i+1}</b>{g}<span class="an">{f"<em>{n}</em>" if ans else ""}</span>画目</div>'
         return h+'</div></section>'
     body+=test(False)+test(True)
-    top=f'{"日本と、大陸・台湾で" if v["own"]=="大陸・台湾" else v["own"]+"だけ"}書き順がちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。'
+    top=f'{"日本と、大陸・台湾で" if v["own"]=="大陸・台湾" else f"日本と{v['oth']}で" if v["own"]=="日本" and v["g"]!="a" else v["own"]+"だけ"}書き順がちがう常用漢字{N}字。型ごとに分かれているので、必要なページだけ印刷できます。最後のページはテストの答えです。'
     h=page(v['pdf'],top,body,OTH)
     (R/f'{name}.html').write_text(h,encoding='utf-8');print(name,N,'字',[(t[0],len(t[4])) for t in v['T']],'除いた字',sk or 'なし')
 if __name__=='__main__':
